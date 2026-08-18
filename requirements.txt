@@ -1,0 +1,93 @@
+# Dépendances Python du projet.
+#
+#     python3 -m venv .venv && source .venv/bin/activate
+#     pip install -r requirements.txt
+#
+# ---------------------------------------------------------------------------
+# Ce qu'un fichier de dépendances peut garantir, et ce qu'il ne peut pas
+# ---------------------------------------------------------------------------
+# Il rend l'installation possible. Il ne garantit PAS que les chiffres se
+# reproduisent — c'est `test_resultats_publies.py` qui le fait, en rejouant
+# les valeurs publiées écrites en dur. Ce fichier est une indication ; le
+# test est le garde-fou. Ne jamais inverser les deux rôles.
+#
+# D'où le choix de fourchettes plutôt que d'épinglages au centième : figer
+# `pandas==3.0.5` interdirait l'environnement qui a réellement produit les
+# chiffres publiés (3.0.2), ce qui serait absurde, et donnerait une fausse
+# impression de rigueur.
+#
+# ---------------------------------------------------------------------------
+# Reproductibilité constatée — deux environnements indépendants, 2026-08-03
+# ---------------------------------------------------------------------------
+#   macOS  · Python 3.13 · pandas 3.0.2 · numpy 2.3.3 · scipy 1.16.2
+#   Linux  · Python 3.11 · pandas 3.0.5 · numpy 2.4.6 · scipy 1.17.1
+#   (PyPortfolioOpt 1.6.0 et cvxpy 1.9.2 sur les deux : planchers exacts.)
+#
+# Les 256 tests passent sur les deux, contrôles de rejeu compris :
+#   [Contrôle] Rejeu conforme à backtest_results.json au barème publié (0,15 %)
+#   [Contrôle] Séries brutes et nettes conformes, 9 stratégies
+#
+# Les planchers ci-dessous sont donc les versions les plus anciennes VÉRIFIÉES,
+# pas les plus anciennes supposées compatibles.
+
+# --- Numérique : ces bibliothèques décident des chiffres publiés ------------
+# Plafond à la majeure suivante : c'est là que les changements de comportement
+# atterrissent. Au-delà des fourchettes vérifiées, c'est le filet qui tranche —
+# si un chiffre bouge, `test_resultats_publies.py` devient rouge, et c'est
+# exactement pour ça qu'il existe.
+numpy>=2.3.3,<3
+pandas>=3.0.2,<4
+scipy>=1.16.2,<2
+PyPortfolioOpt>=1.6.0,<2
+cvxpy>=1.9.2,<2
+
+# --- Chaîne LLM : bornée par le bas ----------------------------------------
+# L'écosystème LangChain casse ses API régulièrement ; figer au centième
+# condamnerait l'installation à court terme. Aucune de ces bibliothèques
+# n'intervient dans un calcul : elles transportent du texte.
+# En revanche les planchers comptent — langgraph < 1.0 n'a pas l'API `Send`
+# utilisée pour lancer les cinq agents d'actif en parallèle.
+langgraph>=1.2.10
+langchain-groq>=1.1.3
+langchain-google-genai>=4.3.2
+pydantic>=2.13.4
+
+# --- L'API ------------------------------------------------------------------
+# Ajoutées le 2026-08-06, quand `http.server` a cessé de suffire. L'ancien
+# fichier justifiait la stdlib ainsi : « l'API est en lecture seule ; si elle
+# devait un jour accepter des écritures ou de l'authentification, ce choix
+# serait à revoir ». Quatre routes acceptent aujourd'hui un corps POST, dont
+# deux produisent un chiffre en euros, et leur validation était écrite à la
+# main route par route.
+#
+# Ces deux-là ne touchent AUCUN calcul : elles transportent du JSON. Un
+# changement de version ne peut pas déplacer un chiffre publié — c'est
+# `test_resultats_publies.py` qui le garantit, et il ne les importe même pas.
+fastapi>=0.115
+uvicorn>=0.30
+python-dotenv>=1.2.2
+requests>=2.33.1
+
+# Vérification des jetons Supabase (ES256) côté serveur. L'extra
+# `crypto` apporte le support des courbes elliptiques ; sans lui, PyJWT
+# ne sait pas vérifier une signature asymétrique.
+PyJWT[crypto]>=2.12.1,<3
+
+# Dépendance de pandas, listée EXPLICITEMENT : un environnement s'est retrouvé
+# avec pandas présent mais dateutil absent (« ImportError: Unable to import
+# required dependency dateutil » au lancement de la chaîne d'agents). pip la
+# tire normalement tout seul, mais l'écrire ici garantit qu'un
+# `pip install -r requirements.txt` RÉPARE cet état au lieu de le déclarer sain.
+# `preflight.py` porte le diagnostic complet de cette panne.
+python-dateutil>=2.9
+
+# ---------------------------------------------------------------------------
+# Volontairement ABSENT de ce fichier
+# ---------------------------------------------------------------------------
+# Les tests utilisent `unittest`, bibliothèque standard : aucune dépendance de
+# test à installer. C'est un choix, pas un oubli — un filet qui exige un
+# `pip install` avant de tourner est un filet qu'on finit par ne plus lancer.
+#
+# Nuance depuis la bascule FastAPI : `fastapi.testclient` a besoin de `httpx`,
+# que `fastapi` tire déjà. Aucune ligne en plus ici, et surtout aucun
+# framework de test ajouté — la suite reste `python3 -m unittest discover`.

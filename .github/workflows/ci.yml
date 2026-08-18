@@ -1,0 +1,134 @@
+# Intégration continue — ce qu'une machine PROPRE arrive à faire du dépôt.
+#
+# ## Pourquoi ce fichier existe
+#
+# Le README peut annoncer « 657 tests passent » sans que ça prouve quoi que ce
+# soit sur une autre machine : les tests tournent là où les dépendances sont
+# déjà installées, où `data/` existe peut-être, où un serveur traîne sur le
+# port 8787. La question à laquelle personne ne pouvait répondre était :
+# **est-ce qu'un `git clone` suffit ?**
+#
+# Trois réponses, indépendantes, sur trois machines neuves :
+#
+#   - Python   : les tests hors ligne, sur trois versions de l'interpréteur ;
+#   - Frontend : le typecheck ET le build de production.
+#
+# ## Ce que cette CI ne fait PAS, et c'est délibéré
+#
+# Elle ne lance **aucune collecte**, **aucun appel de modèle**, **aucun accès
+# aux marchés**. Les tests du projet sont hors ligne par construction ; une CI
+# qui aurait besoin d'une clé Groq échouerait chez tout contributeur et
+# consommerait du quota à chaque poussée. Les secrets ne sont pas nécessaires
+# et ne sont donc pas déclarés — c'est une propriété, pas un oubli.
+#
+# Elle ne rejoue pas non plus les campagnes : `backtest_progress.json` et
+# `backtest_results.json` sont gelés, et `test_resultats_publies.py` vérifie
+# déjà qu'ils n'ont pas bougé. Le rejeu est dans les tests, pas dans le
+# pipeline.
+
+name: CI
+
+on:
+  push:
+    branches: ["**"]
+  pull_request:
+  # Permet de relancer à la main depuis l'onglet Actions, utile quand un
+  # service tiers a eu un incident et qu'on veut simplement réessayer.
+  workflow_dispatch:
+
+# Une poussée annule la précédente sur la même branche : sans ça, dix commits
+# d'affilée font tourner dix pipelines dont neuf sont périmés.
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  lint:
+    name: Ruff — lint
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      # Version ÉPINGLÉE, contrairement au reste du projet. Un linter qui
+      # ajoute une règle dans une version mineure ferait passer la CI au rouge
+      # sur un dépôt que personne n'a touché — c'est la façon la plus sûre
+      # d'apprendre à ignorer un signal.
+      - run: pip install ruff==0.15.8
+      # Les règles vivent dans `pyproject.toml`, pas ici : les répéter en
+      # arguments donnerait deux configurations, dont une qui ne s'applique
+      # qu'en CI.
+      - run: ruff check .
+      # ⚠ PAS de `ruff format --check`. Mesuré le 2026-08-06 : le formateur
+      # réécrirait 6 449 lignes dans 76 fichiers. Tant que ce reformatage n'a
+      # pas été fait en connaissance de cause — dans un commit qui ne fait que
+      # ça, campagne du bras C terminée — l'exiger ici rendrait la CI
+      # définitivement rouge. Voir `.pre-commit-config.yaml`.
+
+  python:
+    name: Tests Python (${{ matrix.python }})
+    runs-on: ubuntu-latest
+    strategy:
+      # `fail-fast: false` : quand 3.11 casse et pas 3.13, on veut le savoir
+      # dans la même exécution. S'arrêter au premier échec cacherait la moitié
+      # de l'information, or c'est justement l'écart entre versions qui
+      # intéresse — la reproductibilité du projet est mesurée sur DEUX
+      # environnements, et cette matrice en est la vérification continue.
+      fail-fast: false
+      matrix:
+        python: ["3.11", "3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+          cache: pip
+
+      - name: Installer les dépendances
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Contrôle d'environnement (preflight)
+        # Le module qui diagnostique « mauvais interpréteur ». Le lancer ici
+        # vérifie qu'il ne se déclenche PAS à tort sur un environnement sain —
+        # un garde-fou qui crie sur une installation correcte serait pire que
+        # pas de garde-fou.
+        run: python -c "from backend import preflight; assert preflight.diagnostic(preflight.MODULES_AGENTS) is None, preflight.diagnostic(preflight.MODULES_AGENTS)"
+
+      - name: Le filet complet, hors ligne
+        run: python -m unittest discover -s tests -v
+
+  frontend:
+    name: Web — typecheck et build
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+
+      # `npm ci` et non `npm install` : il installe EXACTEMENT le lockfile et
+      # échoue si `package.json` et `package-lock.json` divergent. C'est la
+      # seule façon de savoir qu'un clone frais obtient les mêmes versions.
+      - name: Installer
+        working-directory: frontend
+        run: npm ci
+
+      - name: Typecheck
+        working-directory: frontend
+        run: npx tsc --noEmit
+
+      - name: Build de production
+        working-directory: frontend
+        # Le build doit réussir SANS API : la page rend son écran de
+        # chargement côté serveur et va chercher les données depuis le
+        # navigateur. Si un jour le build se met à exiger le backend, c'est
+        # qu'une donnée est allée dans le rendu serveur — à savoir tout de
+        # suite, pas au déploiement.
+        run: npm run build

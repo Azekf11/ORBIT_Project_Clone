@@ -1,0 +1,73 @@
+# ============================================================================
+# Secrets — NE JAMAIS VERSIONNER
+# ============================================================================
+# `.env` contient de vraies clés d'API. Il ne doit sortir de cette machine
+# sous aucune forme : ni commit, ni archive, ni pièce jointe. Pour partager la
+# configuration, il y a `.env.example`, qui ne porte que des NOMS.
+#
+# ⚠ La négation compte : un `.env*` posé par un outil tiers avalerait
+# `.env.example`, le seul fichier d'environnement que ce dépôt DOIT versionner
+# — et il disparaîtrait en silence.
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# ============================================================================
+# Python
+# ============================================================================
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ============================================================================
+# Node / Next.js
+# ============================================================================
+node_modules/
+.next/
+out/
+.turbo/
+*.tsbuildinfo
+
+# ============================================================================
+# macOS
+# ============================================================================
+.DS_Store
+__MACOSX/
+
+# ============================================================================
+# Données produites par le projet
+# ============================================================================
+# Volontairement VERSIONNÉS malgré leur nature générée, parce qu'ils sont la
+# RÉFÉRENCE et que les reconstituer coûterait des jours de quota :
+#   backtest_progress.json           les 31 périodes de la campagne publiée
+#   backtest_results.json            le résultat cité par le rapport
+#   agents_campaign_progress.json    les 31 périodes de la chaîne à 10 agents
+#   agents_report.json               la dernière exécution, utile en démo
+#
+# En revanche, ce qui décrit un ÉTAT TRANSITOIRE reste dehors : versionner
+# l'état d'une exécution en cours ferait apparaître une modification à chaque
+# démonstration.
+agents_run_progress.json
+paper_portfolio.json
+
+# L'archive de prix USDT : elle se retélécharge en une commande
+# (`python3 -m backend.download_usdt_archive`), et pèse trop pour un dépôt.
+data/*.csv
+!data/README.md
+
+# Fichiers de travail temporaires
+*.tmp
+*.log
+
+# Journaux du lanceur (./demarrer.sh) — propres à chaque exécution.
+.demarrage/
+
+# État local du CLI Supabase : jamais versionné (contient l'URL du pooler).
+supabase/.temp/

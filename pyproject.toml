@@ -1,0 +1,150 @@
+# Métadonnées du projet, dépendances, et configuration des outils.
+#
+# ============================================================================
+# Pourquoi ce fichier COHABITE avec requirements.txt, au lieu de le remplacer
+# ============================================================================
+#
+# Deux déclarations de la même chose finissent toujours par diverger : c'est
+# le défaut que `chemins.py`, `_bareme_tout_compris` et `GET /api/profiles`
+# existent pour supprimer ailleurs dans ce dépôt. Le supprimer ici demanderait
+# d'effacer `requirements.txt` — et il est cité par la CI, par le message de
+# `preflight`, par README.md et par la mémoire musculaire de qui travaille
+# dessus.
+#
+# La règle du projet s'applique donc telle quelle : **deux déclarations sont
+# tolérées si, et seulement si, un test épingle leur égalité.**
+# `tests/test_dependances.py` compare paquet par paquet et spécificateur par
+# spécificateur. Ajouter une dépendance d'un seul côté fait échouer la suite.
+#
+# La RAISON de chaque borne reste dans `requirements.txt`, qui l'explique en
+# cinquante lignes. Les recopier ici en donnerait une deuxième version à
+# maintenir — exactement ce qu'on vient de dire de ne pas faire.
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "portefeuille-crypto-bl"
+version = "2.0.0"
+description = "Agent IA de gestion de portefeuille crypto : Black-Litterman alimenté par des vues de modèles de langage, backtesté sur 31 périodes"
+readme = "README.md"
+requires-python = ">=3.11"
+
+# ⚠ Miroir de `requirements.txt`, vérifié par `tests/test_dependances.py`.
+# Les fourchettes, et non des épinglages : figer `pandas==3.0.5` interdirait
+# l'environnement qui a réellement produit les chiffres publiés (3.0.2).
+dependencies = [
+    "numpy>=2.3.3,<3",
+    "pandas>=3.0.2,<4",
+    "scipy>=1.16.2,<2",
+    "PyPortfolioOpt>=1.6.0,<2",
+    "cvxpy>=1.9.2,<2",
+    "langgraph>=1.2.10",
+    "langchain-groq>=1.1.3",
+    "langchain-google-genai>=4.3.2",
+    "pydantic>=2.13.4",
+    "fastapi>=0.115",
+    "uvicorn>=0.30",
+    "python-dotenv>=1.2.2",
+    "requests>=2.33.1",
+    "PyJWT[crypto]>=2.12.1,<3",
+    "python-dateutil>=2.9",
+]
+
+[project.optional-dependencies]
+# Le seul outil de développement du projet. La suite de tests, elle, n'a
+# TOUJOURS aucune dépendance : `python3 -m unittest discover -s tests` tourne
+# sur une installation nue. C'est un choix — un filet qui exige un
+# `pip install` avant de tourner est un filet qu'on finit par ne plus lancer.
+dev = ["ruff>=0.9", "pre-commit>=4.0"]
+
+[project.scripts]
+# Les points d'entrée réels du projet, tels qu'on les tape déjà en `-m`.
+portefeuille-api = "backend.api:main"
+
+[tool.setuptools]
+# Les DONNÉES restent à la racine du dépôt et ne sont pas empaquetées : elles
+# sont citées par le rapport, gelées, et `backend/chemins.py` les cherche
+# relativement au dépôt. Voir `docs/research/` et `tests/test_chemins.py`.
+packages = ["backend", "backend.noyau", "backend.agents", "backend.service",
+            "backend.service.routes"]
+
+# ============================================================================
+# Ruff — lint et format
+# ============================================================================
+
+[tool.ruff]
+# 88 caractères : la valeur mesurée sur le dépôt existant. Le code s'écrit
+# déjà autour de 79-88, et descendre à 79 casserait des centaines de lignes de
+# commentaires français dont la longueur est un choix de lisibilité.
+line-length = 88
+target-version = "py311"
+extend-exclude = [
+    # Le site a son propre outillage (ESLint, tsc) : deux linters sur les mêmes
+    # fichiers produiraient deux verdicts sur un seul sujet.
+    "frontend",
+]
+
+[tool.ruff.lint]
+# Ensemble volontairement resserré. Ruff propose des centaines de règles ;
+# en activer beaucoup produirait un mur d'avertissements qu'on apprendrait à
+# ignorer, ce qui est pire que pas de lint du tout.
+#
+#   E, W  — les erreurs et avertissements pycodestyle
+#   F     — pyflakes : import inutilisé, variable non définie, f-string sans
+#           champ. C'est la famille qui attrape de VRAIS bugs, et c'est elle
+#           qui aurait vu `progress` appelé 24 fois sans être importé dans
+#           `backend/agents/graph.py` — le défaut qui a coûté une journée de
+#           collecte annoncée et jamais produite.
+#   I     — l'ordre des imports, déterministe donc sans débat.
+#   B     — flake8-bugbear : les pièges silencieux (défaut mutable, boucle qui
+#           capture une variable par référence).
+#   UP    — pyupgrade, borné par `target-version`.
+select = ["E", "W", "F", "I", "B"]
+
+ignore = [
+    # Les lignes trop longues sont laissées au formateur, qui sait couper le
+    # code mais pas la prose. Ce dépôt écrit ses raisons en français dans des
+    # docstrings et des tableaux Markdown ; les recouper à la main les rendrait
+    # illisibles pour gagner un avertissement.
+    "E501",
+    # `except Exception` est délibéré dans les routes : toute erreur doit
+    # revenir au client sous forme actionnable plutôt que de tuer la requête.
+    # Chaque occurrence porte déjà son `# noqa: BLE001` et son commentaire.
+    "B008",
+]
+
+[tool.ruff.lint.per-file-ignores]
+# ⚠ Ces exemptions ne sont PAS du confort. Chacune protège du code que
+# `ruff check --fix` supprimerait, et deux d'entre elles ont été trouvées en
+# vérifiant une par une les seize « imports inutilisés » signalés — pas en
+# faisant confiance à l'outil.
+#
+# Les deux façades ré-exportent : c'est leur unique raison d'être. Celle de
+# `black_litterman.py` le dit à la ligne 77 — « les modules tiers restent
+# accessibles sous `bl.pd`, `bl.np`, etc., des appelants les utilisent ainsi
+# depuis le début ». Les retirer casserait des appelants sans qu'aucune
+# compilation ne bronche.
+"backend/api.py" = ["F401", "E402"]
+"backend/black_litterman.py" = ["F401", "F403", "F405", "E402"]
+"backend/**/__init__.py" = ["F401"]
+
+# E402 partout dans `backend/` : les imports lourds sont DIFFÉRÉS exprès.
+# `pandas`, `pypfopt` et `langchain` sont chargés dans la fonction qui en a
+# besoin, pas au sommet du module — c'est ce qui garde le démarrage de l'API
+# rapide alors que la majorité des requêtes ne sert que des fichiers JSON.
+# Et `preflight` DOIT tourner avant le premier import lourd, ce qui impose un
+# import après du code exécutable.
+"backend/*.py" = ["E402"]
+"backend/**/*.py" = ["E402"]
+
+# Les tests importent au milieu d'une fonction pour la même raison, plus une
+# autre : exercer un import APRÈS avoir bricolé `sys.meta_path` (voir
+# `test_demarrage.TestLeTransportEstDiagnostique`).
+"tests/*" = ["E402"]
+
+[tool.ruff.format]
+# Guillemets doubles, comme le reste du dépôt.
+quote-style = "double"
+docstring-code-format = false

@@ -1,0 +1,501 @@
+{
+  "genere_le": "2026-08-13T09:57:36+00:00",
+  "experience": 19,
+  "preenregistrement": "experiments/preenregistrements/19-bornes-du-garde-fou.md",
+  "perimetre": "Contraintes STRUCTURELLES seulement : sans fenêtre de prix, ni la volatilité annualisée ni le pire scénario de stress ne sont évaluables. Le garde-fou du produit est au moins aussi contraignant.",
+  "taux_tout_compris": 0.0015,
+  "controle_de_fidelite": {
+    "rendement_net": 0.3237308786092101,
+    "rendement_brut": 0.3605940115483288,
+    "ecart_max": 0.0
+  },
+  "controle_du_temoin": {
+    "ecart_au_publie": 7.575981028073997e-06,
+    "source": "renormalisation des poids publiés"
+  },
+  "avant_garde_fou": {
+    "prudent": {
+      "periodes_non_conformes": 30,
+      "poids_max_par_actif": 30,
+      "part_stablecoin_min": 20,
+      "nombre_effectif_actifs_min": 23
+    },
+    "modere": {
+      "periodes_non_conformes": 27,
+      "poids_max_par_actif": 27,
+      "nombre_effectif_actifs_min": 20
+    },
+    "offensif": {
+      "periodes_non_conformes": 26,
+      "poids_max_par_actif": 20,
+      "nombre_effectif_actifs_min": 8,
+      "part_stablecoin_max": 11
+    }
+  },
+  "par_profil": {
+    "prudent": {
+      "rendement_brut": 0.5512263301948706,
+      "rendement_net": 0.5201385810311279,
+      "turnover_moyen": 0.42958447376332914,
+      "bornes": {
+        "poids_max_par_actif": 0.35,
+        "part_stablecoin_max": 0.5,
+        "part_stablecoin_min": 0.2,
+        "nombre_effectif_actifs_min": 2.5
+      },
+      "periodes_modifiees": 30,
+      "verdicts_non_conformes": 0,
+      "violations_residuelles": {},
+      "redistribution": {
+        "periodes_avec_redistribution": 30,
+        "gain_maximal_dune_ligne": 0.48117,
+        "lignes_sous_5pct_portees_au_dessus_de_30pct": 3,
+        "exemples": [
+          {
+            "actif": "USDT-USD",
+            "avant": 0.01883,
+            "apres": 0.5,
+            "gain": 0.48117
+          },
+          {
+            "actif": "USDT-USD",
+            "avant": 0.00577,
+            "apres": 0.30000000000000016,
+            "gain": 0.29423000000000016
+          },
+          {
+            "actif": "XRP-USD",
+            "avant": 0.0307,
+            "apres": 0.3111111111111111,
+            "gain": 0.2804111111111111
+          }
+        ]
+      },
+      "jackknife": {
+        "ecart_total": 0.19640770242191774,
+        "part_des_3_plus_influentes": 1.5766343868792685,
+        "ecart_sans_les_3_plus_influentes": -0.09338792583256161,
+        "le_signe_survit_au_retrait_des_3": false,
+        "periodes_qui_annulent_lecart_a_elles_seules": [],
+        "les_plus_influentes": [
+          {
+            "periode": "2024-12-26",
+            "ecart_restant": 0.07303596745148355,
+            "part_de_lecart": 0.6281410222161774
+          },
+          {
+            "periode": "2026-05-20",
+            "ecart_restant": 0.0746214359359656,
+            "part_de_lecart": 0.6200686886725764
+          },
+          {
+            "periode": "2024-10-27",
+            "ecart_restant": 0.13190256639195796,
+            "part_de_lecart": 0.3284246759905148
+          },
+          {
+            "periode": "2025-10-22",
+            "ecart_restant": 0.13191671515218295,
+            "part_de_lecart": 0.3283526382850148
+          },
+          {
+            "periode": "2025-07-24",
+            "ecart_restant": 0.13357772071311902,
+            "part_de_lecart": 0.31989571149215446
+          }
+        ]
+      }
+    },
+    "modere": {
+      "rendement_brut": 0.6472706815181191,
+      "rendement_net": 0.6090826279243169,
+      "turnover_moyen": 0.5023396706556729,
+      "bornes": {
+        "poids_max_par_actif": 0.45,
+        "part_stablecoin_max": 0.3,
+        "part_stablecoin_min": 0.0,
+        "nombre_effectif_actifs_min": 2.0
+      },
+      "periodes_modifiees": 27,
+      "verdicts_non_conformes": 0,
+      "violations_residuelles": {},
+      "redistribution": {
+        "periodes_avec_redistribution": 27,
+        "gain_maximal_dune_ligne": 0.4193,
+        "lignes_sous_5pct_portees_au_dessus_de_30pct": 1,
+        "exemples": [
+          {
+            "actif": "XRP-USD",
+            "avant": 0.0307,
+            "apres": 0.45,
+            "gain": 0.4193
+          }
+        ]
+      },
+      "jackknife": {
+        "ecart_total": 0.28535174931510676,
+        "part_des_3_plus_influentes": 1.3147531610661856,
+        "ecart_sans_les_3_plus_influentes": -0.06358018690211575,
+        "le_signe_survit_au_retrait_des_3": false,
+        "periodes_qui_annulent_lecart_a_elles_seules": [],
+        "les_plus_influentes": [
+          {
+            "periode": "2024-12-26",
+            "ecart_restant": 0.09290841422802876,
+            "part_de_lecart": 0.6744074131277452
+          },
+          {
+            "periode": "2025-07-24",
+            "ecart_restant": 0.1755884788661426,
+            "part_de_lecart": 0.3846595323575723
+          },
+          {
+            "periode": "2024-04-30",
+            "ecart_restant": 0.21239124042334656,
+            "part_de_lecart": 0.255686215580868
+          },
+          {
+            "periode": "2026-05-20",
+            "ecart_restant": 0.2196887972047663,
+            "part_de_lecart": 0.23011231670365725
+          },
+          {
+            "periode": "2026-06-19",
+            "ecart_restant": 0.2383662107579978,
+            "part_de_lecart": 0.16465831616551269
+          }
+        ]
+      }
+    },
+    "offensif": {
+      "rendement_brut": 0.5257311703813519,
+      "rendement_net": 0.4913091738700677,
+      "turnover_moyen": 0.49248693531324,
+      "bornes": {
+        "poids_max_par_actif": 0.6,
+        "part_stablecoin_max": 0.2,
+        "part_stablecoin_min": 0.0,
+        "nombre_effectif_actifs_min": 1.5
+      },
+      "periodes_modifiees": 26,
+      "verdicts_non_conformes": 0,
+      "violations_residuelles": {},
+      "redistribution": {
+        "periodes_avec_redistribution": 26,
+        "gain_maximal_dune_ligne": 0.3693000000000001,
+        "lignes_sous_5pct_portees_au_dessus_de_30pct": 1,
+        "exemples": [
+          {
+            "actif": "XRP-USD",
+            "avant": 0.0307,
+            "apres": 0.4000000000000001,
+            "gain": 0.3693000000000001
+          }
+        ]
+      },
+      "jackknife": {
+        "ecart_total": 0.16757829526085755,
+        "part_des_3_plus_influentes": 1.619351687296493,
+        "ecart_sans_les_3_plus_influentes": -0.08994679477552081,
+        "le_signe_survit_au_retrait_des_3": false,
+        "periodes_qui_annulent_lecart_a_elles_seules": [],
+        "les_plus_influentes": [
+          {
+            "periode": "2024-12-26",
+            "ecart_restant": 0.01087390171473479,
+            "part_de_lecart": 0.9351115149022841
+          },
+          {
+            "periode": "2025-07-24",
+            "ecart_restant": 0.09302114440410847,
+            "part_de_lecart": 0.4449093526144965
+          },
+          {
+            "periode": "2024-04-30",
+            "ecart_restant": 0.12747164447878978,
+            "part_de_lecart": 0.2393308197797126
+          },
+          {
+            "periode": "2026-05-20",
+            "ecart_restant": 0.13767320068438682,
+            "part_de_lecart": 0.1784544623151795
+          },
+          {
+            "periode": "2025-06-24",
+            "ecart_restant": 0.14175924273615115,
+            "part_de_lecart": 0.1540715788074802
+          }
+        ]
+      }
+    }
+  },
+  "balayage_du_plafond": [
+    {
+      "poids_max_par_actif": 0.2,
+      "rendement_brut": 0.4583879458369515,
+      "rendement_net": 0.44517981809076446,
+      "turnover_moyen": 0.19633589654996733,
+      "periodes_modifiees": 31,
+      "verdicts_non_conformes": 0
+    },
+    {
+      "poids_max_par_actif": 0.25,
+      "rendement_brut": 0.641981450194753,
+      "rendement_net": 0.6199521630745817,
+      "turnover_moyen": 0.2928881513496038,
+      "periodes_modifiees": 31,
+      "verdicts_non_conformes": 0
+    },
+    {
+      "poids_max_par_actif": 0.3,
+      "rendement_brut": 0.6769845126478968,
+      "rendement_net": 0.6481143941548055,
+      "turnover_moyen": 0.3743156121417386,
+      "periodes_modifiees": 30,
+      "verdicts_non_conformes": 0
+    },
+    {
+      "poids_max_par_actif": 0.35,
+      "rendement_brut": 0.6776445228693817,
+      "rendement_net": 0.6423637338955075,
+      "turnover_moyen": 0.455274085599171,
+      "periodes_modifiees": 30,
+      "verdicts_non_conformes": 0
+    },
+    {
+      "poids_max_par_actif": 0.4,
+      "rendement_brut": 0.6475025270866943,
+      "rendement_net": 0.6111760668296617,
+      "turnover_moyen": 0.4763952939086075,
+      "periodes_modifiees": 29,
+      "verdicts_non_conformes": 0
+    },
+    {
+      "poids_max_par_actif": 0.45,
+      "rendement_brut": 0.6472706815181191,
+      "rendement_net": 0.6090826279243169,
+      "turnover_moyen": 0.5023396706556729,
+      "periodes_modifiees": 27,
+      "verdicts_non_conformes": 0
+    },
+    {
+      "poids_max_par_actif": 0.5,
+      "rendement_brut": 0.6661692926939866,
+      "rendement_net": 0.6245801327223639,
+      "turnover_moyen": 0.5435136780829563,
+      "periodes_modifiees": 24,
+      "verdicts_non_conformes": 0
+    },
+    {
+      "poids_max_par_actif": 0.55,
+      "rendement_brut": 0.6275392705196841,
+      "rendement_net": 0.5876025803608584,
+      "turnover_moyen": 0.5351274095810077,
+      "periodes_modifiees": 22,
+      "verdicts_non_conformes": 6
+    },
+    {
+      "poids_max_par_actif": 0.6,
+      "rendement_brut": 0.58383877396025,
+      "rendement_net": 0.5451537997877185,
+      "turnover_moyen": 0.5327752567619645,
+      "periodes_modifiees": 20,
+      "verdicts_non_conformes": 7
+    },
+    {
+      "poids_max_par_actif": 0.65,
+      "rendement_brut": 0.5451009892438388,
+      "rendement_net": 0.5070351775973294,
+      "turnover_moyen": 0.5378497851883969,
+      "periodes_modifiees": 19,
+      "verdicts_non_conformes": 15
+    },
+    {
+      "poids_max_par_actif": 0.7,
+      "rendement_brut": 0.5296693596998747,
+      "rendement_net": 0.49162529862098014,
+      "turnover_moyen": 0.5434798491859323,
+      "periodes_modifiees": 14,
+      "verdicts_non_conformes": 20
+    },
+    {
+      "poids_max_par_actif": 0.75,
+      "rendement_brut": 0.49456372678546656,
+      "rendement_net": 0.4572500610072925,
+      "turnover_moyen": 0.5450156573067567,
+      "periodes_modifiees": 13,
+      "verdicts_non_conformes": 20
+    },
+    {
+      "poids_max_par_actif": 0.8,
+      "rendement_brut": 0.4563371755668888,
+      "rendement_net": 0.4192875447600162,
+      "turnover_moyen": 0.5541572631910132,
+      "periodes_modifiees": 8,
+      "verdicts_non_conformes": 20
+    },
+    {
+      "poids_max_par_actif": 0.85,
+      "rendement_brut": 0.4231098873799901,
+      "rendement_net": 0.3861620393914722,
+      "turnover_moyen": 0.5651552561728815,
+      "periodes_modifiees": 6,
+      "verdicts_non_conformes": 20
+    },
+    {
+      "poids_max_par_actif": 0.9,
+      "rendement_brut": 0.3887330159761937,
+      "rendement_net": 0.35200924403007705,
+      "turnover_moyen": 0.5752432792362948,
+      "periodes_modifiees": 3,
+      "verdicts_non_conformes": 20
+    },
+    {
+      "poids_max_par_actif": 0.95,
+      "rendement_brut": 0.3684506809396737,
+      "rendement_net": 0.33170557072243056,
+      "turnover_moyen": 0.5831619165523542,
+      "periodes_modifiees": 3,
+      "verdicts_non_conformes": 20
+    },
+    {
+      "poids_max_par_actif": 1.0,
+      "rendement_brut": 0.36060173700590603,
+      "rendement_net": 0.3237384545902382,
+      "turnover_moyen": 0.5877933185899323,
+      "periodes_modifiees": 0,
+      "verdicts_non_conformes": 20
+    }
+  ],
+  "auto_coherence": {
+    "prudent": {
+      "allocations_testees": 10626,
+      "contre_exemples": [],
+      "auto_coherent": true,
+      "marges_les_plus_serrees": {
+        "poids_max_actif_risque": 0.35000000000000003,
+        "part_stablecoins": 0.5000000000000001,
+        "nombre_effectif_actifs_min_atteint": 2.531645569620253
+      }
+    },
+    "modere": {
+      "allocations_testees": 10626,
+      "contre_exemples": [],
+      "auto_coherent": true,
+      "marges_les_plus_serrees": {
+        "poids_max_actif_risque": 0.45000000000000007,
+        "part_stablecoins": 0.30000000000000004,
+        "nombre_effectif_actifs_min_atteint": 2.4096385542168672
+      }
+    },
+    "offensif": {
+      "allocations_testees": 10626,
+      "contre_exemples": [],
+      "auto_coherent": true,
+      "marges_les_plus_serrees": {
+        "poids_max_actif_risque": 0.6000000000000001,
+        "part_stablecoins": 0.20000000000000007,
+        "nombre_effectif_actifs_min_atteint": 1.9230769230769227
+      }
+    }
+  },
+  "synthese": {
+    "net_publie": 0.3237308786092101,
+    "net_sous_garde_fou_modere": 0.6090826279243169,
+    "ecart_au_publie_pts": {
+      "prudent": 19.640770242191774,
+      "modere": 28.535174931510674,
+      "offensif": 16.757829526085754
+    },
+    "courbe_monotone_croissante": false,
+    "inversions_de_pente": [
+      {
+        "de": 0.3,
+        "a": 0.35,
+        "delta": -0.005750660259298046
+      },
+      {
+        "de": 0.35,
+        "a": 0.4,
+        "delta": -0.031187667065845748
+      },
+      {
+        "de": 0.4,
+        "a": 0.45,
+        "delta": -0.0020934389053448577
+      },
+      {
+        "de": 0.5,
+        "a": 0.55,
+        "delta": -0.03697755236150546
+      },
+      {
+        "de": 0.55,
+        "a": 0.6,
+        "delta": -0.042448780573139944
+      },
+      {
+        "de": 0.6,
+        "a": 0.65,
+        "delta": -0.038118622190389084
+      },
+      {
+        "de": 0.65,
+        "a": 0.7,
+        "delta": -0.015409878976349267
+      },
+      {
+        "de": 0.7,
+        "a": 0.75,
+        "delta": -0.03437523761368766
+      },
+      {
+        "de": 0.75,
+        "a": 0.8,
+        "delta": -0.03796251624727631
+      },
+      {
+        "de": 0.8,
+        "a": 0.85,
+        "delta": -0.03312550536854397
+      },
+      {
+        "de": 0.85,
+        "a": 0.9,
+        "delta": -0.03415279536139515
+      },
+      {
+        "de": 0.9,
+        "a": 0.95,
+        "delta": -0.020303673307646486
+      },
+      {
+        "de": 0.95,
+        "a": 1.0,
+        "delta": -0.007967116132192364
+      }
+    ],
+    "45_est_un_maximum_local": false,
+    "45_est_un_minimum_local": true,
+    "plafond_le_plus_rentable": 0.3,
+    "net_au_plafond_le_plus_rentable": 0.6481143941548055,
+    "ce_que_45_coute_face_au_meilleur_pts": 3.903176623048865,
+    "amplitude_du_balayage_pts": 32.43759395645674,
+    "tous_les_profils_auto_coherents": true,
+    "lignes_marginales_portees_au_plafond": {
+      "prudent": 3,
+      "modere": 1,
+      "offensif": 1
+    },
+    "ecart_sans_les_3_plus_influentes_pts": {
+      "prudent": -9.338792583256161,
+      "modere": -6.358018690211575,
+      "offensif": -8.994679477552081
+    },
+    "le_signe_de_lecart_survit_au_jackknife": {
+      "prudent": false,
+      "modere": false,
+      "offensif": false
+    }
+  }
+}

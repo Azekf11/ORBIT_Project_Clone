@@ -1,0 +1,63 @@
+# Ce qui tourne AVANT chaque commit.
+#
+#     pip install pre-commit && pre-commit install
+#     pre-commit run --all-files     # pour voir l'état sans committer
+#
+# ============================================================================
+# Ce qu'il y a ici, et surtout ce qu'il n'y a PAS
+# ============================================================================
+#
+# **`ruff format` est absent, délibérément.** Mesuré le 2026-08-06 :
+# `ruff format --diff` réécrirait **6 449 lignes dans 76 fichiers**. Ce n'est
+# pas un détail d'outillage, c'est une décision :
+#
+#   - `git blame` deviendrait inutilisable sur le moteur quantitatif, dont
+#     chaque ligne porte une raison écrite dans `docs/research/` ;
+#   - le hook reformaterait le fichier ENTIER dès qu'on en touche une ligne,
+#     donc chaque petit correctif traînerait derrière lui des centaines de
+#     lignes sans rapport ;
+#   - et la campagne du bras C tourne sur ces fichiers.
+#
+# Le formateur est configuré dans `pyproject.toml` et disponible d'une
+# commande (`ruff format .`) : c'est un choix à prendre en connaissance de
+# cause, campagne terminée, dans un commit qui ne fait que ça.
+#
+# **Le lint, lui, est ici** — parce qu'il attrape de vrais défauts. C'est la
+# famille `F` qui aurait vu `progress` appelé vingt-quatre fois sans être
+# importé dans `backend/agents/graph.py` : le premier nœud levait `NameError` à
+# chaque période, les 576 tests passaient, et la collecte annoncée n'a jamais
+# produit une seule ligne.
+
+repos:
+  - repo: https://github.com/astral-sh/ruff-pre-commit
+    rev: v0.15.8
+    hooks:
+      - id: ruff
+        name: ruff — lint (règles de pyproject.toml)
+        args: [--fix]
+
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v6.0.0
+    hooks:
+      # ⚠ LE hook qui compte pour ce projet. Les clés d'origine ont déjà été
+      # partagées hors de la machine dans une archive (2026-08-01), et il a
+      # fallu les régénérer chez les quatre fournisseurs. Un secret committé
+      # reste dans l'historique même après suppression.
+      - id: detect-private-key
+      - id: check-added-large-files
+        name: refuser un fichier de plus de 2 Mo
+        # Les JSON publiés font 15 à 105 Ko ; `data/` n'est pas versionné et
+        # `frontend/node_modules` non plus. Un fichier de 2 Mo dans un commit est
+        # donc une erreur, pas un cas limite.
+        args: [--maxkb=2048]
+      - id: check-yaml
+      - id: check-toml
+      - id: check-merge-conflict
+      - id: end-of-file-fixer
+        # Les JSON publiés sont GELÉS et comparés octet à octet par
+        # `test_resultats_publies.py` et par les rejeux d'analyses. Leur
+        # ajouter un saut de ligne final ferait échouer la seule vérification
+        # qui garantit que les chiffres publiés n'ont pas bougé.
+        exclude: '\.json$'
+      - id: trailing-whitespace
+        exclude: '\.json$'

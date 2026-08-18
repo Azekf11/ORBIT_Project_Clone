@@ -1,0 +1,335 @@
+@import "tailwindcss";
+
+/* ============================================================================
+   NOIR ÉDITORIAL — jetons de thème
+   ============================================================================
+   Direction refaite. L'ancienne — noir grisé, cyan électrique, violet, cartes
+   de verre dépoli — est la signature visuelle par défaut de tout dashboard
+   composé par un assistant. Elle se reconnaît en une seconde, et c'est
+   exactement ce qu'un site payé cher ne doit pas être.
+
+   Trois règles portent la nouvelle direction :
+
+   1. **Le noir est VRAI noir.** Un gris « presque noir » rend terne sur un
+      écran OLED. Le vrai noir laisse la typographie porter toute la lumière.
+
+   2. **Pas de boîte.** Ce qui sépare deux blocs est un FILET d'un pixel ou du
+      vide — jamais un rectangle arrondi avec bordure et fond translucide. Une
+      valeur importante se compose en très grand, elle ne se range pas dans un
+      cadre.
+
+   3. **La couleur est rare et vient de la donnée.** L'encre est un blanc
+      légèrement chaud, l'accent unique est un bleu sobre, et les teintes
+      saturées appartiennent aux actifs — elles portent une information, donc
+      elles ont le droit d'exister.
+
+   Les valeurs d'encre (#f5f5f7, #86868b) sont celles d'apple.com : elles ont
+   été calibrées pour rester lisibles sans jamais vibrer sur du noir.
+   ========================================================================== */
+
+@theme {
+  /* Le nom `quant-cyan` est conservé — il est employé partout, et le
+     renommer produirait un diff illisible sans rien changer au rendu. Sa
+     VALEUR, elle, en est à sa quatrième vie : cyan électrique → bleu sobre →
+     vert menthe → bleu électrique.
+
+     ⚠️ RETOUR AU BLEU après un aller-retour par le menthe (2026-08-11), et
+     la raison n'est PAS le contraste — le menthe rendait 11,28:1 contre 6,96.
+     C'est la GRAMMAIRE : bleu = interaction, vert = valeur positive, rouge =
+     risque, violet = IA. Un accent vert vole au vert sémantique son seul
+     travail, et l'écran ne peut plus dire « ceci est cliquable » d'une
+     couleur qui ne veut dire que ça. La lisibilité, elle, s'est réglée à sa
+     vraie place : les gris de service, deux crans plus haut (voir plus bas).
+     #3d9bff plutôt que l'ancien #2997ff : même famille, un cran plus clair —
+     7,33:1 au lieu de 6,96, mesuré. */
+  --color-quant-cyan: #3d9bff;
+  --color-quant-cyan-dim: #1c5e9e;
+  --color-quant-violet: #bf5af2;
+  --color-quant-amber: #ffd60a;
+
+  /* Sémantique. Vert et rouge système : lisibles sur noir sans fluorescence. */
+  --color-quant-up: #30d158;
+  --color-quant-down: #ff453a;
+
+  /* Les gris de service, RELEVÉS — passe d'accessibilité du 2026-08-10.
+     Retour utilisateur : « le texte gris sur noir est flou et fatigant », et
+     la mesure lui donne raison : neutral-600 d'usine (#525252) rend 2,69:1
+     sur noir — très au-dessous du seuil AA de 4,5:1, sur des légendes en
+     10 px. Corriger ICI, dans les jetons, relève tout le site d'un coup en
+     PRÉSERVANT la hiérarchie (500 reste plus clair que 600, etc.) — corriger
+     classe par classe aurait produit des dizaines de diffs et des oublis.
+     Teinte légèrement bleutée, la même famille que l'encre secondaire
+     #86868b déjà employée. Mesuré sur fond noir :
+       500 → 6,97:1 (texte secondaire, AA large marge)
+       600 → 4,93:1 (légendes et étiquettes, AA)
+       700 → 3,07:1 (placeholders et inactifs — exemptés WCAG, mais lisibles)
+     La hiérarchie à quatre niveaux : primaire #f5f5f7 (19,3:1) →
+     secondaire → métadonnées → inactif.
+
+     SECOND RELÈVEMENT, 2026-08-10 au soir — retour : « le gris secondaire
+     fatigue encore ». Mesuré avant de bouger : 500 rendait 6,97:1, 600
+     4,93:1 — au-dessus du seuil AA, mais 500 est le gris des PARAGRAPHES de
+     lecture des pages produit, en 12,5–13,5 px, et une page entière s'y lit.
+     Relevé d'un cran en gardant l'ORDRE des quatre niveaux (400 d'usine vaut
+     8,13:1, 500 doit rester au-dessous) :
+       500 → 7,81:1 (#9d9da6)   600 → 5,74:1 (#85858e)   700 inchangé
+     Toujours ICI, dans les jetons : classe par classe produirait des oublis. */
+  --color-neutral-500: #9d9da6;
+  --color-neutral-600: #85858e;
+  --color-neutral-700: #74747e;
+
+  --font-sans: var(--font-display), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-mono), ui-monospace, SFMono-Regular, monospace;
+}
+
+:root {
+  color-scheme: dark;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #000;
+  color: #f5f5f7;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  overflow-x: hidden;
+}
+
+/* ----------------------------------------------------------------------------
+   Composition typographique
+   ----------------------------------------------------------------------------
+   Le crénage négatif est ce qui distingue un titre COMPOSÉ d'un titre
+   simplement agrandi. Plus le corps est grand, plus il faut resserrer : à
+   120 px, un espacement neutre laisse des trous béants entre les lettres.
+   La progression ci-dessous suit celle des pages produit d'Apple. */
+
+.display-xl {
+  font-size: clamp(2.6rem, 7.4vw, 7.6rem);
+  line-height: 0.94;
+  letter-spacing: -0.045em;
+  font-weight: 600;
+}
+.display-l {
+  font-size: clamp(2.1rem, 5.2vw, 4.6rem);
+  line-height: 1.02;
+  letter-spacing: -0.038em;
+  font-weight: 600;
+}
+.display-m {
+  font-size: clamp(1.55rem, 3.1vw, 2.5rem);
+  line-height: 1.1;
+  letter-spacing: -0.028em;
+  font-weight: 600;
+}
+
+/* Le chiffre-vedette : composé encore plus serré que le titre, parce qu'un
+   chiffre n'a ni jambage ni ascendante pour aérer la ligne. */
+.chiffre-xl {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: clamp(3rem, 10.5vw, 10.5rem);
+  line-height: 0.88;
+  letter-spacing: -0.055em;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums lining-nums;
+}
+
+/* Surtitre. Le seul endroit où l'espacement POSITIF se justifie : en très
+   petit et en capitales, les lettres se collent sans lui. */
+.surtitre {
+  font-size: 0.6875rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  font-weight: 500;
+}
+
+/* Mesure de lecture. Au-delà d'environ 68 caractères, l'œil perd la ligne au
+   retour — c'est une limite de lisibilité, pas une préférence. */
+.mesure { max-width: 62ch; }
+.mesure-large { max-width: 78ch; }
+
+/* Le filet remplace la bordure des cartes : il sépare sans enfermer. */
+/* Deux scènes qui se suivent se CHEVAUCHENT d'un écran.
+
+   Sans cette règle, chaque scène finit par un écran plein de noir : son
+   enfant collant se décolle un écran avant la fin de la section et parcourt
+   cette distance à progression 1, donc éteint par son propre fondu de sortie.
+   Mesuré dans le navigateur — 900 à 1200 px de vide entre les chapitres.
+
+   Le sélecteur d'adjacence est la formulation exacte du besoin : il ne
+   remonte QUE le début d'une scène qui en suit une autre. Une marge basse
+   posée sur chaque scène remonterait aussi ce qui vient APRÈS le récit —
+   l'atelier de recommandation passait alors sous la scène du risque. */
+.scene + .scene { margin-top: -100vh; }
+
+.filet { border-top: 1px solid rgb(255 255 255 / 0.09); }
+.filet-bas { border-bottom: 1px solid rgb(255 255 255 / 0.09); }
+
+/* Filet qui s'éteint aux extrémités. Un trait qui bute sur le bord dessine
+   une boîte ; un trait qui s'efface sépare. */
+.filet-fondu {
+  height: 1px;
+  background: linear-gradient(90deg, transparent,
+    rgb(255 255 255 / 0.17) 16%, rgb(255 255 255 / 0.17) 84%, transparent);
+}
+
+/* ----------------------------------------------------------------------------
+   GRAIN
+   ----------------------------------------------------------------------------
+   Le détail qui change le plus sur un fond sombre, et celui qu'on oublie
+   toujours. Un noir parfaitement lisse trahit le rendu informatique ; un
+   grain très fin lui donne une matière, casse les bandes visibles dans les
+   grands dégradés, et fait lire « pellicule » plutôt que « écran ».
+
+   Le bruit vient d'un filtre SVG en ligne : aucune image à télécharger,
+   aucune ressource distante. L'opacité est minuscule — au-delà de 4 %, ça
+   devient un effet et non une texture. */
+.grain::after {
+  content: "";
+  position: absolute;
+  inset: -40%;
+  pointer-events: none;
+  opacity: 0.038;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.86' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* Chiffres tabulaires sur toute donnée : sans ça les colonnes dansent au
+   rafraîchissement et les décimales ne s'alignent plus. */
+.tnum {
+  font-variant-numeric: tabular-nums lining-nums;
+  font-feature-settings: "tnum" 1, "lnum" 1;
+}
+
+/* Halo lumineux derrière les chiffres importants. Volontairement discret :
+   au-delà, ça vire au néon et l'interface perd sa crédibilité. */
+.glow-cyan {
+  text-shadow: 0 0 24px rgb(34 211 238 / 0.35), 0 0 60px rgb(34 211 238 / 0.12);
+}
+.glow-soft {
+  text-shadow: 0 0 28px rgb(255 255 255 / 0.18);
+}
+
+
+/* Grille technique de fond, très atténuée. Elle donne une assise à la mise
+   en page sans jamais entrer en concurrence avec les données. */
+.grid-backdrop {
+  background-image:
+    linear-gradient(to right, rgb(255 255 255 / 0.016) 1px, transparent 1px),
+    linear-gradient(to bottom, rgb(255 255 255 / 0.016) 1px, transparent 1px);
+  background-size: 96px 96px;
+  mask-image: radial-gradient(ellipse 90% 55% at 50% 0%, #000 35%, transparent 100%);
+}
+
+::selection {
+  background: rgb(41 151 255 / 0.34);
+  color: #fff;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgb(255 255 255 / 0.1);
+  border-radius: 999px;
+  border: 3px solid transparent;
+  background-clip: content-box;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgb(255 255 255 / 0.18);
+  background-clip: content-box;
+}
+
+/* ----------------------------------------------------------------------------
+   ORBIT LOADER — le camion (components/ui/orbit-loader.tsx)
+   ----------------------------------------------------------------------------
+   Les animations vivent ICI et pas dans le composant : c'est le système CSS
+   du projet, et la garde `prefers-reduced-motion` globale ci-dessous les
+   neutralise toutes d'office — le camion s'arrête, l'information reste. */
+.orbit-loader .ol-route {
+  animation: ol-route 0.45s linear infinite;
+}
+.orbit-loader .ol-roue {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: ol-roue 0.7s linear infinite;
+}
+.orbit-loader .ol-caisse {
+  animation: ol-caisse 0.9s ease-in-out infinite;
+}
+.orbit-loader .ol-vitesse {
+  animation: ol-vitesse 0.8s ease-out infinite;
+}
+.orbit-loader .ol-vitesse-2 {
+  animation-delay: 0.35s;
+}
+@keyframes ol-route {
+  to { stroke-dashoffset: -18; }
+}
+@keyframes ol-roue {
+  to { transform: rotate(360deg); }
+}
+@keyframes ol-caisse {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-1px); }
+}
+@keyframes ol-vitesse {
+  0% { opacity: 0; transform: translateX(5px); }
+  30% { opacity: 0.7; }
+  100% { opacity: 0; transform: translateX(-9px); }
+}
+
+/* ----------------------------------------------------------------------------
+   SCÈNE DES AGENTS — l'anneau d'un agent AU TRAVAIL
+   ----------------------------------------------------------------------------
+   ⚠️ Ce battement était animé par Motion sur l'attribut SVG `r`, et le
+   parcours H l'a attrapé : « <circle> attribute r: Expected length,
+   "undefined" ». La scène se re-rend à chaque mouvement du pointeur, donc le
+   rayon cible change pendant que l'animation tourne, et la ré-résolution des
+   images-clés écrit un instant une valeur vide. Une transformation CSS n'a pas
+   ce problème — elle ne touche pas la géométrie, elle est composée par le GPU,
+   et la garde `prefers-reduced-motion` ci-dessous la neutralise d'office. */
+.agent-pouls {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: agent-pouls 1.8s ease-out infinite;
+}
+@keyframes agent-pouls {
+  from { transform: scale(1); opacity: 0.55; }
+  to { transform: scale(2.1); opacity: 0; }
+}
+
+/* « move the pointer to look around » n'est vrai qu'avec une SOURIS : au
+   doigt, la scène ne s'incline pas (le geste appartient au défilement), et
+   sous mouvement réduit elle ne s'incline jamais. Annoncer un geste qui ne
+   fait rien envoie le lecteur essayer, échouer, et conclure que l'écran est
+   cassé. La phrase n'apparaît donc que là où elle est vraie. */
+.indice-pointeur {
+  display: none;
+}
+@media (hover: hover) and (pointer: fine) {
+  .indice-pointeur {
+    display: inline;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .indice-pointeur {
+    display: none;
+  }
+}
+
+/* Respect de la préférence système : toute l'animation d'entrée est
+   décorative, elle ne doit jamais gêner quelqu'un qui l'a désactivée. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

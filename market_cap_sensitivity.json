@@ -1,0 +1,1292 @@
+{
+  "source": "agents_report.json (bl_diagnostics) + backtest_results.json",
+  "horizon_jours": 30,
+  "delta": 2.5,
+  "n_periodes_correlation": 31,
+  "capitalisations": {
+    "BTC-USD": 1263936490408.0,
+    "ETH-USD": 225891665439.0,
+    "SOL-USD": 42475467069.0,
+    "XRP-USD": 66811717733.0,
+    "USDT-USD": 183648724753.0
+  },
+  "invariance_echelle": {
+    "ecarts": {
+      "0.5": 0.0,
+      "2.0": 0.0,
+      "10.0": 0.0
+    },
+    "invariance_verifiee": true
+  },
+  "sensibilite": {
+    "allocation_de_reference": {
+      "BTC-USD": 0.0,
+      "ETH-USD": 0.38955,
+      "SOL-USD": 0.0,
+      "XRP-USD": 0.61045,
+      "USDT-USD": 0.0
+    },
+    "par_actif": {
+      "BTC-USD": {
+        "points": [
+          {
+            "erreur_supply": 0.0,
+            "poids": {
+              "BTC-USD": 0.0,
+              "ETH-USD": 0.38955,
+              "SOL-USD": 0.0,
+              "XRP-USD": 0.61045,
+              "USDT-USD": 0.0
+            },
+            "ecart_l1": 0.0
+          },
+          {
+            "erreur_supply": 0.02,
+            "poids": {
+              "BTC-USD": 0.0,
+              "ETH-USD": 0.3897,
+              "SOL-USD": 0.0,
+              "XRP-USD": 0.6103,
+              "USDT-USD": 0.0
+            },
+            "ecart_l1": 0.000150000000000039
+          },
+          {
+            "erreur_supply": 0.04,
+            "poids": {
+              "BTC-USD": 0.0,
+              "ETH-USD": 0.38984,
+              "SOL-USD": 0.0,
+              "XRP-USD": 0.61016,
+              "USDT-USD": 0.0
+            },
+            "ecart_l1": 0.00029000000000001247
+          },
+          {
+            "erreur_supply": 0.06,
+            "poids": {
+              "BTC-USD": 0.0,
+              "ETH-USD": 0.38999,
+              "SOL-USD": 0.0,
+              "XRP-USD": 0.61001,
+              "USDT-USD": 0.0
+            },
+            "ecart_l1": 0.00043999999999999595
+          },
+          {
+            "erreur_supply": 0.08,
+            "poids": {
+              "BTC-USD": 0.0,
+              "ETH-USD": 0.39015,
+              "SOL-USD": 0.0,
+              "XRP-USD": 0.60985,
+              "USDT-USD": 0.0
+            },
+            "ecart_l1": 0.0006000000000000172
+          },
+          {
+            "erreur_supply": 0.1,
+            "poids": {
+              "BTC-USD": 0.0,
+              "ETH-USD": 0.39031,
+              "SOL-USD": 0.0,
+              "XRP-USD": 0.60969,
+              "USDT-USD": 0.0
+            },
+            "ecart_l1": 0.0007600000000000384
+          },
+          {
+            "erreur_supply": 0.12,
+            "poids": {
+              "BTC-USD": 0.0,
+              "ETH-USD": 0.39047,
+              "SOL-USD": 0.0,
+              "XRP-USD": 0.60953,
+              "USDT-USD": 0.0
+            },
+            "ecart_l1": 0.0009200000000000041
+          },
+          {
+            "erreur_supply": 0.14,
+            "poids": {
+              "BTC-USD": 0.0,
+              "ETH-USD": 0.39064,
+              "SOL-USD": 0.0,
+              "XRP-USD": 0.60936,
+              "USDT-USD": 0.0
+            },
+            "ecart_l1": 0.0010900000000000076
+          },
+          {
+            "erreur_supply": 0.16,
+            "poids": {
+              "BTC-USD": 0.0,
+              "ETH-USD": 0.39082,
+              "SOL-USD": 0.0,
+              "XRP-USD": 0.60918,
+              "USDT-USD": 0.0
+            },
+            "ecart_l1": 0.0012699999999999934
+          },
+          {
+            "erreur_supply": 0.18,
+            "poids": {
+              "BTC-USD": 0.0,
+              "ETH-USD": 0.391,
+              "SOL-USD": 0.0,
+              "XRP-USD": 0.609,
+              "USDT-USD": 0.0
+            },
+            "ecart_l1": 0.0014500000000000346
+          },
+          {
+            "erreur_supply": 0.2,
+            "poids": {
+              "BTC-USD": 0.0,
+              "ETH-USD": 0.39118,
+              "SOL-USD": 0.0,
+              "XRP-USD": 0.60882,
+              "USDT-USD": 0.0
+            },
+            "ecart_l1": 0.0016300000000000203
+          },
+          {
+            "erreur_supply": 0.22,
+            "poids": {
+              "BTC-USD": 0.0,
+              "ETH-USD": 0.39138,
+              "SOL-USD": 0.0,
+              "XRP-USD": 0.60862,
+              "USDT-USD": 0.0
+            },
+            "ecart_l1": 0.0018299999999999983
+          },
+          {
+            "erreur_supply": 0.24,
+            "poids": {
+              "BTC-USD": 0.0,
+              "ETH-USD": 0.39158,
+              "SOL-USD": 0.0,
+              "XRP-USD": 0.60842,
+              "USDT-USD": 0.0
+            },
+            "ecart_l1": 0.0020300000000000318
+          },
+          {
+            "erreur_supply": 0.26,
+            "poids": {
+              "BTC-USD": 0.0,
+              "ETH-USD": 0.39178,
+              "SOL-USD": 0.0,
+              "XRP-USD": 0.60822,
+              "USDT-USD": 0.0
+            },
+            "ecart_l1": 0.0022300000000000375
+          },
+          {
+            "erreur_supply": 0.28,
+            "poids": {
+              "BTC-USD": 0.0,
+              "ETH-USD": 0.392,
+              "SOL-USD": 0.0,
+              "XRP-USD": 0.608,
+              "USDT-USD": 0.0
+            },
+            "ecart_l1": 0.0024500000000000355
+          },
+          {
+            "erreur_supply": 0.3,
+            "poids": {
+              "BTC-USD": 0.0,
+              "ETH-USD": 0.39222,
+              "SOL-USD": 0.0,
+              "XRP-USD": 0.60778,
+              "USDT-USD": 0.0
+            },
+            "ecart_l1": 0.0026700000000000335
+          },
+          {
+            "erreur_supply": 0.32,
+            "poids": {
+              "BTC-USD": 0.0,
+              "ETH-USD": 0.39245,
+              "SOL-USD": 0.0,
+              "XRP-USD": 0.60755,
+              "USDT-USD": 0.0
+            },
+            "ecart_l1": 0.0029000000000000137
+          },
+          {
+            "erreur_supply": 0.34,
+            "poids": {
+              "BTC-USD": 0.0,
+              "ETH-USD": 0.39268,
+              "SOL-USD": 0.0,
+              "XRP-USD": 0.60732,
+              "USDT-USD": 0.0
+            },
+            "ecart_l1": 0.0031300000000000217
+          },
+          {
+            "erreur_supply": 0.36,
+            "poids": {
+              "BTC-USD": 0.0,
+              "ETH-USD": 0.39293,
+              "SOL-USD": 0.0,
+              "XRP-USD": 0.60707,
+              "USDT-USD": 0.0
+            },
+            "ecart_l1": 0.003380000000000022
+          },
+          {
+            "erreur_supply": 0.38,
+            "poids": {
+              "BTC-USD": 0.0,
+              "ETH-USD": 0.39319,
+              "SOL-USD": 0.0,
+              "XRP-USD": 0.60681,
+              "USDT-USD": 0.0
+            },
+            "ecart_l1": 0.003640000000000032
+          },
+          {
+            "erreur_supply": 0.4,
+            "poids": {
+              "BTC-USD": 0.0,
+              "ETH-USD": 0.39345,
+              "SOL-USD": 0.0,
+              "XRP-USD": 0.60655,
+              "USDT-USD": 0.0
+            },
+            "ecart_l1": 0.0039000000000000146
+          }
+        ],
+        "ecart_max": 0.0039000000000000146,
+        "erreur_au_max": 0.4,
+        "elasticite_locale": 0.0075000000000019496
+      },
+      "ETH-USD": {
+        "points": [
+          {
+            "erreur_supply": 0.0,
+            "poids": {
+              "BTC-USD": 0.0,
+              "ETH-USD": 0.38955,
+              "SOL-USD": 0.0,
+              "XRP-USD": 0.61045,
+              "USDT-USD": 0.0
+            },
+            "ecart_l1": 0.0
+          },
+          {
+            "erreur_supply": 0.02,
+            "poids": {
+              "BTC-USD": 0.0,
+              "ETH-USD": 0.38932,
+              "SOL-USD": 0.0,
+              "XRP-USD": 0.61068,
+              "USDT-USD": 0.0
+            },
+            "ecart_l1": 0.00022999999999998022
+          },
+          {
+            "erreur_supply": 0.04,
+            "poids": {
+              "BTC-USD": 0.0,
+              "ETH-USD": 0.38908,
+              "SOL-USD": 0.0,
+              "XRP-USD": 0.61092,
+              "USDT-USD": 0.0
+            },
+            "ecart_l1": 0.0004699999999999982
+          },
+          {
+            "erreur_supply": 0.06,
+            "poids": {
+              "BTC-USD": 0.0,
+              "ETH-USD": 0.38884,
+              "SOL-USD": 0.0,
+              "XRP-USD": 0.61116,
+              "USDT-USD": 0.0
+            },
+            "ecart_l1": 0.0007099999999999884
+          },
+          {
+            "erreur_supply": 0.08,
+            "poids": {
+              "BTC-USD": 0.0,
+              "ETH-USD": 0.38861,
+              "SOL-USD": 0.0,
+              "XRP-USD": 0.61139,
+              "USDT-USD": 0.0
+            },
+            "ecart_l1": 0.0009399999999999686
+          },
+          {
+            "erreur_supply": 0.1,
+            "poids": {
+              "BTC-USD": 0.0,
+              "ETH-USD": 0.38836,
+              "SOL-USD": 0.0,
+              "XRP-USD": 0.61164,
+              "USDT-USD": 0.0
+            },
+            "ecart_l1": 0.0011899999999999689
+          },
+          {
+            "erreur_supply": 0.12,
+            "poids": {
+              "BTC-USD": 0.0,
+              "ETH-USD": 0.38812,
+              "SOL-USD": 0.0,
+              "XRP-USD": 0.61188,
+              "USDT-USD": 0.0
+            },
+            "ecart_l1": 0.001429999999999959
+          },
+          {
+            "erreur_supply": 0.14,
+            "poids": {
+              "BTC-USD": 0.0,
+              "ETH-USD": 0.38788,
+              "SOL-USD": 0.0,
+              "XRP-USD": 0.61212,
+              "USDT-USD": 0.0
+            },
+            "ecart_l1": 0.001669999999999977
+          },
+          {
+            "erreur_supply": 0.16,
+            "poids": {
+              "BTC-USD": 0.0,
+              "ETH-USD": 0.38764,
+              "SOL-USD": 0.0,
+              "XRP-USD": 0.61236,
+              "USDT-USD": 0.0
+            },
+            "ecart_l1": 0.001909999999999995
+          },
+          {
+            "erreur_supply": 0.18,
+            "poids": {
+              "BTC-USD": 0.0,
+              "ETH-USD": 0.38739,
+              "SOL-USD": 0.0,
+              "XRP-USD": 0.61261,
+              "USDT-USD": 0.0
+            },
+            "ecart_l1": 0.0021599999999999675
+          },
+          {
+            "erreur_supply": 0.2,
+            "poids": {
+              "BTC-USD": 0.0,
+              "ETH-USD": 0.38714,
+              "SOL-USD": 0.0,
+              "XRP-USD": 0.61286,
+              "USDT-USD": 0.0
+            },
+            "ecart_l1": 0.0024099999999999677
+          },
+          {
+            "erreur_supply": 0.22,
+            "poids": {
+              "BTC-USD": 0.0,
+              "ETH-USD": 0.3869,
+              "SOL-USD": 0.0,
+              "XRP-USD": 0.6131,
+              "USDT-USD": 0.0
+            },
+            "ecart_l1": 0.002649999999999958
+          },
+          {
+            "erreur_supply": 0.24,
+            "poids": {
+              "BTC-USD": 0.0,
+              "ETH-USD": 0.38665,
+              "SOL-USD": 0.0,
+              "XRP-USD": 0.61335,
+              "USDT-USD": 0.0
+            },
+            "ecart_l1": 0.002899999999999958
+          },
+          {
+            "erreur_supply": 0.26,
+            "poids": {
+              "BTC-USD": 0.0,
+              "ETH-USD": 0.38639,
+              "SOL-USD": 0.0,
+              "XRP-USD": 0.61361,
+              "USDT-USD": 0.0
+            },
+            "ecart_l1": 0.0031599999999999684
+          },
+          {
+            "erreur_supply": 0.28,
+            "poids": {
+              "BTC-USD": 0.0,
+              "ETH-USD": 0.38614,
+              "SOL-USD": 0.0,
+              "XRP-USD": 0.61386,
+              "USDT-USD": 0.0
+            },
+            "ecart_l1": 0.0034099999999999686
+          },
+          {
+            "erreur_supply": 0.3,
+            "poids": {
+              "BTC-USD": 0.0,
+              "ETH-USD": 0.38589,
+              "SOL-USD": 0.0,
+              "XRP-USD": 0.61411,
+              "USDT-USD": 0.0
+            },
+            "ecart_l1": 0.0036599999999999966
+          },
+          {
+            "erreur_supply": 0.32,
+            "poids": {
+              "BTC-USD": 0.0,
+              "ETH-USD": 0.38563,
+              "SOL-USD": 0.0,
+              "XRP-USD": 0.61437,
+              "USDT-USD": 0.0
+            },
+            "ecart_l1": 0.003919999999999979
+          },
+          {
+            "erreur_supply": 0.34,
+            "poids": {
+              "BTC-USD": 0.0,
+              "ETH-USD": 0.38538,
+              "SOL-USD": 0.0,
+              "XRP-USD": 0.61462,
+              "USDT-USD": 0.0
+            },
+            "ecart_l1": 0.004170000000000007
+          },
+          {
+            "erreur_supply": 0.36,
+            "poids": {
+              "BTC-USD": 0.0,
+              "ETH-USD": 0.38512,
+              "SOL-USD": 0.0,
+              "XRP-USD": 0.61488,
+              "USDT-USD": 0.0
+            },
+            "ecart_l1": 0.004429999999999962
+          },
+          {
+            "erreur_supply": 0.38,
+            "poids": {
+              "BTC-USD": 0.0,
+              "ETH-USD": 0.38486,
+              "SOL-USD": 0.0,
+              "XRP-USD": 0.61514,
+              "USDT-USD": 0.0
+            },
+            "ecart_l1": 0.00469
+          },
+          {
+            "erreur_supply": 0.4,
+            "poids": {
+              "BTC-USD": 0.0,
+              "ETH-USD": 0.3846,
+              "SOL-USD": 0.0,
+              "XRP-USD": 0.6154,
+              "USDT-USD": 0.0
+            },
+            "ecart_l1": 0.0049499999999999544
+          }
+        ],
+        "ecart_max": 0.0049499999999999544,
+        "erreur_au_max": 0.4,
+        "elasticite_locale": 0.011499999999999011
+      },
+      "SOL-USD": {
+        "points": [
+          {
+            "erreur_supply": 0.0,
+            "poids": {
+              "BTC-USD": 0.0,
+              "ETH-USD": 0.38955,
+              "SOL-USD": 0.0,
+              "XRP-USD": 0.61045,
+              "USDT-USD": 0.0
+            },
+            "ecart_l1": 0.0
+          },
+          {
+            "erreur_supply": 0.02,
+            "poids": {
+              "BTC-USD": 0.0,
+              "ETH-USD": 0.38956,
+              "SOL-USD": 0.0,
+              "XRP-USD": 0.61044,
+              "USDT-USD": 0.0
+            },
+            "ecart_l1": 1.0000000000037756e-05
+          },
+          {
+            "erreur_supply": 0.04,
+            "poids": {
+              "BTC-USD": 0.0,
+              "ETH-USD": 0.38957,
+              "SOL-USD": 0.0,
+              "XRP-USD": 0.61043,
+              "USDT-USD": 0.0
+            },
+            "ecart_l1": 2.0000000000020002e-05
+          },
+          {
+            "erreur_supply": 0.06,
+            "poids": {
+              "BTC-USD": 0.0,
+              "ETH-USD": 0.38958,
+              "SOL-USD": 0.0,
+              "XRP-USD": 0.61042,
+              "USDT-USD": 0.0
+            },
+            "ecart_l1": 3.0000000000030003e-05
+          },
+          {
+            "erreur_supply": 0.08,
+            "poids": {
+              "BTC-USD": 0.0,
+              "ETH-USD": 0.38958,
+              "SOL-USD": 0.0,
+              "XRP-USD": 0.61042,
+              "USDT-USD": 0.0
+            },
+            "ecart_l1": 3.0000000000030003e-05
+          },
+          {
+            "erreur_supply": 0.1,
+            "poids": {
+              "BTC-USD": 0.0,
+              "ETH-USD": 0.38959,
+              "SOL-USD": 0.0,
+              "XRP-USD": 0.61041,
+              "USDT-USD": 0.0
+            },
+            "ecart_l1": 4.000000000001225e-05
+          },
+          {
+            "erreur_supply": 0.12,
+            "poids": {
+              "BTC-USD": 0.0,
+              "ETH-USD": 0.3896,
+              "SOL-USD": 0.0,
+              "XRP-USD": 0.6104,
+              "USDT-USD": 0.0
+            },
+            "ecart_l1": 4.999999999999449e-05
+          },
+          {
+            "erreur_supply": 0.14,
+            "poids": {
+              "BTC-USD": 0.0,
+              "ETH-USD": 0.38961,
+              "SOL-USD": 0.0,
+              "XRP-USD": 0.61039,
+              "USDT-USD": 0.0
+            },
+            "ecart_l1": 6.000000000003225e-05
+          },
+          {
+            "erreur_supply": 0.16,
+            "poids": {
+              "BTC-USD": 0.0,
+              "ETH-USD": 0.38961,
+              "SOL-USD": 0.0,
+              "XRP-USD": 0.61039,
+              "USDT-USD": 0.0
+            },
+            "ecart_l1": 6.000000000003225e-05
+          },
+          {
+            "erreur_supply": 0.18,
+            "poids": {
+              "BTC-USD": 0.0,
+              "ETH-USD": 0.38962,
+              "SOL-USD": 0.0,
+              "XRP-USD": 0.61038,
+              "USDT-USD": 0.0
+            },
+            "ecart_l1": 7.00000000000145e-05
+          },
+          {
+            "erreur_supply": 0.2,
+            "poids": {
+              "BTC-USD": 0.0,
+              "ETH-USD": 0.38963,
+              "SOL-USD": 0.0,
+              "XRP-USD": 0.61037,
+              "USDT-USD": 0.0
+            },
+            "ecart_l1": 8.00000000000245e-05
+          },
+          {
+            "erreur_supply": 0.22,
+            "poids": {
+              "BTC-USD": 0.0,
+              "ETH-USD": 0.38964,
+              "SOL-USD": 0.0,
+              "XRP-USD": 0.61036,
+              "USDT-USD": 0.0
+            },
+            "ecart_l1": 9.000000000000674e-05
+          },
+          {
+            "erreur_supply": 0.24,
+            "poids": {
+              "BTC-USD": 0.0,
+              "ETH-USD": 0.38964,
+              "SOL-USD": 0.0,
+              "XRP-USD": 0.61036,
+              "USDT-USD": 0.0
+            },
+            "ecart_l1": 9.000000000000674e-05
+          },
+          {
+            "erreur_supply": 0.26,
+            "poids": {
+              "BTC-USD": 0.0,
+              "ETH-USD": 0.38965,
+              "SOL-USD": 0.0,
+              "XRP-USD": 0.61035,
+              "USDT-USD": 0.0
+            },
+            "ecart_l1": 0.0001000000000000445
+          },
+          {
+            "erreur_supply": 0.28,
+            "poids": {
+              "BTC-USD": 0.0,
+              "ETH-USD": 0.38966,
+              "SOL-USD": 0.0,
+              "XRP-USD": 0.61034,
+              "USDT-USD": 0.0
+            },
+            "ecart_l1": 0.00011000000000002674
+          },
+          {
+            "erreur_supply": 0.3,
+            "poids": {
+              "BTC-USD": 0.0,
+              "ETH-USD": 0.38967,
+              "SOL-USD": 0.0,
+              "XRP-USD": 0.61033,
+              "USDT-USD": 0.0
+            },
+            "ecart_l1": 0.00012000000000000899
+          },
+          {
+            "erreur_supply": 0.32,
+            "poids": {
+              "BTC-USD": 0.0,
+              "ETH-USD": 0.38967,
+              "SOL-USD": 0.0,
+              "XRP-USD": 0.61033,
+              "USDT-USD": 0.0
+            },
+            "ecart_l1": 0.00012000000000000899
+          },
+          {
+            "erreur_supply": 0.34,
+            "poids": {
+              "BTC-USD": 0.0,
+              "ETH-USD": 0.38968,
+              "SOL-USD": 0.0,
+              "XRP-USD": 0.61032,
+              "USDT-USD": 0.0
+            },
+            "ecart_l1": 0.00013000000000004674
+          },
+          {
+            "erreur_supply": 0.36,
+            "poids": {
+              "BTC-USD": 0.0,
+              "ETH-USD": 0.38969,
+              "SOL-USD": 0.0,
+              "XRP-USD": 0.61031,
+              "USDT-USD": 0.0
+            },
+            "ecart_l1": 0.00014000000000000123
+          },
+          {
+            "erreur_supply": 0.38,
+            "poids": {
+              "BTC-USD": 0.0,
+              "ETH-USD": 0.3897,
+              "SOL-USD": 0.0,
+              "XRP-USD": 0.6103,
+              "USDT-USD": 0.0
+            },
+            "ecart_l1": 0.000150000000000039
+          },
+          {
+            "erreur_supply": 0.4,
+            "poids": {
+              "BTC-USD": 0.0,
+              "ETH-USD": 0.3897,
+              "SOL-USD": 0.0,
+              "XRP-USD": 0.6103,
+              "USDT-USD": 0.0
+            },
+            "ecart_l1": 0.000150000000000039
+          }
+        ],
+        "ecart_max": 0.000150000000000039,
+        "erreur_au_max": 0.38,
+        "elasticite_locale": 0.0005000000000018878
+      },
+      "XRP-USD": {
+        "points": [
+          {
+            "erreur_supply": 0.0,
+            "poids": {
+              "BTC-USD": 0.0,
+              "ETH-USD": 0.38955,
+              "SOL-USD": 0.0,
+              "XRP-USD": 0.61045,
+              "USDT-USD": 0.0
+            },
+            "ecart_l1": 0.0
+          },
+          {
+            "erreur_supply": 0.02,
+            "poids": {
+              "BTC-USD": 0.0,
+              "ETH-USD": 0.38961,
+              "SOL-USD": 0.0,
+              "XRP-USD": 0.61039,
+              "USDT-USD": 0.0
+            },
+            "ecart_l1": 6.000000000003225e-05
+          },
+          {
+            "erreur_supply": 0.04,
+            "poids": {
+              "BTC-USD": 0.0,
+              "ETH-USD": 0.38966,
+              "SOL-USD": 0.0,
+              "XRP-USD": 0.61034,
+              "USDT-USD": 0.0
+            },
+            "ecart_l1": 0.00011000000000002674
+          },
+          {
+            "erreur_supply": 0.06,
+            "poids": {
+              "BTC-USD": 0.0,
+              "ETH-USD": 0.38971,
+              "SOL-USD": 0.0,
+              "XRP-USD": 0.61029,
+              "USDT-USD": 0.0
+            },
+            "ecart_l1": 0.00016000000000002124
+          },
+          {
+            "erreur_supply": 0.08,
+            "poids": {
+              "BTC-USD": 0.0,
+              "ETH-USD": 0.38976,
+              "SOL-USD": 0.0,
+              "XRP-USD": 0.61024,
+              "USDT-USD": 0.0
+            },
+            "ecart_l1": 0.00021000000000001573
+          },
+          {
+            "erreur_supply": 0.1,
+            "poids": {
+              "BTC-USD": 0.0,
+              "ETH-USD": 0.38982,
+              "SOL-USD": 0.0,
+              "XRP-USD": 0.61018,
+              "USDT-USD": 0.0
+            },
+            "ecart_l1": 0.000270000000000048
+          },
+          {
+            "erreur_supply": 0.12,
+            "poids": {
+              "BTC-USD": 0.0,
+              "ETH-USD": 0.38987,
+              "SOL-USD": 0.0,
+              "XRP-USD": 0.61013,
+              "USDT-USD": 0.0
+            },
+            "ecart_l1": 0.00032000000000004247
+          },
+          {
+            "erreur_supply": 0.14,
+            "poids": {
+              "BTC-USD": 0.0,
+              "ETH-USD": 0.38992,
+              "SOL-USD": 0.0,
+              "XRP-USD": 0.61008,
+              "USDT-USD": 0.0
+            },
+            "ecart_l1": 0.00037000000000003697
+          },
+          {
+            "erreur_supply": 0.16,
+            "poids": {
+              "BTC-USD": 0.0,
+              "ETH-USD": 0.38998,
+              "SOL-USD": 0.0,
+              "XRP-USD": 0.61002,
+              "USDT-USD": 0.0
+            },
+            "ecart_l1": 0.0004300000000000137
+          },
+          {
+            "erreur_supply": 0.18,
+            "poids": {
+              "BTC-USD": 0.0,
+              "ETH-USD": 0.39003,
+              "SOL-USD": 0.0,
+              "XRP-USD": 0.60997,
+              "USDT-USD": 0.0
+            },
+            "ecart_l1": 0.0004800000000000082
+          },
+          {
+            "erreur_supply": 0.2,
+            "poids": {
+              "BTC-USD": 0.0,
+              "ETH-USD": 0.39008,
+              "SOL-USD": 0.0,
+              "XRP-USD": 0.60992,
+              "USDT-USD": 0.0
+            },
+            "ecart_l1": 0.0005300000000000027
+          },
+          {
+            "erreur_supply": 0.22,
+            "poids": {
+              "BTC-USD": 0.0,
+              "ETH-USD": 0.39014,
+              "SOL-USD": 0.0,
+              "XRP-USD": 0.60986,
+              "USDT-USD": 0.0
+            },
+            "ecart_l1": 0.0005900000000000349
+          },
+          {
+            "erreur_supply": 0.24,
+            "poids": {
+              "BTC-USD": 0.0,
+              "ETH-USD": 0.39019,
+              "SOL-USD": 0.0,
+              "XRP-USD": 0.60981,
+              "USDT-USD": 0.0
+            },
+            "ecart_l1": 0.0006400000000000294
+          },
+          {
+            "erreur_supply": 0.26,
+            "poids": {
+              "BTC-USD": 0.0,
+              "ETH-USD": 0.39024,
+              "SOL-USD": 0.0,
+              "XRP-USD": 0.60976,
+              "USDT-USD": 0.0
+            },
+            "ecart_l1": 0.0006900000000000239
+          },
+          {
+            "erreur_supply": 0.28,
+            "poids": {
+              "BTC-USD": 0.0,
+              "ETH-USD": 0.3903,
+              "SOL-USD": 0.0,
+              "XRP-USD": 0.6097,
+              "USDT-USD": 0.0
+            },
+            "ecart_l1": 0.0007500000000000007
+          },
+          {
+            "erreur_supply": 0.3,
+            "poids": {
+              "BTC-USD": 0.0,
+              "ETH-USD": 0.39035,
+              "SOL-USD": 0.0,
+              "XRP-USD": 0.60965,
+              "USDT-USD": 0.0
+            },
+            "ecart_l1": 0.0007999999999999952
+          },
+          {
+            "erreur_supply": 0.32,
+            "poids": {
+              "BTC-USD": 0.0,
+              "ETH-USD": 0.3904,
+              "SOL-USD": 0.0,
+              "XRP-USD": 0.6096,
+              "USDT-USD": 0.0
+            },
+            "ecart_l1": 0.0008500000000000174
+          },
+          {
+            "erreur_supply": 0.34,
+            "poids": {
+              "BTC-USD": 0.0,
+              "ETH-USD": 0.39046,
+              "SOL-USD": 0.0,
+              "XRP-USD": 0.60954,
+              "USDT-USD": 0.0
+            },
+            "ecart_l1": 0.0009100000000000219
+          },
+          {
+            "erreur_supply": 0.36,
+            "poids": {
+              "BTC-USD": 0.0,
+              "ETH-USD": 0.39051,
+              "SOL-USD": 0.0,
+              "XRP-USD": 0.60949,
+              "USDT-USD": 0.0
+            },
+            "ecart_l1": 0.0009600000000000442
+          },
+          {
+            "erreur_supply": 0.38,
+            "poids": {
+              "BTC-USD": 0.0,
+              "ETH-USD": 0.39057,
+              "SOL-USD": 0.0,
+              "XRP-USD": 0.60943,
+              "USDT-USD": 0.0
+            },
+            "ecart_l1": 0.0010199999999999931
+          },
+          {
+            "erreur_supply": 0.4,
+            "poids": {
+              "BTC-USD": 0.0,
+              "ETH-USD": 0.39062,
+              "SOL-USD": 0.0,
+              "XRP-USD": 0.60938,
+              "USDT-USD": 0.0
+            },
+            "ecart_l1": 0.0010700000000000154
+          }
+        ],
+        "ecart_max": 0.0010700000000000154,
+        "erreur_au_max": 0.4,
+        "elasticite_locale": 0.0030000000000016125
+      },
+      "USDT-USD": {
+        "points": [
+          {
+            "erreur_supply": 0.0,
+            "poids": {
+              "BTC-USD": 0.0,
+              "ETH-USD": 0.38955,
+              "SOL-USD": 0.0,
+              "XRP-USD": 0.61045,
+              "USDT-USD": 0.0
+            },
+            "ecart_l1": 0.0
+          },
+          {
+            "erreur_supply": 0.02,
+            "poids": {
+              "BTC-USD": 0.0,
+              "ETH-USD": 0.38959,
+              "SOL-USD": 0.0,
+              "XRP-USD": 0.61041,
+              "USDT-USD": 0.0
+            },
+            "ecart_l1": 4.000000000001225e-05
+          },
+          {
+            "erreur_supply": 0.04,
+            "poids": {
+              "BTC-USD": 0.0,
+              "ETH-USD": 0.38962,
+              "SOL-USD": 0.0,
+              "XRP-USD": 0.61038,
+              "USDT-USD": 0.0
+            },
+            "ecart_l1": 7.00000000000145e-05
+          },
+          {
+            "erreur_supply": 0.06,
+            "poids": {
+              "BTC-USD": 0.0,
+              "ETH-USD": 0.38966,
+              "SOL-USD": 0.0,
+              "XRP-USD": 0.61034,
+              "USDT-USD": 0.0
+            },
+            "ecart_l1": 0.00011000000000002674
+          },
+          {
+            "erreur_supply": 0.08,
+            "poids": {
+              "BTC-USD": 0.0,
+              "ETH-USD": 0.38969,
+              "SOL-USD": 0.0,
+              "XRP-USD": 0.61031,
+              "USDT-USD": 0.0
+            },
+            "ecart_l1": 0.00014000000000000123
+          },
+          {
+            "erreur_supply": 0.1,
+            "poids": {
+              "BTC-USD": 0.0,
+              "ETH-USD": 0.38973,
+              "SOL-USD": 0.0,
+              "XRP-USD": 0.61027,
+              "USDT-USD": 0.0
+            },
+            "ecart_l1": 0.00018000000000004124
+          },
+          {
+            "erreur_supply": 0.12,
+            "poids": {
+              "BTC-USD": 0.0,
+              "ETH-USD": 0.38976,
+              "SOL-USD": 0.0,
+              "XRP-USD": 0.61024,
+              "USDT-USD": 0.0
+            },
+            "ecart_l1": 0.00021000000000001573
+          },
+          {
+            "erreur_supply": 0.14,
+            "poids": {
+              "BTC-USD": 0.0,
+              "ETH-USD": 0.3898,
+              "SOL-USD": 0.0,
+              "XRP-USD": 0.6102,
+              "USDT-USD": 0.0
+            },
+            "ecart_l1": 0.000250000000000028
+          },
+          {
+            "erreur_supply": 0.16,
+            "poids": {
+              "BTC-USD": 0.0,
+              "ETH-USD": 0.38984,
+              "SOL-USD": 0.0,
+              "XRP-USD": 0.61016,
+              "USDT-USD": 0.0
+            },
+            "ecart_l1": 0.00029000000000001247
+          },
+          {
+            "erreur_supply": 0.18,
+            "poids": {
+              "BTC-USD": 0.0,
+              "ETH-USD": 0.38987,
+              "SOL-USD": 0.0,
+              "XRP-USD": 0.61013,
+              "USDT-USD": 0.0
+            },
+            "ecart_l1": 0.00032000000000004247
+          },
+          {
+            "erreur_supply": 0.2,
+            "poids": {
+              "BTC-USD": 0.0,
+              "ETH-USD": 0.38991,
+              "SOL-USD": 0.0,
+              "XRP-USD": 0.61009,
+              "USDT-USD": 0.0
+            },
+            "ecart_l1": 0.0003599999999999992
+          },
+          {
+            "erreur_supply": 0.22,
+            "poids": {
+              "BTC-USD": 0.0,
+              "ETH-USD": 0.38994,
+              "SOL-USD": 0.0,
+              "XRP-USD": 0.61006,
+              "USDT-USD": 0.0
+            },
+            "ecart_l1": 0.00039000000000000146
+          },
+          {
+            "erreur_supply": 0.24,
+            "poids": {
+              "BTC-USD": 0.0,
+              "ETH-USD": 0.38998,
+              "SOL-USD": 0.0,
+              "XRP-USD": 0.61002,
+              "USDT-USD": 0.0
+            },
+            "ecart_l1": 0.0004300000000000137
+          },
+          {
+            "erreur_supply": 0.26,
+            "poids": {
+              "BTC-USD": 0.0,
+              "ETH-USD": 0.39002,
+              "SOL-USD": 0.0,
+              "XRP-USD": 0.60998,
+              "USDT-USD": 0.0
+            },
+            "ecart_l1": 0.00047000000000002595
+          },
+          {
+            "erreur_supply": 0.28,
+            "poids": {
+              "BTC-USD": 0.0,
+              "ETH-USD": 0.39005,
+              "SOL-USD": 0.0,
+              "XRP-USD": 0.60995,
+              "USDT-USD": 0.0
+            },
+            "ecart_l1": 0.0005000000000000282
+          },
+          {
+            "erreur_supply": 0.3,
+            "poids": {
+              "BTC-USD": 0.0,
+              "ETH-USD": 0.39009,
+              "SOL-USD": 0.0,
+              "XRP-USD": 0.60991,
+              "USDT-USD": 0.0
+            },
+            "ecart_l1": 0.0005400000000000404
+          },
+          {
+            "erreur_supply": 0.32,
+            "poids": {
+              "BTC-USD": 0.0,
+              "ETH-USD": 0.39013,
+              "SOL-USD": 0.0,
+              "XRP-USD": 0.60987,
+              "USDT-USD": 0.0
+            },
+            "ecart_l1": 0.0005799999999999972
+          },
+          {
+            "erreur_supply": 0.34,
+            "poids": {
+              "BTC-USD": 0.0,
+              "ETH-USD": 0.39016,
+              "SOL-USD": 0.0,
+              "XRP-USD": 0.60984,
+              "USDT-USD": 0.0
+            },
+            "ecart_l1": 0.0006099999999999994
+          },
+          {
+            "erreur_supply": 0.36,
+            "poids": {
+              "BTC-USD": 0.0,
+              "ETH-USD": 0.3902,
+              "SOL-USD": 0.0,
+              "XRP-USD": 0.6098,
+              "USDT-USD": 0.0
+            },
+            "ecart_l1": 0.0006500000000000117
+          },
+          {
+            "erreur_supply": 0.38,
+            "poids": {
+              "BTC-USD": 0.0,
+              "ETH-USD": 0.39024,
+              "SOL-USD": 0.0,
+              "XRP-USD": 0.60976,
+              "USDT-USD": 0.0
+            },
+            "ecart_l1": 0.0006900000000000239
+          },
+          {
+            "erreur_supply": 0.4,
+            "poids": {
+              "BTC-USD": 0.0,
+              "ETH-USD": 0.39028,
+              "SOL-USD": 0.0,
+              "XRP-USD": 0.60972,
+              "USDT-USD": 0.0
+            },
+            "ecart_l1": 0.0007300000000000084
+          }
+        ],
+        "ecart_max": 0.0007300000000000084,
+        "erreur_au_max": 0.4,
+        "elasticite_locale": 0.0020000000000006124
+      }
+    }
+  },
+  "sensibilite_selon_confiance": {
+    "0.10": {
+      "confiance_moyenne": 0.09559999999999999,
+      "actif_le_plus_sensible": "BTC-USD",
+      "ecart_max": 0.12374999999999994
+    },
+    "0.25": {
+      "confiance_moyenne": 0.23900000000000002,
+      "actif_le_plus_sensible": "BTC-USD",
+      "ecart_max": 0.09867500000000003
+    },
+    "0.50": {
+      "confiance_moyenne": 0.47800000000000004,
+      "actif_le_plus_sensible": "BTC-USD",
+      "ecart_max": 0.10453999999999997
+    },
+    "0.75": {
+      "confiance_moyenne": 0.717,
+      "actif_le_plus_sensible": "ETH-USD",
+      "ecart_max": 0.02358999999999997
+    },
+    "1.00": {
+      "confiance_moyenne": 0.9560000000000001,
+      "actif_le_plus_sensible": "ETH-USD",
+      "ecart_max": 0.0049499999999999544
+    }
+  },
+  "robustesse_covariance": {
+    "classements": {
+      "0.75": [
+        "ETH-USD",
+        "BTC-USD",
+        "XRP-USD",
+        "USDT-USD",
+        "SOL-USD"
+      ],
+      "1.0": [
+        "ETH-USD",
+        "BTC-USD",
+        "XRP-USD",
+        "USDT-USD",
+        "SOL-USD"
+      ],
+      "1.3": [
+        "ETH-USD",
+        "BTC-USD",
+        "XRP-USD",
+        "USDT-USD",
+        "SOL-USD"
+      ]
+    },
+    "classement_stable": true
+  },
+  "reserve": "Covariance RECONSTITUÉE (volatilités du rapport × corrélations réalisées à 30 jours), et non recalculée par Ledoit-Wolf sur la fenêtre de 180 jours : les prix ne sont pas stockés dans le dépôt. Suffisant pour une sensibilité — on compare deux allocations issues de la même covariance — et le contrôle de robustesse le vérifie.",
+  "lecture": [
+    "Une erreur de supply uniforme est SANS EFFET : les poids de marché sont",
+    "des ratios. Seuls les écarts de croissance entre actifs comptent.",
+    "",
+    "L'actif le plus sensible est ETH-USD : une supply passée jusqu'à 40 % plus",
+    "faible déplace au maximum 0.5% du portefeuille.",
+    "",
+    "MAIS ce chiffre vaut pour des vues très confiantes (0,90 à 0,98), qui",
+    "écrasent le prior. À confiance moyenne 0.10, l'écart monte à 12.4%.",
+    "Le prior — donc l'approximation — compte d'autant plus que l'IA est",
+    "incertaine. À citer avec le régime de confiance, jamais seul.",
+    "",
+    "Dans le régime de confiance observé, c'est négligeable devant le",
+    "turnover de 58,8 % par rebalancement. L'approximation peut être",
+    "documentée comme telle sans réserve sur les conclusions publiées."
+  ]
+}

@@ -1,0 +1,1246 @@
+{
+  "campagne": "v2 (horizon corrigé)",
+  "n_periodes": 31,
+  "duels_decidables": {
+    "n_duels_examines": 36,
+    "n_decidables": 0,
+    "liste": [],
+    "ecart_le_plus_large": {
+      "cle": "btc_hold vs momentum",
+      "ecart_observe_par_periode": 0.024364148037810018,
+      "effet_minimal_detectable_corrige": 0.07335633216499268,
+      "decidable": false
+    }
+  },
+  "echelle": "log-rendements NETS de frais, par période de 30 jours",
+  "alpha": 0.05,
+  "puissance_visee": 0.8,
+  "facteur_puissance": 2.8,
+  "effets_de_reference": [
+    0.005,
+    0.01,
+    0.02,
+    0.05
+  ],
+  "strategy_labels": {
+    "ia": "IA (Black-Litterman + LLM)",
+    "equal_weight": "Equipondéré",
+    "markowitz": "Markowitz mean-variance",
+    "risk_parity": "Risk Parity (ERC)",
+    "btc_hold": "BTC achat-conservation",
+    "eth_hold": "ETH achat-conservation",
+    "sixty_forty": "60/40 crypto-stable",
+    "momentum": "Momentum 30 j",
+    "ia_partial": "IA — rebalancement partiel"
+  },
+  "duel_publie": {
+    "cle": "btc_hold vs ia",
+    "n_periodes": 31,
+    "ecart_type_difference_log": 0.03873757359391214,
+    "ecart_observe_log_par_periode": 0.000789381211781619,
+    "effet_minimal_detectable_par_periode": 0.019480926094333228,
+    "effet_minimal_detectable_annualise": 0.26478178036194744,
+    "observe_depasse_le_seuil": false,
+    "autocorrelation_rang_1": -0.0004446386657062056,
+    "n_periodes_efficace": 31.0,
+    "effet_minimal_detectable_corrige": 0.019480926094333228,
+    "inflation_due_a_lautocorrelation": 1.0,
+    "rapport_mde_sur_observe": 24.678730382200424,
+    "periodes_requises": {
+      "0.005": {
+        "naif": 471,
+        "corrige": 471
+      },
+      "0.010": {
+        "naif": 118,
+        "corrige": 118
+      },
+      "0.020": {
+        "naif": 30,
+        "corrige": 30
+      },
+      "0.050": {
+        "naif": 5,
+        "corrige": 5
+      }
+    }
+  },
+  "duel_proxy_ablation": {
+    "cle": "ia vs ia_partial",
+    "avertissement": "PROXY. `ia` et `ia_partial` partagent leurs vues et ne diffèrent que par le rebalancement — c'est l'analogue le plus proche de deux bras d'ablation, pas une mesure du bras C.",
+    "n_periodes": 31,
+    "ecart_type_difference_log": 0.02126249843028368,
+    "ecart_observe_log_par_periode": 0.0005185476397772619,
+    "effet_minimal_detectable_par_periode": 0.010692800866761798,
+    "effet_minimal_detectable_annualise": 0.13825200005559668,
+    "observe_depasse_le_seuil": false,
+    "autocorrelation_rang_1": 0.10386489931299218,
+    "n_periodes_efficace": 25.16629357323227,
+    "effet_minimal_detectable_corrige": 0.011867594446071567,
+    "inflation_due_a_lautocorrelation": 1.1098677132351331,
+    "rapport_mde_sur_observe": 22.886218228992806,
+    "periodes_requises": {
+      "0.005": {
+        "naif": 142,
+        "corrige": 175
+      },
+      "0.010": {
+        "naif": 36,
+        "corrige": 44
+      },
+      "0.020": {
+        "naif": 9,
+        "corrige": 11
+      },
+      "0.050": {
+        "naif": 2,
+        "corrige": 2
+      }
+    }
+  },
+  "verdict_ablation": {
+    "mde_attendu_par_periode": 0.011867594446071567,
+    "seuil_engage": 0.02,
+    "peut_trancher": true,
+    "lecture": "L'ablation peut trancher un effet d'architecture au-delà de 1,19 % par période. En dessous, elle renverra « indistinguable » quelle que soit la réalité."
+  },
+  "duels": {
+    "btc_hold vs equal_weight": {
+      "n_periodes": 31,
+      "ecart_type_difference_log": 0.058990979506210434,
+      "ecart_observe_log_par_periode": 0.0014810801400286767,
+      "effet_minimal_detectable_par_periode": 0.029666259534991,
+      "effet_minimal_detectable_annualise": 0.42751166783391903,
+      "observe_depasse_le_seuil": false,
+      "autocorrelation_rang_1": 0.046214951441691805,
+      "n_periodes_efficace": 28.261244464690115,
+      "effet_minimal_detectable_corrige": 0.031070482520683698,
+      "inflation_due_a_lautocorrelation": 1.0473340086584368,
+      "rapport_mde_sur_observe": 20.978258826752015,
+      "periodes_requises": {
+        "0.005": {
+          "naif": 1092,
+          "corrige": 1198
+        },
+        "0.010": {
+          "naif": 273,
+          "corrige": 300
+        },
+        "0.020": {
+          "naif": 69,
+          "corrige": 75
+        },
+        "0.050": {
+          "naif": 11,
+          "corrige": 12
+        }
+      }
+    },
+    "btc_hold vs eth_hold": {
+      "n_periodes": 31,
+      "ecart_type_difference_log": 0.11870342146158586,
+      "ecart_observe_log_par_periode": 0.022121973672691614,
+      "effet_minimal_detectable_par_periode": 0.05969533881701511,
+      "effet_minimal_detectable_annualise": 1.0257179097740958,
+      "observe_depasse_le_seuil": false,
+      "autocorrelation_rang_1": 0.23132675757032595,
+      "n_periodes_efficace": 19.352190934548855,
+      "effet_minimal_detectable_corrige": 0.07555378018430228,
+      "inflation_due_a_lautocorrelation": 1.265656275373497,
+      "rapport_mde_sur_observe": 3.4153272805658097,
+      "periodes_requises": {
+        "0.005": {
+          "naif": 4419,
+          "corrige": 7079
+        },
+        "0.010": {
+          "naif": 1105,
+          "corrige": 1770
+        },
+        "0.020": {
+          "naif": 277,
+          "corrige": 443
+        },
+        "0.050": {
+          "naif": 45,
+          "corrige": 71
+        }
+      }
+    },
+    "btc_hold vs ia": {
+      "n_periodes": 31,
+      "ecart_type_difference_log": 0.03873757359391214,
+      "ecart_observe_log_par_periode": 0.000789381211781619,
+      "effet_minimal_detectable_par_periode": 0.019480926094333228,
+      "effet_minimal_detectable_annualise": 0.26478178036194744,
+      "observe_depasse_le_seuil": false,
+      "autocorrelation_rang_1": -0.0004446386657062056,
+      "n_periodes_efficace": 31.0,
+      "effet_minimal_detectable_corrige": 0.019480926094333228,
+      "inflation_due_a_lautocorrelation": 1.0,
+      "rapport_mde_sur_observe": 24.678730382200424,
+      "periodes_requises": {
+        "0.005": {
+          "naif": 471,
+          "corrige": 471
+        },
+        "0.010": {
+          "naif": 118,
+          "corrige": 118
+        },
+        "0.020": {
+          "naif": 30,
+          "corrige": 30
+        },
+        "0.050": {
+          "naif": 5,
+          "corrige": 5
+        }
+      }
+    },
+    "btc_hold vs ia_partial": {
+      "n_periodes": 31,
+      "ecart_type_difference_log": 0.030327838669034157,
+      "ecart_observe_log_par_periode": 0.0013079288515588801,
+      "effet_minimal_detectable_par_periode": 0.015251713747119311,
+      "effet_minimal_detectable_annualise": 0.20236182239317513,
+      "observe_depasse_le_seuil": false,
+      "autocorrelation_rang_1": -0.2171486989488089,
+      "n_periodes_efficace": 31.0,
+      "effet_minimal_detectable_corrige": 0.015251713747119311,
+      "inflation_due_a_lautocorrelation": 1.0,
+      "rapport_mde_sur_observe": 11.660965907236669,
+      "periodes_requises": {
+        "0.005": {
+          "naif": 289,
+          "corrige": 289
+        },
+        "0.010": {
+          "naif": 73,
+          "corrige": 73
+        },
+        "0.020": {
+          "naif": 19,
+          "corrige": 19
+        },
+        "0.050": {
+          "naif": 3,
+          "corrige": 3
+        }
+      }
+    },
+    "btc_hold vs markowitz": {
+      "n_periodes": 31,
+      "ecart_type_difference_log": 0.10166297497067854,
+      "ecart_observe_log_par_periode": 0.008419557406267384,
+      "effet_minimal_detectable_par_periode": 0.0511257861087377,
+      "effet_minimal_detectable_annualise": 0.8350413471598215,
+      "observe_depasse_le_seuil": false,
+      "autocorrelation_rang_1": -0.022568066224921406,
+      "n_periodes_efficace": 31.0,
+      "effet_minimal_detectable_corrige": 0.0511257861087377,
+      "inflation_due_a_lautocorrelation": 1.0,
+      "rapport_mde_sur_observe": 6.072265279726044,
+      "periodes_requises": {
+        "0.005": {
+          "naif": 3242,
+          "corrige": 3242
+        },
+        "0.010": {
+          "naif": 811,
+          "corrige": 811
+        },
+        "0.020": {
+          "naif": 203,
+          "corrige": 203
+        },
+        "0.050": {
+          "naif": 33,
+          "corrige": 33
+        }
+      }
+    },
+    "btc_hold vs momentum": {
+      "n_periodes": 31,
+      "ecart_type_difference_log": 0.1458681328629171,
+      "ecart_observe_log_par_periode": 0.024364148037810018,
+      "effet_minimal_detectable_par_periode": 0.07335633216499268,
+      "effet_minimal_detectable_annualise": 1.3675941544951327,
+      "observe_depasse_le_seuil": false,
+      "autocorrelation_rang_1": -0.12029076062655546,
+      "n_periodes_efficace": 31.0,
+      "effet_minimal_detectable_corrige": 0.07335633216499268,
+      "inflation_due_a_lautocorrelation": 1.0,
+      "rapport_mde_sur_observe": 3.0108309985291957,
+      "periodes_requises": {
+        "0.005": {
+          "naif": 6673,
+          "corrige": 6673
+        },
+        "0.010": {
+          "naif": 1669,
+          "corrige": 1669
+        },
+        "0.020": {
+          "naif": 418,
+          "corrige": 418
+        },
+        "0.050": {
+          "naif": 67,
+          "corrige": 67
+        }
+      }
+    },
+    "btc_hold vs risk_parity": {
+      "n_periodes": 31,
+      "ecart_type_difference_log": 0.05236758496479263,
+      "ecart_observe_log_par_periode": 0.00032313660577323427,
+      "effet_minimal_detectable_par_periode": 0.026335388559240253,
+      "effet_minimal_detectable_annualise": 0.3722943473439062,
+      "observe_depasse_le_seuil": false,
+      "autocorrelation_rang_1": 0.12978348644228946,
+      "n_periodes_efficace": 23.877771488092137,
+      "effet_minimal_detectable_corrige": 0.03000707622752931,
+      "inflation_due_a_lautocorrelation": 1.1394202960032187,
+      "rapport_mde_sur_observe": 92.86189088891774,
+      "periodes_requises": {
+        "0.005": {
+          "naif": 861,
+          "corrige": 1117
+        },
+        "0.010": {
+          "naif": 216,
+          "corrige": 280
+        },
+        "0.020": {
+          "naif": 54,
+          "corrige": 70
+        },
+        "0.050": {
+          "naif": 9,
+          "corrige": 12
+        }
+      }
+    },
+    "btc_hold vs sixty_forty": {
+      "n_periodes": 31,
+      "ecart_type_difference_log": 0.05837151406614732,
+      "ecart_observe_log_par_periode": 0.0063658316637110425,
+      "effet_minimal_detectable_par_periode": 0.029354733558109483,
+      "effet_minimal_detectable_annualise": 0.4222622350519365,
+      "observe_depasse_le_seuil": false,
+      "autocorrelation_rang_1": 0.1123490516386806,
+      "n_periodes_efficace": 24.737899815407207,
+      "effet_minimal_detectable_corrige": 0.03286075795773281,
+      "inflation_due_a_lautocorrelation": 1.1194364238627115,
+      "rapport_mde_sur_observe": 5.162052610510943,
+      "periodes_requises": {
+        "0.005": {
+          "naif": 1069,
+          "corrige": 1339
+        },
+        "0.010": {
+          "naif": 268,
+          "corrige": 335
+        },
+        "0.020": {
+          "naif": 67,
+          "corrige": 84
+        },
+        "0.050": {
+          "naif": 11,
+          "corrige": 14
+        }
+      }
+    },
+    "equal_weight vs eth_hold": {
+      "n_periodes": 31,
+      "ecart_type_difference_log": 0.10693217144951375,
+      "ecart_observe_log_par_periode": 0.02064089353266293,
+      "effet_minimal_detectable_par_periode": 0.05377563785879263,
+      "effet_minimal_detectable_annualise": 0.8921639947573743,
+      "observe_depasse_le_seuil": false,
+      "autocorrelation_rang_1": 0.16202267818233826,
+      "n_periodes_efficace": 22.35524096395587,
+      "effet_minimal_detectable_corrige": 0.06332522472567795,
+      "inflation_due_a_lautocorrelation": 1.1775820287238845,
+      "rapport_mde_sur_observe": 3.0679497777298117,
+      "periodes_requises": {
+        "0.005": {
+          "naif": 3586,
+          "corrige": 4973
+        },
+        "0.010": {
+          "naif": 897,
+          "corrige": 1244
+        },
+        "0.020": {
+          "naif": 225,
+          "corrige": 311
+        },
+        "0.050": {
+          "naif": 36,
+          "corrige": 50
+        }
+      }
+    },
+    "equal_weight vs ia": {
+      "n_periodes": 31,
+      "ecart_type_difference_log": 0.05258757549204213,
+      "ecart_observe_log_par_periode": -0.000691698928247056,
+      "effet_minimal_detectable_par_periode": 0.02644602066149135,
+      "effet_minimal_detectable_annualise": 0.37409640920694676,
+      "observe_depasse_le_seuil": false,
+      "autocorrelation_rang_1": -0.03571104177550422,
+      "n_periodes_efficace": 31.0,
+      "effet_minimal_detectable_corrige": 0.02644602066149135,
+      "inflation_due_a_lautocorrelation": 1.0,
+      "rapport_mde_sur_observe": 38.23342726366861,
+      "periodes_requises": {
+        "0.005": {
+          "naif": 868,
+          "corrige": 868
+        },
+        "0.010": {
+          "naif": 217,
+          "corrige": 217
+        },
+        "0.020": {
+          "naif": 55,
+          "corrige": 55
+        },
+        "0.050": {
+          "naif": 9,
+          "corrige": 9
+        }
+      }
+    },
+    "equal_weight vs ia_partial": {
+      "n_periodes": 31,
+      "ecart_type_difference_log": 0.048193310386129666,
+      "ecart_observe_log_par_periode": -0.00017315128846979788,
+      "effet_minimal_detectable_par_periode": 0.024236167389198593,
+      "effet_minimal_detectable_annualise": 0.3385090363320198,
+      "observe_depasse_le_seuil": false,
+      "autocorrelation_rang_1": 0.10779901162594331,
+      "n_periodes_efficace": 24.9668309407508,
+      "effet_minimal_detectable_corrige": 0.027006175151017324,
+      "inflation_due_a_lautocorrelation": 1.1142923184733098,
+      "rapport_mde_sur_observe": 155.96866410686806,
+      "periodes_requises": {
+        "0.005": {
+          "naif": 729,
+          "corrige": 905
+        },
+        "0.010": {
+          "naif": 183,
+          "corrige": 227
+        },
+        "0.020": {
+          "naif": 46,
+          "corrige": 57
+        },
+        "0.050": {
+          "naif": 8,
+          "corrige": 10
+        }
+      }
+    },
+    "equal_weight vs markowitz": {
+      "n_periodes": 31,
+      "ecart_type_difference_log": 0.0917847667377635,
+      "ecart_observe_log_par_periode": 0.006938477266238713,
+      "effet_minimal_detectable_par_periode": 0.04615808610390068,
+      "effet_minimal_detectable_annualise": 0.7321971704579087,
+      "observe_depasse_le_seuil": false,
+      "autocorrelation_rang_1": -0.09006675429710566,
+      "n_periodes_efficace": 31.0,
+      "effet_minimal_detectable_corrige": 0.04615808610390068,
+      "inflation_due_a_lautocorrelation": 1.0,
+      "rapport_mde_sur_observe": 6.652480700412033,
+      "periodes_requises": {
+        "0.005": {
+          "naif": 2642,
+          "corrige": 2642
+        },
+        "0.010": {
+          "naif": 661,
+          "corrige": 661
+        },
+        "0.020": {
+          "naif": 166,
+          "corrige": 166
+        },
+        "0.050": {
+          "naif": 27,
+          "corrige": 27
+        }
+      }
+    },
+    "equal_weight vs momentum": {
+      "n_periodes": 31,
+      "ecart_type_difference_log": 0.12168965658489397,
+      "ecart_observe_log_par_periode": 0.022883067897781335,
+      "effet_minimal_detectable_par_periode": 0.06119710106850031,
+      "effet_minimal_detectable_annualise": 1.0609476893098955,
+      "observe_depasse_le_seuil": false,
+      "autocorrelation_rang_1": -0.1443765752998957,
+      "n_periodes_efficace": 31.0,
+      "effet_minimal_detectable_corrige": 0.06119710106850031,
+      "inflation_due_a_lautocorrelation": 1.0,
+      "rapport_mde_sur_observe": 2.6743398805556913,
+      "periodes_requises": {
+        "0.005": {
+          "naif": 4644,
+          "corrige": 4644
+        },
+        "0.010": {
+          "naif": 1161,
+          "corrige": 1161
+        },
+        "0.020": {
+          "naif": 291,
+          "corrige": 291
+        },
+        "0.050": {
+          "naif": 47,
+          "corrige": 47
+        }
+      }
+    },
+    "equal_weight vs risk_parity": {
+      "n_periodes": 31,
+      "ecart_type_difference_log": 0.02641934933717136,
+      "ecart_observe_log_par_periode": -0.0011579435342554437,
+      "effet_minimal_detectable_par_periode": 0.013286154607749906,
+      "effet_minimal_detectable_annualise": 0.17432531115890004,
+      "observe_depasse_le_seuil": false,
+      "autocorrelation_rang_1": -0.19489751385589582,
+      "n_periodes_efficace": 31.0,
+      "effet_minimal_detectable_corrige": 0.013286154607749906,
+      "inflation_due_a_lautocorrelation": 1.0,
+      "rapport_mde_sur_observe": 11.473922704091859,
+      "periodes_requises": {
+        "0.005": {
+          "naif": 219,
+          "corrige": 219
+        },
+        "0.010": {
+          "naif": 55,
+          "corrige": 55
+        },
+        "0.020": {
+          "naif": 14,
+          "corrige": 14
+        },
+        "0.050": {
+          "naif": 3,
+          "corrige": 3
+        }
+      }
+    },
+    "equal_weight vs sixty_forty": {
+      "n_periodes": 31,
+      "ecart_type_difference_log": 0.07171332580350974,
+      "ecart_observe_log_par_periode": 0.004884751523682365,
+      "effet_minimal_detectable_par_periode": 0.036064261912794854,
+      "effet_minimal_detectable_annualise": 0.53933446022847,
+      "observe_depasse_le_seuil": false,
+      "autocorrelation_rang_1": -0.09574754123842784,
+      "n_periodes_efficace": 31.0,
+      "effet_minimal_detectable_corrige": 0.036064261912794854,
+      "inflation_due_a_lautocorrelation": 1.0,
+      "rapport_mde_sur_observe": 7.3830289499777555,
+      "periodes_requises": {
+        "0.005": {
+          "naif": 1613,
+          "corrige": 1613
+        },
+        "0.010": {
+          "naif": 404,
+          "corrige": 404
+        },
+        "0.020": {
+          "naif": 101,
+          "corrige": 101
+        },
+        "0.050": {
+          "naif": 17,
+          "corrige": 17
+        }
+      }
+    },
+    "eth_hold vs ia": {
+      "n_periodes": 31,
+      "ecart_type_difference_log": 0.11677131181464542,
+      "ecart_observe_log_par_periode": -0.021332592460909985,
+      "effet_minimal_detectable_par_periode": 0.058723690834289875,
+      "effet_minimal_detectable_annualise": 1.0032194861711385,
+      "observe_depasse_le_seuil": false,
+      "autocorrelation_rang_1": 0.17457692822596446,
+      "n_periodes_efficace": 21.78496325791313,
+      "effet_minimal_detectable_corrige": 0.07005123149701152,
+      "inflation_due_a_lautocorrelation": 1.1928955844190106,
+      "rapport_mde_sur_observe": 3.2837655163278425,
+      "periodes_requises": {
+        "0.005": {
+          "naif": 4277,
+          "corrige": 6085
+        },
+        "0.010": {
+          "naif": 1070,
+          "corrige": 1522
+        },
+        "0.020": {
+          "naif": 268,
+          "corrige": 381
+        },
+        "0.050": {
+          "naif": 43,
+          "corrige": 61
+        }
+      }
+    },
+    "eth_hold vs ia_partial": {
+      "n_periodes": 31,
+      "ecart_type_difference_log": 0.11447965401430028,
+      "ecart_observe_log_par_periode": -0.02081404482113272,
+      "effet_minimal_detectable_par_periode": 0.05757122793844548,
+      "effet_minimal_detectable_annualise": 0.9768317535228233,
+      "observe_depasse_le_seuil": false,
+      "autocorrelation_rang_1": 0.1610981568207687,
+      "n_periodes_efficace": 22.39772493461166,
+      "effet_minimal_detectable_corrige": 0.06773051629550053,
+      "inflation_due_a_lautocorrelation": 1.1764646807241501,
+      "rapport_mde_sur_observe": 3.2540775652953826,
+      "periodes_requises": {
+        "0.005": {
+          "naif": 4110,
+          "corrige": 5689
+        },
+        "0.010": {
+          "naif": 1028,
+          "corrige": 1423
+        },
+        "0.020": {
+          "naif": 257,
+          "corrige": 356
+        },
+        "0.050": {
+          "naif": 42,
+          "corrige": 57
+        }
+      }
+    },
+    "eth_hold vs markowitz": {
+      "n_periodes": 31,
+      "ecart_type_difference_log": 0.15280638384572168,
+      "ecart_observe_log_par_periode": -0.013702416266424218,
+      "effet_minimal_detectable_par_periode": 0.07684554282224439,
+      "effet_minimal_detectable_annualise": 1.4630193582140647,
+      "observe_depasse_le_seuil": false,
+      "autocorrelation_rang_1": 0.23686298913686737,
+      "n_periodes_efficace": 19.12681319154524,
+      "effet_minimal_detectable_corrige": 0.0978313894264221,
+      "inflation_due_a_lautocorrelation": 1.2730912663694915,
+      "rapport_mde_sur_observe": 7.139718099656899,
+      "periodes_requises": {
+        "0.005": {
+          "naif": 7323,
+          "corrige": 11869
+        },
+        "0.010": {
+          "naif": 1831,
+          "corrige": 2968
+        },
+        "0.020": {
+          "naif": 458,
+          "corrige": 742
+        },
+        "0.050": {
+          "naif": 74,
+          "corrige": 119
+        }
+      }
+    },
+    "eth_hold vs momentum": {
+      "n_periodes": 31,
+      "ecart_type_difference_log": 0.19202329887699382,
+      "ecart_observe_log_par_periode": 0.0022421743651184025,
+      "effet_minimal_detectable_par_periode": 0.09656752725474439,
+      "effet_minimal_detectable_annualise": 2.0720675642166797,
+      "observe_depasse_le_seuil": false,
+      "autocorrelation_rang_1": 0.0038273621093742336,
+      "n_periodes_efficace": 30.763608305832022,
+      "effet_minimal_detectable_corrige": 0.09693783615883034,
+      "inflation_due_a_lautocorrelation": 1.0038347145734514,
+      "rapport_mde_sur_observe": 43.233852668595354,
+      "periodes_requises": {
+        "0.005": {
+          "naif": 11564,
+          "corrige": 11653
+        },
+        "0.010": {
+          "naif": 2891,
+          "corrige": 2914
+        },
+        "0.020": {
+          "naif": 723,
+          "corrige": 729
+        },
+        "0.050": {
+          "naif": 116,
+          "corrige": 117
+        }
+      }
+    },
+    "eth_hold vs risk_parity": {
+      "n_periodes": 31,
+      "ecart_type_difference_log": 0.11665676088605427,
+      "ecart_observe_log_par_periode": -0.02179883706691838,
+      "effet_minimal_detectable_par_periode": 0.058666083762734106,
+      "effet_minimal_detectable_annualise": 1.0018928292083547,
+      "observe_depasse_le_seuil": false,
+      "autocorrelation_rang_1": 0.17456548422752188,
+      "n_periodes_efficace": 21.78547755110957,
+      "effet_minimal_detectable_corrige": 0.06998168622675671,
+      "inflation_due_a_lautocorrelation": 1.1928815038990297,
+      "rapport_mde_sur_observe": 3.210340350355661,
+      "periodes_requises": {
+        "0.005": {
+          "naif": 4268,
+          "corrige": 6073
+        },
+        "0.010": {
+          "naif": 1067,
+          "corrige": 1519
+        },
+        "0.020": {
+          "naif": 267,
+          "corrige": 380
+        },
+        "0.050": {
+          "naif": 43,
+          "corrige": 61
+        }
+      }
+    },
+    "eth_hold vs sixty_forty": {
+      "n_periodes": 31,
+      "ecart_type_difference_log": 0.11153754219889461,
+      "ecart_observe_log_par_periode": -0.015756142008980567,
+      "effet_minimal_detectable_par_periode": 0.05609165507107852,
+      "effet_minimal_detectable_annualise": 0.9434219945603228,
+      "observe_depasse_le_seuil": false,
+      "autocorrelation_rang_1": 0.06966981753874238,
+      "n_periodes_efficace": 26.961811190166088,
+      "effet_minimal_detectable_corrige": 0.06014569811209668,
+      "inflation_due_a_lautocorrelation": 1.0722753328615626,
+      "rapport_mde_sur_observe": 3.817285860829084,
+      "periodes_requises": {
+        "0.005": {
+          "naif": 3902,
+          "corrige": 4486
+        },
+        "0.010": {
+          "naif": 976,
+          "corrige": 1122
+        },
+        "0.020": {
+          "naif": 244,
+          "corrige": 281
+        },
+        "0.050": {
+          "naif": 40,
+          "corrige": 45
+        }
+      }
+    },
+    "ia vs ia_partial": {
+      "n_periodes": 31,
+      "ecart_type_difference_log": 0.02126249843028368,
+      "ecart_observe_log_par_periode": 0.0005185476397772619,
+      "effet_minimal_detectable_par_periode": 0.010692800866761798,
+      "effet_minimal_detectable_annualise": 0.13825200005559668,
+      "observe_depasse_le_seuil": false,
+      "autocorrelation_rang_1": 0.10386489931299218,
+      "n_periodes_efficace": 25.16629357323227,
+      "effet_minimal_detectable_corrige": 0.011867594446071567,
+      "inflation_due_a_lautocorrelation": 1.1098677132351331,
+      "rapport_mde_sur_observe": 22.886218228992806,
+      "periodes_requises": {
+        "0.005": {
+          "naif": 142,
+          "corrige": 175
+        },
+        "0.010": {
+          "naif": 36,
+          "corrige": 44
+        },
+        "0.020": {
+          "naif": 9,
+          "corrige": 11
+        },
+        "0.050": {
+          "naif": 2,
+          "corrige": 2
+        }
+      }
+    },
+    "ia vs markowitz": {
+      "n_periodes": 31,
+      "ecart_type_difference_log": 0.0955121507563127,
+      "ecart_observe_log_par_periode": 0.007630176194485773,
+      "effet_minimal_detectable_par_periode": 0.048032568314680314,
+      "effet_minimal_detectable_annualise": 0.7703654788288632,
+      "observe_depasse_le_seuil": false,
+      "autocorrelation_rang_1": 0.13860970424214258,
+      "n_periodes_efficace": 23.452372721754674,
+      "effet_minimal_detectable_corrige": 0.05522341530544204,
+      "inflation_due_a_lautocorrelation": 1.1497077346281308,
+      "rapport_mde_sur_observe": 7.237501978702833,
+      "periodes_requises": {
+        "0.005": {
+          "naif": 2861,
+          "corrige": 3782
+        },
+        "0.010": {
+          "naif": 716,
+          "corrige": 946
+        },
+        "0.020": {
+          "naif": 179,
+          "corrige": 237
+        },
+        "0.050": {
+          "naif": 29,
+          "corrige": 38
+        }
+      }
+    },
+    "ia vs momentum": {
+      "n_periodes": 31,
+      "ecart_type_difference_log": 0.1301237544231629,
+      "ecart_observe_log_par_periode": 0.023574766826028392,
+      "effet_minimal_detectable_par_periode": 0.06543856539928417,
+      "effet_minimal_detectable_annualise": 1.1635076020873436,
+      "observe_depasse_le_seuil": false,
+      "autocorrelation_rang_1": -0.04545591756743055,
+      "n_periodes_efficace": 31.0,
+      "effet_minimal_detectable_corrige": 0.06543856539928417,
+      "inflation_due_a_lautocorrelation": 1.0,
+      "rapport_mde_sur_observe": 2.775788447121982,
+      "periodes_requises": {
+        "0.005": {
+          "naif": 5310,
+          "corrige": 5310
+        },
+        "0.010": {
+          "naif": 1328,
+          "corrige": 1328
+        },
+        "0.020": {
+          "naif": 332,
+          "corrige": 332
+        },
+        "0.050": {
+          "naif": 54,
+          "corrige": 54
+        }
+      }
+    },
+    "ia vs risk_parity": {
+      "n_periodes": 31,
+      "ecart_type_difference_log": 0.050299007910304276,
+      "ecart_observe_log_par_periode": -0.0004662446060083866,
+      "effet_minimal_detectable_par_periode": 0.02529511182065655,
+      "effet_minimal_detectable_annualise": 0.3554552914803917,
+      "observe_depasse_le_seuil": false,
+      "autocorrelation_rang_1": -0.07592826182810035,
+      "n_periodes_efficace": 31.0,
+      "effet_minimal_detectable_corrige": 0.02529511182065655,
+      "inflation_due_a_lautocorrelation": 1.0,
+      "rapport_mde_sur_observe": 54.25287819887734,
+      "periodes_requises": {
+        "0.005": {
+          "naif": 794,
+          "corrige": 794
+        },
+        "0.010": {
+          "naif": 199,
+          "corrige": 199
+        },
+        "0.020": {
+          "naif": 50,
+          "corrige": 50
+        },
+        "0.050": {
+          "naif": 8,
+          "corrige": 8
+        }
+      }
+    },
+    "ia vs sixty_forty": {
+      "n_periodes": 31,
+      "ecart_type_difference_log": 0.06396754670253192,
+      "ecart_observe_log_par_periode": 0.0055764504519294255,
+      "effet_minimal_detectable_par_periode": 0.03216894952717621,
+      "effet_minimal_detectable_annualise": 0.4703335606927157,
+      "observe_depasse_le_seuil": false,
+      "autocorrelation_rang_1": -0.05895195942034246,
+      "n_periodes_efficace": 31.0,
+      "effet_minimal_detectable_corrige": 0.03216894952717621,
+      "inflation_due_a_lautocorrelation": 1.0,
+      "rapport_mde_sur_observe": 5.768714311098362,
+      "periodes_requises": {
+        "0.005": {
+          "naif": 1284,
+          "corrige": 1284
+        },
+        "0.010": {
+          "naif": 321,
+          "corrige": 321
+        },
+        "0.020": {
+          "naif": 81,
+          "corrige": 81
+        },
+        "0.050": {
+          "naif": 13,
+          "corrige": 13
+        }
+      }
+    },
+    "ia_partial vs markowitz": {
+      "n_periodes": 31,
+      "ecart_type_difference_log": 0.09224924063883139,
+      "ecart_observe_log_par_periode": 0.007111628554708502,
+      "effet_minimal_detectable_par_periode": 0.04639166763469826,
+      "effet_minimal_detectable_annualise": 0.7369118193557671,
+      "observe_depasse_le_seuil": false,
+      "autocorrelation_rang_1": 0.13589539756203897,
+      "n_periodes_efficace": 23.58249072323912,
+      "effet_minimal_detectable_corrige": 0.05318951069003698,
+      "inflation_due_a_lautocorrelation": 1.1465315519344326,
+      "rapport_mde_sur_observe": 7.479230710780164,
+      "periodes_requises": {
+        "0.005": {
+          "naif": 2669,
+          "corrige": 3509
+        },
+        "0.010": {
+          "naif": 668,
+          "corrige": 878
+        },
+        "0.020": {
+          "naif": 167,
+          "corrige": 220
+        },
+        "0.050": {
+          "naif": 27,
+          "corrige": 36
+        }
+      }
+    },
+    "ia_partial vs momentum": {
+      "n_periodes": 31,
+      "ecart_type_difference_log": 0.12930596453441948,
+      "ecart_observe_log_par_periode": 0.023056219186251135,
+      "effet_minimal_detectable_par_periode": 0.06502730307938999,
+      "effet_minimal_detectable_annualise": 1.1533619156105805,
+      "observe_depasse_le_seuil": false,
+      "autocorrelation_rang_1": -0.03991940581383537,
+      "n_periodes_efficace": 31.0,
+      "effet_minimal_detectable_corrige": 0.06502730307938999,
+      "inflation_due_a_lautocorrelation": 1.0,
+      "rapport_mde_sur_observe": 2.8203801566115843,
+      "periodes_requises": {
+        "0.005": {
+          "naif": 5244,
+          "corrige": 5244
+        },
+        "0.010": {
+          "naif": 1311,
+          "corrige": 1311
+        },
+        "0.020": {
+          "naif": 328,
+          "corrige": 328
+        },
+        "0.050": {
+          "naif": 53,
+          "corrige": 53
+        }
+      }
+    },
+    "ia_partial vs risk_parity": {
+      "n_periodes": 31,
+      "ecart_type_difference_log": 0.045729360396768975,
+      "ecart_observe_log_par_periode": -0.0009847922457856479,
+      "effet_minimal_detectable_par_periode": 0.022997059639548206,
+      "effet_minimal_detectable_annualise": 0.3189266472293464,
+      "observe_depasse_le_seuil": false,
+      "autocorrelation_rang_1": 0.010324706639731958,
+      "n_periodes_efficace": 30.366409821063943,
+      "effet_minimal_detectable_corrige": 0.023235736026611505,
+      "inflation_due_a_lautocorrelation": 1.0103785610336395,
+      "rapport_mde_sur_observe": 23.594556238686152,
+      "periodes_requises": {
+        "0.005": {
+          "naif": 656,
+          "corrige": 670
+        },
+        "0.010": {
+          "naif": 164,
+          "corrige": 168
+        },
+        "0.020": {
+          "naif": 41,
+          "corrige": 42
+        },
+        "0.050": {
+          "naif": 7,
+          "corrige": 7
+        }
+      }
+    },
+    "ia_partial vs sixty_forty": {
+      "n_periodes": 31,
+      "ecart_type_difference_log": 0.05668959822651048,
+      "ecart_observe_log_par_periode": 0.005057902812152162,
+      "effet_minimal_detectable_par_periode": 0.028508906751497025,
+      "effet_minimal_detectable_annualise": 0.4080986876650812,
+      "observe_depasse_le_seuil": false,
+      "autocorrelation_rang_1": -0.21786764790892046,
+      "n_periodes_efficace": 31.0,
+      "effet_minimal_detectable_corrige": 0.028508906751497025,
+      "inflation_due_a_lautocorrelation": 1.0,
+      "rapport_mde_sur_observe": 5.636507424184046,
+      "periodes_requises": {
+        "0.005": {
+          "naif": 1008,
+          "corrige": 1008
+        },
+        "0.010": {
+          "naif": 252,
+          "corrige": 252
+        },
+        "0.020": {
+          "naif": 63,
+          "corrige": 63
+        },
+        "0.050": {
+          "naif": 11,
+          "corrige": 11
+        }
+      }
+    },
+    "markowitz vs momentum": {
+      "n_periodes": 31,
+      "ecart_type_difference_log": 0.11071165068136504,
+      "ecart_observe_log_par_periode": 0.015944590631542625,
+      "effet_minimal_detectable_par_periode": 0.05567631848382623,
+      "effet_minimal_detectable_annualise": 0.9341370235320117,
+      "observe_depasse_le_seuil": false,
+      "autocorrelation_rang_1": -0.1848615932687241,
+      "n_periodes_efficace": 31.0,
+      "effet_minimal_detectable_corrige": 0.05567631848382623,
+      "inflation_due_a_lautocorrelation": 1.0,
+      "rapport_mde_sur_observe": 3.491862523813168,
+      "periodes_requises": {
+        "0.005": {
+          "naif": 3844,
+          "corrige": 3844
+        },
+        "0.010": {
+          "naif": 961,
+          "corrige": 961
+        },
+        "0.020": {
+          "naif": 241,
+          "corrige": 241
+        },
+        "0.050": {
+          "naif": 39,
+          "corrige": 39
+        }
+      }
+    },
+    "markowitz vs risk_parity": {
+      "n_periodes": 31,
+      "ecart_type_difference_log": 0.09843392711352836,
+      "ecart_observe_log_par_periode": -0.008096420800494152,
+      "effet_minimal_detectable_par_periode": 0.04950191458493906,
+      "effet_minimal_detectable_annualise": 0.8008224181284378,
+      "observe_depasse_le_seuil": false,
+      "autocorrelation_rang_1": -0.1426918484177775,
+      "n_periodes_efficace": 31.0,
+      "effet_minimal_detectable_corrige": 0.04950191458493906,
+      "inflation_due_a_lautocorrelation": 1.0,
+      "rapport_mde_sur_observe": 6.114049134145521,
+      "periodes_requises": {
+        "0.005": {
+          "naif": 3039,
+          "corrige": 3039
+        },
+        "0.010": {
+          "naif": 760,
+          "corrige": 760
+        },
+        "0.020": {
+          "naif": 190,
+          "corrige": 190
+        },
+        "0.050": {
+          "naif": 31,
+          "corrige": 31
+        }
+      }
+    },
+    "markowitz vs sixty_forty": {
+      "n_periodes": 31,
+      "ecart_type_difference_log": 0.11895609810305159,
+      "ecart_observe_log_par_periode": -0.0020537257425563434,
+      "effet_minimal_detectable_par_periode": 0.05982240859763069,
+      "effet_minimal_detectable_annualise": 1.0286772860954043,
+      "observe_depasse_le_seuil": false,
+      "autocorrelation_rang_1": 0.05760547152691182,
+      "n_periodes_efficace": 27.622994745373106,
+      "effet_minimal_detectable_corrige": 0.06337374343883465,
+      "inflation_due_a_lautocorrelation": 1.0593646248028972,
+      "rapport_mde_sur_observe": 30.857938879390563,
+      "periodes_requises": {
+        "0.005": {
+          "naif": 4438,
+          "corrige": 4981
+        },
+        "0.010": {
+          "naif": 1110,
+          "corrige": 1246
+        },
+        "0.020": {
+          "naif": 278,
+          "corrige": 312
+        },
+        "0.050": {
+          "naif": 45,
+          "corrige": 50
+        }
+      }
+    },
+    "momentum vs risk_parity": {
+      "n_periodes": 31,
+      "ecart_type_difference_log": 0.11944630336419726,
+      "ecart_observe_log_par_periode": -0.024041011432036782,
+      "effet_minimal_detectable_par_periode": 0.0600689302967836,
+      "effet_minimal_detectable_annualise": 1.034429943591122,
+      "observe_depasse_le_seuil": false,
+      "autocorrelation_rang_1": -0.20391315387350192,
+      "n_periodes_efficace": 31.0,
+      "effet_minimal_detectable_corrige": 0.0600689302967836,
+      "inflation_due_a_lautocorrelation": 1.0,
+      "rapport_mde_sur_observe": 2.4986024596592644,
+      "periodes_requises": {
+        "0.005": {
+          "naif": 4475,
+          "corrige": 4475
+        },
+        "0.010": {
+          "naif": 1119,
+          "corrige": 1119
+        },
+        "0.020": {
+          "naif": 280,
+          "corrige": 280
+        },
+        "0.050": {
+          "naif": 45,
+          "corrige": 45
+        }
+      }
+    },
+    "momentum vs sixty_forty": {
+      "n_periodes": 31,
+      "ecart_type_difference_log": 0.13844060629895408,
+      "ecart_observe_log_par_periode": -0.01799831637409897,
+      "effet_minimal_detectable_par_periode": 0.06962106733986176,
+      "effet_minimal_detectable_annualise": 1.269209639577165,
+      "observe_depasse_le_seuil": false,
+      "autocorrelation_rang_1": -0.0757199063386928,
+      "n_periodes_efficace": 31.0,
+      "effet_minimal_detectable_corrige": 0.06962106733986176,
+      "inflation_due_a_lautocorrelation": 1.0,
+      "rapport_mde_sur_observe": 3.8681988855386544,
+      "periodes_requises": {
+        "0.005": {
+          "naif": 6011,
+          "corrige": 6011
+        },
+        "0.010": {
+          "naif": 1503,
+          "corrige": 1503
+        },
+        "0.020": {
+          "naif": 376,
+          "corrige": 376
+        },
+        "0.050": {
+          "naif": 61,
+          "corrige": 61
+        }
+      }
+    },
+    "risk_parity vs sixty_forty": {
+      "n_periodes": 31,
+      "ecart_type_difference_log": 0.05465300311792143,
+      "ecart_observe_log_par_periode": 0.00604269505793781,
+      "effet_minimal_detectable_par_periode": 0.027484713568660734,
+      "effet_minimal_detectable_annualise": 0.3911216899602912,
+      "observe_depasse_le_seuil": false,
+      "autocorrelation_rang_1": 0.030684774040183105,
+      "n_periodes_efficace": 29.15418250234365,
+      "effet_minimal_detectable_corrige": 0.02834142144483719,
+      "inflation_due_a_lautocorrelation": 1.0311703403434158,
+      "rapport_mde_sur_observe": 4.690195545712225,
+      "periodes_requises": {
+        "0.005": {
+          "naif": 937,
+          "corrige": 997
+        },
+        "0.010": {
+          "naif": 235,
+          "corrige": 250
+        },
+        "0.020": {
+          "naif": 59,
+          "corrige": 63
+        },
+        "0.050": {
+          "naif": 10,
+          "corrige": 10
+        }
+      }
+    }
+  },
+  "lecture": [
+    "Duel publié (IA vs BTC achat-conservation), net de frais, sur 31 périodes :",
+    "  écart observé              +0.079 % par période",
+    "  effet minimal détectable   1.948 % par période",
+    "  rapport                    ×25",
+    "Formulation défendable : « le dispositif ne pouvait pas détecter un",
+    "effet de cette taille ». Formulation NON défendable : « aucun effet",
+    "n'a été trouvé » — la première décrit le plan, la seconde prétend",
+    "décrire le monde.",
+    "Duel à vues partagées (proxy de l'ablation) :",
+    "  effet minimal détectable   1.187 % par période",
+    "                             15.4% par an composé",
+    "Sur les 36 duels entre les 9 stratégies publiées, AUCUN n'est décidable :",
+    "l'écart observé reste sous le seuil de détection dans tous les cas.",
+    "Y compris le plus large — btc_hold vs momentum —, dont l'écart vaut",
+    "2.44 % par période pour un seuil de 7.34 %.",
+    "Ce n'est pas un défaut du calcul : c'est la conséquence directe de",
+    "31 périodes et de la volatilité de ce marché. Toute phrase de la forme",
+    "« la stratégie X bat la stratégie Y » est donc hors de portée de cet",
+    "échantillon, quelle que soit la taille de l'écart cumulé affiché."
+  ]
+}

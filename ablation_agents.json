@@ -1,0 +1,4144 @@
+{
+  "genere_le": "2026-08-06 04:22:34",
+  "n_periodes": 31,
+  "profil_agent_mere": {
+    "mesurable": true,
+    "n_vues": 134,
+    "attenuation_mediane": 0.7499062617172854,
+    "attenuation_moyenne": 0.7262999193681476,
+    "variation_mediane_confiance": -0.07189999999999996,
+    "part_vues_arrondies": 0.8208955223880597,
+    "part_vues_specialistes_arrondies": 0.30597014925373134,
+    "n_vues_mises_a_zero": 8,
+    "n_relevements_de_confiance": 0
+  },
+  "puissance": {
+    "n_periodes": 31,
+    "ecart_type_difference_log": 1.566572242708034e-05,
+    "ecart_observe_log_par_periode": -2.4155770500273407e-06,
+    "effet_minimal_detectable_par_periode": 7.878211062353479e-06,
+    "effet_minimal_detectable_annualise": 9.592144202619224e-05,
+    "observe_depasse_le_seuil": false
+  },
+  "plancher_de_bruit": {
+    "ecart_allocation_median": 4.9999999999980616e-06,
+    "ecart_allocation_max": 0.00033999999999999655,
+    "ecart_rendement_net_log_par_periode": -2.4155770500273407e-06,
+    "lecture": "Écart obtenu à vues et confiances IDENTIQUES : c'est le bruit propre du dispositif. Tout écart inter-bras inférieur ne dit rien de l'architecture."
+  },
+  "mode_degrade": {
+    "n_periodes_touchees": 0,
+    "n_couples_actif_periode": 0,
+    "total_couples": 155,
+    "periodes": []
+  },
+  "taux_tout_compris": 0.0015,
+  "bras_disponibles": [
+    "A_naif_c0.10",
+    "A_naif_c0.30",
+    "A_naif_c0.50",
+    "A_naif_c0.70",
+    "A_naif_c0.90",
+    "B_analyste_unique",
+    "B_prime_rejoue",
+    "C_agents_mere",
+    "D_agents_sans_mere"
+  ],
+  "confiances_bras_a": [
+    0.1,
+    0.3,
+    0.5,
+    0.7,
+    0.9
+  ],
+  "classement": [
+    {
+      "bras": "C_agents_mere",
+      "libelle": "C — 10 agents avec agent mère",
+      "rendement_brut": 0.42068188422489117,
+      "rendement_net": 0.3813410093068439,
+      "sharpe": 0.4985354360404324,
+      "max_drawdown": -0.42709592329486623,
+      "turnover_moyen": 0.6263221041031433
+    },
+    {
+      "bras": "B_prime_rejoue",
+      "libelle": "B' — mêmes vues que B, chemin des autres bras",
+      "rendement_brut": 0.3606973470687276,
+      "rendement_net": 0.3238300071125324,
+      "sharpe": 0.4568179939028657,
+      "max_drawdown": -0.4560449710175366,
+      "turnover_moyen": 0.5878212906726377
+    },
+    {
+      "bras": "B_analyste_unique",
+      "libelle": "B — analyste unique, 10 échantillons [PUBLIÉ]",
+      "rendement_brut": 0.36059401154832726,
+      "rendement_net": 0.32373087860920924,
+      "sharpe": 0.45676526472861645,
+      "max_drawdown": -0.456102011576373,
+      "turnover_moyen": 0.5877940769852793
+    },
+    {
+      "bras": "A_naif_c0.10",
+      "libelle": "A_naif_c0.10",
+      "rendement_brut": 0.25007550653014454,
+      "rendement_net": 0.2193036587977193,
+      "sharpe": 0.3963536761919258,
+      "max_drawdown": -0.4754439722816286,
+      "turnover_moyen": 0.5453439997785913
+    },
+    {
+      "bras": "D_agents_sans_mere",
+      "libelle": "D — spécialistes sans agent mère",
+      "rendement_brut": 0.20851685440939516,
+      "rendement_net": 0.17051398380443894,
+      "sharpe": 0.3574870955006741,
+      "max_drawdown": -0.40871081254676866,
+      "turnover_moyen": 0.6867638301523279
+    },
+    {
+      "bras": "A_naif_c0.50",
+      "libelle": "A_naif_c0.50",
+      "rendement_brut": 0.18970748975859997,
+      "rendement_net": 0.13874122962061297,
+      "sharpe": 0.38785189109719015,
+      "max_drawdown": -0.5499753032184354,
+      "turnover_moyen": 0.9428729680563286
+    },
+    {
+      "bras": "A_naif_c0.30",
+      "libelle": "A_naif_c0.30",
+      "rendement_brut": 0.17470941460906975,
+      "rendement_net": 0.13276279106069255,
+      "sharpe": 0.3611240321032971,
+      "max_drawdown": -0.5488616683073584,
+      "turnover_moyen": 0.7716958456775486
+    },
+    {
+      "bras": "A_naif_c0.70",
+      "libelle": "A_naif_c0.70",
+      "rendement_brut": 0.03947640180532708,
+      "rendement_net": -0.015555451483773686,
+      "sharpe": 0.3156447238795338,
+      "max_drawdown": -0.5895842809755599,
+      "turnover_moyen": 1.1614482624331786
+    },
+    {
+      "bras": "A_naif_c0.90",
+      "libelle": "A_naif_c0.90",
+      "rendement_brut": 0.03397894742856322,
+      "rendement_net": -0.027371645265187206,
+      "sharpe": 0.3163472501944615,
+      "max_drawdown": -0.5842242343274393,
+      "turnover_moyen": 1.307727168516341
+    }
+  ],
+  "detail_par_periode": [
+    {
+      "rebalance_date": "2024-01-01",
+      "next_date": "2024-01-31",
+      "bras": {
+        "B_analyste_unique": {
+          "rendement_brut": -0.059966585252284994,
+          "rendement_net": -0.061466600252284995,
+          "turnover": 1.00001,
+          "poids": {
+            "BTC-USD": 0.42088,
+            "ETH-USD": 0.25938,
+            "SOL-USD": 0.31509,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.00466
+          }
+        },
+        "C_agents_mere": {
+          "rendement_brut": -0.07517546615123749,
+          "rendement_net": -0.07667548115123748,
+          "turnover": 1.00001,
+          "poids": {
+            "BTC-USD": 0.0708,
+            "ETH-USD": 0.30622,
+            "SOL-USD": 0.52434,
+            "XRP-USD": 0.00881,
+            "USDT-USD": 0.08984
+          }
+        },
+        "D_agents_sans_mere": {
+          "rendement_brut": -0.07530950309216977,
+          "rendement_net": -0.07680950309216977,
+          "turnover": 1.0,
+          "poids": {
+            "BTC-USD": 0.06949,
+            "ETH-USD": 0.30608,
+            "SOL-USD": 0.52636,
+            "XRP-USD": 0.00855,
+            "USDT-USD": 0.08952
+          }
+        },
+        "B_prime_rejoue": {
+          "rendement_brut": -0.05996664357542991,
+          "rendement_net": -0.06146664357542991,
+          "turnover": 1.0,
+          "poids": {
+            "BTC-USD": 0.42089,
+            "ETH-USD": 0.25937,
+            "SOL-USD": 0.31509,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.00465
+          }
+        },
+        "A_naif_c0.10": {
+          "rendement_brut": -0.05901741011142731,
+          "rendement_net": -0.06051739511142731,
+          "turnover": 0.99999,
+          "poids": {
+            "BTC-USD": 0.40414,
+            "ETH-USD": 0.17491,
+            "SOL-USD": 0.31611,
+            "XRP-USD": 0.00955,
+            "USDT-USD": 0.09528
+          }
+        },
+        "A_naif_c0.30": {
+          "rendement_brut": -0.07884715006530285,
+          "rendement_net": -0.08034713506530285,
+          "turnover": 0.99999,
+          "poids": {
+            "BTC-USD": 0.27527,
+            "ETH-USD": 0.12874,
+            "SOL-USD": 0.5522,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.04378
+          }
+        },
+        "A_naif_c0.50": {
+          "rendement_brut": -0.09022299722731114,
+          "rendement_net": -0.09172299722731114,
+          "turnover": 1.0,
+          "poids": {
+            "BTC-USD": 0.20658,
+            "ETH-USD": 0.0915,
+            "SOL-USD": 0.67931,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.02261
+          }
+        },
+        "A_naif_c0.70": {
+          "rendement_brut": -0.09919196317911148,
+          "rendement_net": -0.10069196317911148,
+          "turnover": 1.0,
+          "poids": {
+            "BTC-USD": 0.15314,
+            "ETH-USD": 0.05577,
+            "SOL-USD": 0.78085,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.01024
+          }
+        },
+        "A_naif_c0.90": {
+          "rendement_brut": -0.10751762220442296,
+          "rendement_net": -0.10901762220442296,
+          "turnover": 1.0,
+          "poids": {
+            "BTC-USD": 0.10332,
+            "ETH-USD": 0.01909,
+            "SOL-USD": 0.87602,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.00157
+          }
+        }
+      }
+    },
+    {
+      "rebalance_date": "2024-01-31",
+      "next_date": "2024-03-01",
+      "bras": {
+        "B_analyste_unique": {
+          "rendement_brut": 0.46007095951557153,
+          "rendement_net": 0.4591765510277201,
+          "turnover": 0.5962723252343058,
+          "poids": {
+            "BTC-USD": 0.72965,
+            "ETH-USD": 0.17822,
+            "SOL-USD": 0.09213,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.0
+          }
+        },
+        "C_agents_mere": {
+          "rendement_brut": 0.32563756533145904,
+          "rendement_net": 0.32353040841036096,
+          "turnover": 1.4047712807320494,
+          "poids": {
+            "BTC-USD": 0.57321,
+            "ETH-USD": 0.09522,
+            "SOL-USD": 0.03158,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.3
+          }
+        },
+        "D_agents_sans_mere": {
+          "rendement_brut": 0.3217294303441048,
+          "rendement_net": 0.3193367649891809,
+          "turnover": 1.5951102366159318,
+          "poids": {
+            "BTC-USD": 0.66669,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.03331,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.3
+          }
+        },
+        "B_prime_rejoue": {
+          "rendement_brut": 0.4600705732476711,
+          "rendement_net": 0.4591761793696681,
+          "turnover": 0.5962625853353275,
+          "poids": {
+            "BTC-USD": 0.72966,
+            "ETH-USD": 0.17821,
+            "SOL-USD": 0.09213,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.0
+          }
+        },
+        "A_naif_c0.10": {
+          "rendement_brut": 0.32607012987136835,
+          "rendement_net": 0.3246153979181398,
+          "turnover": 0.9698213021523545,
+          "poids": {
+            "BTC-USD": 0.7,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.3
+          }
+        },
+        "A_naif_c0.30": {
+          "rendement_brut": 0.28526622871279717,
+          "rendement_net": 0.2836797218985232,
+          "turnover": 1.0576712095159824,
+          "poids": {
+            "BTC-USD": 0.34214,
+            "ETH-USD": 0.18114,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.17671,
+            "USDT-USD": 0.3
+          }
+        },
+        "A_naif_c0.50": {
+          "rendement_brut": 0.28525736896038056,
+          "rendement_net": 0.2832812504747292,
+          "turnover": 1.3174123237675728,
+          "poids": {
+            "BTC-USD": 0.34183,
+            "ETH-USD": 0.18137,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.17681,
+            "USDT-USD": 0.3
+          }
+        },
+        "A_naif_c0.70": {
+          "rendement_brut": 0.2852673997211456,
+          "rendement_net": 0.2829733015778187,
+          "turnover": 1.5293987622179386,
+          "poids": {
+            "BTC-USD": 0.34184,
+            "ETH-USD": 0.1814,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.17676,
+            "USDT-USD": 0.3
+          }
+        },
+        "A_naif_c0.90": {
+          "rendement_brut": 0.28531724990963936,
+          "rendement_net": 0.28271953789632187,
+          "turnover": 1.7318080088783372,
+          "poids": {
+            "BTC-USD": 0.34247,
+            "ETH-USD": 0.18101,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.17652,
+            "USDT-USD": 0.3
+          }
+        }
+      }
+    },
+    {
+      "rebalance_date": "2024-03-01",
+      "next_date": "2024-03-31",
+      "bras": {
+        "B_analyste_unique": {
+          "rendement_brut": 0.12678797693610191,
+          "rendement_net": 0.12587134205648998,
+          "turnover": 0.6110899197412909,
+          "poids": {
+            "BTC-USD": 0.44883,
+            "ETH-USD": 0.4148,
+            "SOL-USD": 0.06206,
+            "XRP-USD": 0.04799,
+            "USDT-USD": 0.02631
+          }
+        },
+        "C_agents_mere": {
+          "rendement_brut": 0.04664582036018372,
+          "rendement_net": 0.044865457760896926,
+          "turnover": 1.1869083995245318,
+          "poids": {
+            "BTC-USD": 0.07189,
+            "ETH-USD": 0.48719,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.14091,
+            "USDT-USD": 0.3
+          }
+        },
+        "D_agents_sans_mere": {
+          "rendement_brut": 0.08209902257680893,
+          "rendement_net": 0.08124913674208471,
+          "turnover": 0.5665905564828139,
+          "poids": {
+            "BTC-USD": 0.4894,
+            "ETH-USD": 0.18126,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.02934,
+            "USDT-USD": 0.3
+          }
+        },
+        "B_prime_rejoue": {
+          "rendement_brut": 0.12679538813829422,
+          "rendement_net": 0.1258787975054631,
+          "turnover": 0.6110604218874025,
+          "poids": {
+            "BTC-USD": 0.44885,
+            "ETH-USD": 0.41479,
+            "SOL-USD": 0.06207,
+            "XRP-USD": 0.04798,
+            "USDT-USD": 0.02631
+          }
+        },
+        "A_naif_c0.10": {
+          "rendement_brut": 0.11201341821670532,
+          "rendement_net": 0.11058988821670532,
+          "turnover": 0.9490199999999999,
+          "poids": {
+            "BTC-USD": 0.46285,
+            "ETH-USD": 0.3405,
+            "SOL-USD": 0.03642,
+            "XRP-USD": 0.09759,
+            "USDT-USD": 0.06264
+          }
+        },
+        "A_naif_c0.30": {
+          "rendement_brut": 0.10660166600227357,
+          "rendement_net": 0.10567650597637429,
+          "turnover": 0.616773350599514,
+          "poids": {
+            "BTC-USD": 0.48481,
+            "ETH-USD": 0.40926,
+            "SOL-USD": 0.0163,
+            "XRP-USD": 0.06613,
+            "USDT-USD": 0.0235
+          }
+        },
+        "A_naif_c0.50": {
+          "rendement_brut": 0.10405283324956893,
+          "rendement_net": 0.10287231470953279,
+          "turnover": 0.7870123600240994,
+          "poids": {
+            "BTC-USD": 0.52638,
+            "ETH-USD": 0.46902,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.00192,
+            "USDT-USD": 0.00268
+          }
+        },
+        "A_naif_c0.70": {
+          "rendement_brut": 0.10337567409396171,
+          "rendement_net": 0.10218149501437851,
+          "turnover": 0.7961193863887995,
+          "poids": {
+            "BTC-USD": 0.51557,
+            "ETH-USD": 0.48443,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.0
+          }
+        },
+        "A_naif_c0.90": {
+          "rendement_brut": 0.10306773367881775,
+          "rendement_net": 0.10187427016170213,
+          "turnover": 0.7956423447437448,
+          "poids": {
+            "BTC-USD": 0.51176,
+            "ETH-USD": 0.48824,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.0
+          }
+        }
+      }
+    },
+    {
+      "rebalance_date": "2024-03-31",
+      "next_date": "2024-04-30",
+      "bras": {
+        "B_analyste_unique": {
+          "rendement_brut": -0.19945319269537926,
+          "rendement_net": -0.20082942932278933,
+          "turnover": 0.9174910849400393,
+          "poids": {
+            "BTC-USD": 0.77497,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.22503,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.0
+          }
+        },
+        "C_agents_mere": {
+          "rendement_brut": -0.2207111478191614,
+          "rendement_net": -0.22199308952739033,
+          "turnover": 0.8546278054859485,
+          "poids": {
+            "BTC-USD": 0.20104,
+            "ETH-USD": 0.5376,
+            "SOL-USD": 0.26135,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.0
+          }
+        },
+        "D_agents_sans_mere": {
+          "rendement_brut": -0.2486562680232525,
+          "rendement_net": -0.25112273643879807,
+          "turnover": 1.6443122770303662,
+          "poids": {
+            "BTC-USD": 0.0,
+            "ETH-USD": 0.62378,
+            "SOL-USD": 0.37622,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.0
+          }
+        },
+        "B_prime_rejoue": {
+          "rendement_brut": -0.19945319269537926,
+          "rendement_net": -0.20082935193068005,
+          "turnover": 0.9174394902005387,
+          "poids": {
+            "BTC-USD": 0.77497,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.22503,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.0
+          }
+        },
+        "A_naif_c0.10": {
+          "rendement_brut": -0.18131218137264254,
+          "rendement_net": -0.1820193481740445,
+          "turnover": 0.47144453426797245,
+          "poids": {
+            "BTC-USD": 0.52566,
+            "ETH-USD": 0.15551,
+            "SOL-USD": 0.18941,
+            "XRP-USD": 0.02569,
+            "USDT-USD": 0.10372
+          }
+        },
+        "A_naif_c0.30": {
+          "rendement_brut": -0.2448777411723137,
+          "rendement_net": -0.24615331116223596,
+          "turnover": 0.8503799932814974,
+          "poids": {
+            "BTC-USD": 0.51531,
+            "ETH-USD": 0.03542,
+            "SOL-USD": 0.43347,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.0158
+          }
+        },
+        "A_naif_c0.50": {
+          "rendement_brut": -0.29144631252408026,
+          "rendement_net": -0.2933479825240803,
+          "turnover": 1.2677800000000001,
+          "poids": {
+            "BTC-USD": 0.36611,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.63389,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.0
+          }
+        },
+        "A_naif_c0.70": {
+          "rendement_brut": -0.34076160872340205,
+          "rendement_net": -0.34332081872340203,
+          "turnover": 1.70614,
+          "poids": {
+            "BTC-USD": 0.14693,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.85307,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.0
+          }
+        },
+        "A_naif_c0.90": {
+          "rendement_brut": -0.3738207221031189,
+          "rendement_net": -0.3768207221031189,
+          "turnover": 2.0,
+          "poids": {
+            "BTC-USD": 0.0,
+            "ETH-USD": 0.0,
+            "SOL-USD": 1.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.0
+          }
+        }
+      }
+    },
+    {
+      "rebalance_date": "2024-04-30",
+      "next_date": "2024-05-30",
+      "bras": {
+        "B_analyste_unique": {
+          "rendement_brut": 0.1556865701842308,
+          "rendement_net": 0.1553813501842308,
+          "turnover": 0.20348000000000005,
+          "poids": {
+            "BTC-USD": 0.8076,
+            "ETH-USD": 0.10174,
+            "SOL-USD": 0.09066,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.0
+          }
+        },
+        "C_agents_mere": {
+          "rendement_brut": 0.08877774477005004,
+          "rendement_net": 0.0864365111203083,
+          "turnover": 1.5608224331611622,
+          "poids": {
+            "BTC-USD": 0.7,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.3
+          }
+        },
+        "D_agents_sans_mere": {
+          "rendement_brut": 0.08877774477005004,
+          "rendement_net": 0.08577774477005004,
+          "turnover": 1.9999999999999998,
+          "poids": {
+            "BTC-USD": 0.7,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.3
+          }
+        },
+        "B_prime_rejoue": {
+          "rendement_brut": 0.15568540123939514,
+          "rendement_net": 0.15538021123939513,
+          "turnover": 0.20345999999999997,
+          "poids": {
+            "BTC-USD": 0.80761,
+            "ETH-USD": 0.10173,
+            "SOL-USD": 0.09066,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.0
+          }
+        },
+        "A_naif_c0.10": {
+          "rendement_brut": 0.08639808036923409,
+          "rendement_net": 0.08540606812049933,
+          "turnover": 0.6613414991565039,
+          "poids": {
+            "BTC-USD": 0.39688,
+            "ETH-USD": 0.12091,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.18221,
+            "USDT-USD": 0.3
+          }
+        },
+        "A_naif_c0.30": {
+          "rendement_brut": 0.08652222979426383,
+          "rendement_net": 0.08488852829889401,
+          "turnover": 1.089134330246547,
+          "poids": {
+            "BTC-USD": 0.39575,
+            "ETH-USD": 0.122,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.18226,
+            "USDT-USD": 0.3
+          }
+        },
+        "A_naif_c0.50": {
+          "rendement_brut": 0.08656956037163734,
+          "rendement_net": 0.08475516037163734,
+          "turnover": 1.2096,
+          "poids": {
+            "BTC-USD": 0.3952,
+            "ETH-USD": 0.12247,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.18233,
+            "USDT-USD": 0.3
+          }
+        },
+        "A_naif_c0.70": {
+          "rendement_brut": 0.08655710900664329,
+          "rendement_net": 0.0841262368199018,
+          "turnover": 1.6205814578276514,
+          "poids": {
+            "BTC-USD": 0.3952,
+            "ETH-USD": 0.12241,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.18239,
+            "USDT-USD": 0.3
+          }
+        },
+        "A_naif_c0.90": {
+          "rendement_brut": 0.08644357699155808,
+          "rendement_net": 0.08344357699155808,
+          "turnover": 2.0,
+          "poids": {
+            "BTC-USD": 0.39626,
+            "ETH-USD": 0.1214,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.18234,
+            "USDT-USD": 0.3
+          }
+        }
+      }
+    },
+    {
+      "rebalance_date": "2024-05-30",
+      "next_date": "2024-06-29",
+      "bras": {
+        "B_analyste_unique": {
+          "rendement_brut": -0.07829053134500981,
+          "rendement_net": -0.079512374961999,
+          "turnover": 0.8145624113261292,
+          "poids": {
+            "BTC-USD": 0.39661,
+            "ETH-USD": 0.21675,
+            "SOL-USD": 0.08664,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.3
+          }
+        },
+        "C_agents_mere": {
+          "rendement_brut": -0.08503635500073432,
+          "rendement_net": -0.08564432667901338,
+          "turnover": 0.4053144521860412,
+          "poids": {
+            "BTC-USD": 0.52165,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.17835,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.3
+          }
+        },
+        "D_agents_sans_mere": {
+          "rendement_brut": -0.08968842306613922,
+          "rendement_net": -0.09056666474441828,
+          "turnover": 0.5854944521860412,
+          "poids": {
+            "BTC-USD": 0.43156,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.26844,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.3
+          }
+        },
+        "B_prime_rejoue": {
+          "rendement_brut": -0.07829062408328057,
+          "rendement_net": -0.07951246964711213,
+          "turnover": 0.8145637092210407,
+          "poids": {
+            "BTC-USD": 0.39662,
+            "ETH-USD": 0.21674,
+            "SOL-USD": 0.08664,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.3
+          }
+        },
+        "A_naif_c0.10": {
+          "rendement_brut": -0.10109475952923297,
+          "rendement_net": -0.10216298958795797,
+          "turnover": 0.7121533724833364,
+          "poids": {
+            "BTC-USD": 0.49501,
+            "ETH-USD": 0.29363,
+            "SOL-USD": 0.11739,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.09397
+          }
+        },
+        "A_naif_c0.30": {
+          "rendement_brut": -0.10869853798687458,
+          "rendement_net": -0.11005258002825055,
+          "turnover": 0.9026946942506487,
+          "poids": {
+            "BTC-USD": 0.35457,
+            "ETH-USD": 0.39039,
+            "SOL-USD": 0.20058,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.05446
+          }
+        },
+        "A_naif_c0.50": {
+          "rendement_brut": -0.11381730705738068,
+          "rendement_net": -0.11567671987333196,
+          "turnover": 1.2396085439675215,
+          "poids": {
+            "BTC-USD": 0.20987,
+            "ETH-USD": 0.49206,
+            "SOL-USD": 0.2679,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.03017
+          }
+        },
+        "A_naif_c0.70": {
+          "rendement_brut": -0.11868176037609576,
+          "rendement_net": -0.1212332193696359,
+          "turnover": 1.7009726623600843,
+          "poids": {
+            "BTC-USD": 0.0,
+            "ETH-USD": 0.64394,
+            "SOL-USD": 0.34663,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.00942
+          }
+        },
+        "A_naif_c0.90": {
+          "rendement_brut": -0.11927458577871322,
+          "rendement_net": -0.12185774381529521,
+          "turnover": 1.7221053577213223,
+          "poids": {
+            "BTC-USD": 0.0,
+            "ETH-USD": 0.65868,
+            "SOL-USD": 0.34132,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.0
+          }
+        }
+      }
+    },
+    {
+      "rebalance_date": "2024-06-29",
+      "next_date": "2024-07-29",
+      "bras": {
+        "B_analyste_unique": {
+          "rendement_brut": 0.1654086640882492,
+          "rendement_net": 0.16379750314556527,
+          "turnover": 1.0741072951226198,
+          "poids": {
+            "BTC-USD": 0.65921,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.34079,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.0
+          }
+        },
+        "C_agents_mere": {
+          "rendement_brut": 0.06699082851409911,
+          "rendement_net": 0.06641691553195991,
+          "turnover": 0.38260865475946865,
+          "poids": {
+            "BTC-USD": 0.7,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.3
+          }
+        },
+        "D_agents_sans_mere": {
+          "rendement_brut": 0.06699082851409911,
+          "rendement_net": 0.06615980929000527,
+          "turnover": 0.5540128160625575,
+          "poids": {
+            "BTC-USD": 0.7,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.3
+          }
+        },
+        "B_prime_rejoue": {
+          "rendement_brut": 0.16541072807312013,
+          "rendement_net": 0.16379959631106478,
+          "turnover": 1.0740878413702277,
+          "poids": {
+            "BTC-USD": 0.6592,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.3408,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.0
+          }
+        },
+        "A_naif_c0.10": {
+          "rendement_brut": 0.07442248196601868,
+          "rendement_net": 0.07320970474128571,
+          "turnover": 0.8085181498219804,
+          "poids": {
+            "BTC-USD": 0.7794,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.2206
+          }
+        },
+        "A_naif_c0.30": {
+          "rendement_brut": 0.10472065499901771,
+          "rendement_net": 0.10313241043064557,
+          "turnover": 1.0588297122480967,
+          "poids": {
+            "BTC-USD": 0.39904,
+            "ETH-USD": 0.05462,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.24634,
+            "USDT-USD": 0.3
+          }
+        },
+        "A_naif_c0.50": {
+          "rendement_brut": 0.10463883575677871,
+          "rendement_net": 0.10254059058395537,
+          "turnover": 1.3988301152155618,
+          "poids": {
+            "BTC-USD": 0.39842,
+            "ETH-USD": 0.05528,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.2463,
+            "USDT-USD": 0.3
+          }
+        },
+        "A_naif_c0.70": {
+          "rendement_brut": 0.10471103953003884,
+          "rendement_net": 0.10190812315538804,
+          "turnover": 1.8686109164338665,
+          "poids": {
+            "BTC-USD": 0.39844,
+            "ETH-USD": 0.05502,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.24654,
+            "USDT-USD": 0.3
+          }
+        },
+        "A_naif_c0.90": {
+          "rendement_brut": 0.10498898215293882,
+          "rendement_net": 0.10214894215293882,
+          "turnover": 1.8933600000000002,
+          "poids": {
+            "BTC-USD": 0.39966,
+            "ETH-USD": 0.05332,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.24702,
+            "USDT-USD": 0.3
+          }
+        }
+      }
+    },
+    {
+      "rebalance_date": "2024-07-29",
+      "next_date": "2024-08-28",
+      "bras": {
+        "B_analyste_unique": {
+          "rendement_brut": -0.09335539312839508,
+          "rendement_net": -0.09491051812839509,
+          "turnover": 1.03675,
+          "poids": {
+            "BTC-USD": 0.21233,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.2693,
+            "XRP-USD": 0.21838,
+            "USDT-USD": 0.3
+          }
+        },
+        "C_agents_mere": {
+          "rendement_brut": -0.07566056148171424,
+          "rendement_net": -0.07670557079913554,
+          "turnover": 0.6966728782808618,
+          "poids": {
+            "BTC-USD": 0.37009,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.09483,
+            "XRP-USD": 0.23509,
+            "USDT-USD": 0.3
+          }
+        },
+        "D_agents_sans_mere": {
+          "rendement_brut": -0.0781146685373783,
+          "rendement_net": -0.0789291128547996,
+          "turnover": 0.5429628782808618,
+          "poids": {
+            "BTC-USD": 0.44694,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.08021,
+            "XRP-USD": 0.17285,
+            "USDT-USD": 0.3
+          }
+        },
+        "B_prime_rejoue": {
+          "rendement_brut": -0.09335642524600028,
+          "rendement_net": -0.09491150524600028,
+          "turnover": 1.0367199999999999,
+          "poids": {
+            "BTC-USD": 0.21233,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.26931,
+            "XRP-USD": 0.21836,
+            "USDT-USD": 0.3
+          }
+        },
+        "A_naif_c0.10": {
+          "rendement_brut": -0.11123456415772438,
+          "rendement_net": -0.11245631415772438,
+          "turnover": 0.8145000000000001,
+          "poids": {
+            "BTC-USD": 0.48078,
+            "ETH-USD": 0.05801,
+            "SOL-USD": 0.1446,
+            "XRP-USD": 0.20464,
+            "USDT-USD": 0.11197
+          }
+        },
+        "A_naif_c0.30": {
+          "rendement_brut": -0.10207542299866677,
+          "rendement_net": -0.1031601135686912,
+          "turnover": 0.7231270466829541,
+          "poids": {
+            "BTC-USD": 0.24546,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.24565,
+            "XRP-USD": 0.39985,
+            "USDT-USD": 0.10904
+          }
+        },
+        "A_naif_c0.50": {
+          "rendement_brut": -0.0992055313527584,
+          "rendement_net": -0.10099604715498112,
+          "turnover": 1.1936772014818031,
+          "poids": {
+            "BTC-USD": 0.0,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.32746,
+            "XRP-USD": 0.55329,
+            "USDT-USD": 0.11925
+          }
+        },
+        "A_naif_c0.70": {
+          "rendement_brut": -0.09548938366174697,
+          "rendement_net": -0.09731032523939281,
+          "turnover": 1.2139610517638941,
+          "poids": {
+            "BTC-USD": 0.0,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.30025,
+            "XRP-USD": 0.5909,
+            "USDT-USD": 0.10885
+          }
+        },
+        "A_naif_c0.90": {
+          "rendement_brut": -0.09510139451146125,
+          "rendement_net": -0.09695165615407254,
+          "turnover": 1.233507761740858,
+          "poids": {
+            "BTC-USD": 0.0,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.29424,
+            "XRP-USD": 0.60716,
+            "USDT-USD": 0.09859
+          }
+        }
+      }
+    },
+    {
+      "rebalance_date": "2024-08-28",
+      "next_date": "2024-09-27",
+      "bras": {
+        "B_analyste_unique": {
+          "rendement_brut": 0.07935065670728683,
+          "rendement_net": 0.07795507111648362,
+          "turnover": 0.9303903938688065,
+          "poids": {
+            "BTC-USD": 0.67221,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.02779,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.3
+          }
+        },
+        "C_agents_mere": {
+          "rendement_brut": 0.023994839191436766,
+          "rendement_net": 0.022616504925911038,
+          "turnover": 0.9188895103504857,
+          "poids": {
+            "BTC-USD": 0.0,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.7,
+            "USDT-USD": 0.3
+          }
+        },
+        "D_agents_sans_mere": {
+          "rendement_brut": 0.023994839191436766,
+          "rendement_net": 0.02242686241449407,
+          "turnover": 1.04531785129513,
+          "poids": {
+            "BTC-USD": 0.0,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.7,
+            "USDT-USD": 0.3
+          }
+        },
+        "B_prime_rejoue": {
+          "rendement_brut": 0.0793504668712616,
+          "rendement_net": 0.0779549188373806,
+          "turnover": 0.930365355920671,
+          "poids": {
+            "BTC-USD": 0.6722,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.0278,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.3
+          }
+        },
+        "A_naif_c0.10": {
+          "rendement_brut": 0.07987821102142334,
+          "rendement_net": 0.07869079968166894,
+          "turnover": 0.7916075598362688,
+          "poids": {
+            "BTC-USD": 0.7,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.3
+          }
+        },
+        "A_naif_c0.30": {
+          "rendement_brut": 0.06556339826464654,
+          "rendement_net": 0.06418159635802607,
+          "turnover": 0.9212012710803058,
+          "poids": {
+            "BTC-USD": 0.51873,
+            "ETH-USD": 0.00498,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.17629,
+            "USDT-USD": 0.3
+          }
+        },
+        "A_naif_c0.50": {
+          "rendement_brut": 0.06550380298495294,
+          "rendement_net": 0.06343030066115263,
+          "turnover": 1.3823348825335375,
+          "poids": {
+            "BTC-USD": 0.51759,
+            "ETH-USD": 0.00599,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.17641,
+            "USDT-USD": 0.3
+          }
+        },
+        "A_naif_c0.70": {
+          "rendement_brut": 0.06549925602912902,
+          "rendement_net": 0.06339009884866326,
+          "turnover": 1.406104786977182,
+          "poids": {
+            "BTC-USD": 0.5176,
+            "ETH-USD": 0.00582,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.17657,
+            "USDT-USD": 0.3
+          }
+        },
+        "A_naif_c0.90": {
+          "rendement_brut": 0.06560397709965705,
+          "rendement_net": 0.06346071999302859,
+          "turnover": 1.4288380710856443,
+          "poids": {
+            "BTC-USD": 0.51977,
+            "ETH-USD": 0.00363,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.1766,
+            "USDT-USD": 0.3
+          }
+        }
+      }
+    },
+    {
+      "rebalance_date": "2024-09-27",
+      "next_date": "2024-10-27",
+      "bras": {
+        "B_analyste_unique": {
+          "rendement_brut": 0.03575384590506554,
+          "rendement_net": 0.03520159258592861,
+          "turnover": 0.36816887942462245,
+          "poids": {
+            "BTC-USD": 0.57684,
+            "ETH-USD": 0.04886,
+            "SOL-USD": 0.16342,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.21088
+          }
+        },
+        "C_agents_mere": {
+          "rendement_brut": 0.040026024146080016,
+          "rendement_net": 0.03804295752714166,
+          "turnover": 1.3220444126255706,
+          "poids": {
+            "BTC-USD": 0.37937,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.27464,
+            "XRP-USD": 0.04599,
+            "USDT-USD": 0.3
+          }
+        },
+        "D_agents_sans_mere": {
+          "rendement_brut": 0.0293557167673111,
+          "rendement_net": 0.027553955148372746,
+          "turnover": 1.2011744126255706,
+          "poids": {
+            "BTC-USD": 0.33298,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.26059,
+            "XRP-USD": 0.10642,
+            "USDT-USD": 0.3
+          }
+        },
+        "B_prime_rejoue": {
+          "rendement_brut": 0.03573689790964127,
+          "rendement_net": 0.03518497504319926,
+          "turnover": 0.36794857762800826,
+          "poids": {
+            "BTC-USD": 0.5766,
+            "ETH-USD": 0.04884,
+            "SOL-USD": 0.16334,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.21122
+          }
+        },
+        "A_naif_c0.10": {
+          "rendement_brut": 0.016963948495388032,
+          "rendement_net": 0.016199008495388034,
+          "turnover": 0.5099599999999999,
+          "poids": {
+            "BTC-USD": 0.68151,
+            "ETH-USD": 0.18002,
+            "SOL-USD": 0.06326,
+            "XRP-USD": 0.0117,
+            "USDT-USD": 0.06351
+          }
+        },
+        "A_naif_c0.30": {
+          "rendement_brut": 0.025064750814437865,
+          "rendement_net": 0.02381021699785135,
+          "turnover": 0.8363558777243435,
+          "poids": {
+            "BTC-USD": 0.78126,
+            "ETH-USD": 0.1256,
+            "SOL-USD": 0.05865,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.03449
+          }
+        },
+        "A_naif_c0.50": {
+          "rendement_brut": 0.03262949267208576,
+          "rendement_net": 0.03129691070972512,
+          "turnover": 0.8883879749070915,
+          "poids": {
+            "BTC-USD": 0.92313,
+            "ETH-USD": 0.03787,
+            "SOL-USD": 0.03038,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.00862
+          }
+        },
+        "A_naif_c0.70": {
+          "rendement_brut": 0.034236788749694824,
+          "rendement_net": 0.03286041168213328,
+          "turnover": 0.9175847117076966,
+          "poids": {
+            "BTC-USD": 1.0,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.0
+          }
+        },
+        "A_naif_c0.90": {
+          "rendement_brut": 0.034236788749694824,
+          "rendement_net": 0.03286704307283628,
+          "turnover": 0.9131637845723652,
+          "poids": {
+            "BTC-USD": 1.0,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.0
+          }
+        }
+      }
+    },
+    {
+      "rebalance_date": "2024-10-27",
+      "next_date": "2024-11-26",
+      "bras": {
+        "B_analyste_unique": {
+          "rendement_brut": 0.32860642628669734,
+          "rendement_net": 0.32760909284016065,
+          "turnover": 0.6648889643578045,
+          "poids": {
+            "BTC-USD": 0.49077,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.50923,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.0
+          }
+        },
+        "C_agents_mere": {
+          "rendement_brut": 0.24347024712562562,
+          "rendement_net": 0.2426722949116213,
+          "turnover": 0.5319681426695617,
+          "poids": {
+            "BTC-USD": 0.63129,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.06871,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.3
+          }
+        },
+        "D_agents_sans_mere": {
+          "rendement_brut": 0.2422001796722412,
+          "rendement_net": 0.24136605546021836,
+          "turnover": 0.5560828080152298,
+          "poids": {
+            "BTC-USD": 0.60364,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.09636,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.3
+          }
+        },
+        "B_prime_rejoue": {
+          "rendement_brut": 0.3286068856239319,
+          "rendement_net": 0.32760933122277724,
+          "turnover": 0.6650362674364605,
+          "poids": {
+            "BTC-USD": 0.49078,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.50922,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.0
+          }
+        },
+        "A_naif_c0.10": {
+          "rendement_brut": 0.32815794690847394,
+          "rendement_net": 0.3277413023113911,
+          "turnover": 0.2777630647218935,
+          "poids": {
+            "BTC-USD": 0.82021,
+            "ETH-USD": 0.04443,
+            "SOL-USD": 0.08146,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.05391
+          }
+        },
+        "A_naif_c0.30": {
+          "rendement_brut": 0.34179445762634275,
+          "rendement_net": 0.3413204227431888,
+          "turnover": 0.31602325543596355,
+          "poids": {
+            "BTC-USD": 0.77788,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.22212,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.0
+          }
+        },
+        "A_naif_c0.50": {
+          "rendement_brut": 0.3235289124965668,
+          "rendement_net": 0.3217684948091539,
+          "turnover": 1.1736117916085589,
+          "poids": {
+            "BTC-USD": 0.38023,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.61977,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.0
+          }
+        },
+        "A_naif_c0.70": {
+          "rendement_brut": 0.30606353282928467,
+          "rendement_net": 0.30306353282928467,
+          "turnover": 2.0,
+          "poids": {
+            "BTC-USD": 0.0,
+            "ETH-USD": 0.0,
+            "SOL-USD": 1.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.0
+          }
+        },
+        "A_naif_c0.90": {
+          "rendement_brut": 0.30606353282928467,
+          "rendement_net": 0.30306353282928467,
+          "turnover": 2.0,
+          "poids": {
+            "BTC-USD": 0.0,
+            "ETH-USD": 0.0,
+            "SOL-USD": 1.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.0
+          }
+        }
+      }
+    },
+    {
+      "rebalance_date": "2024-11-26",
+      "next_date": "2024-12-26",
+      "bras": {
+        "B_analyste_unique": {
+          "rendement_brut": 0.08069066927671432,
+          "rendement_net": 0.07936577927671433,
+          "turnover": 0.8832600000000002,
+          "poids": {
+            "BTC-USD": 0.46262,
+            "ETH-USD": 0.05057,
+            "SOL-USD": 0.09575,
+            "XRP-USD": 0.14583,
+            "USDT-USD": 0.24523
+          }
+        },
+        "C_agents_mere": {
+          "rendement_brut": 0.1579895923292637,
+          "rendement_net": 0.15703953395174336,
+          "turnover": 0.6333722516802298,
+          "poids": {
+            "BTC-USD": 0.44187,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.25813,
+            "USDT-USD": 0.3
+          }
+        },
+        "D_agents_sans_mere": {
+          "rendement_brut": 0.19930145630121232,
+          "rendement_net": 0.19810430850482713,
+          "turnover": 0.7980985309234505,
+          "poids": {
+            "BTC-USD": 0.35926,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.34074,
+            "USDT-USD": 0.3
+          }
+        },
+        "B_prime_rejoue": {
+          "rendement_brut": 0.08066975230991841,
+          "rendement_net": 0.0793444573099184,
+          "turnover": 0.88353,
+          "poids": {
+            "BTC-USD": 0.46251,
+            "ETH-USD": 0.05056,
+            "SOL-USD": 0.09572,
+            "XRP-USD": 0.14579,
+            "USDT-USD": 0.24541
+          }
+        },
+        "A_naif_c0.10": {
+          "rendement_brut": 0.2142547912067175,
+          "rendement_net": 0.21275639411216019,
+          "turnover": 0.9989313963715428,
+          "poids": {
+            "BTC-USD": 0.37011,
+            "ETH-USD": 0.15788,
+            "SOL-USD": 0.05828,
+            "XRP-USD": 0.38593,
+            "USDT-USD": 0.02779
+          }
+        },
+        "A_naif_c0.30": {
+          "rendement_brut": 0.32510077617347244,
+          "rendement_net": 0.32300220117347245,
+          "turnover": 1.39905,
+          "poids": {
+            "BTC-USD": 0.28499,
+            "ETH-USD": 0.10616,
+            "SOL-USD": 0.01549,
+            "XRP-USD": 0.58291,
+            "USDT-USD": 0.01046
+          }
+        },
+        "A_naif_c0.50": {
+          "rendement_brut": 0.404800855101943,
+          "rendement_net": 0.40248548510194304,
+          "turnover": 1.54358,
+          "poids": {
+            "BTC-USD": 0.22821,
+            "ETH-USD": 0.03811,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.72955,
+            "USDT-USD": 0.00413
+          }
+        },
+        "A_naif_c0.70": {
+          "rendement_brut": 0.47237876715958116,
+          "rendement_net": 0.46937876715958116,
+          "turnover": 2.0,
+          "poids": {
+            "BTC-USD": 0.13744,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.86149,
+            "USDT-USD": 0.00107
+          }
+        },
+        "A_naif_c0.90": {
+          "rendement_brut": 0.5286384193778038,
+          "rendement_net": 0.5256384193778038,
+          "turnover": 2.0,
+          "poids": {
+            "BTC-USD": 0.0261,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.9739,
+            "USDT-USD": 0.0
+          }
+        }
+      }
+    },
+    {
+      "rebalance_date": "2024-12-26",
+      "next_date": "2025-01-25",
+      "bras": {
+        "B_analyste_unique": {
+          "rendement_brut": 0.10417464001178742,
+          "rendement_net": 0.10260440806503325,
+          "turnover": 1.0468212978361116,
+          "poids": {
+            "BTC-USD": 0.9693,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0307,
+            "USDT-USD": 0.0
+          }
+        },
+        "C_agents_mere": {
+          "rendement_brut": 0.14609400532007216,
+          "rendement_net": 0.1447397167767436,
+          "turnover": 0.9028590288857059,
+          "poids": {
+            "BTC-USD": 0.84889,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.15111,
+            "USDT-USD": 0.0
+          }
+        },
+        "D_agents_sans_mere": {
+          "rendement_brut": 0.20511741861104965,
+          "rendement_net": 0.2040154332881215,
+          "turnover": 0.7346568819521093,
+          "poids": {
+            "BTC-USD": 0.67935,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.32065,
+            "USDT-USD": 0.0
+          }
+        },
+        "B_prime_rejoue": {
+          "rendement_brut": 0.10417464001178742,
+          "rendement_net": 0.10260412826018693,
+          "turnover": 1.0470078344003277,
+          "poids": {
+            "BTC-USD": 0.9693,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0307,
+            "USDT-USD": 0.0
+          }
+        },
+        "A_naif_c0.10": {
+          "rendement_brut": 0.17145232475399969,
+          "rendement_net": 0.17059235585048277,
+          "turnover": 0.5733126023446058,
+          "poids": {
+            "BTC-USD": 0.55634,
+            "ETH-USD": 0.10159,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.2714,
+            "USDT-USD": 0.07068
+          }
+        },
+        "A_naif_c0.30": {
+          "rendement_brut": 0.3822045145344734,
+          "rendement_net": 0.38171092536395873,
+          "turnover": 0.32905944700978074,
+          "poids": {
+            "BTC-USD": 0.1494,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.83378,
+            "USDT-USD": 0.01682
+          }
+        },
+        "A_naif_c0.50": {
+          "rendement_brut": 0.44162535667419434,
+          "rendement_net": 0.44102727798080954,
+          "turnover": 0.3987191289232093,
+          "poids": {
+            "BTC-USD": 0.0,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.0,
+            "XRP-USD": 1.0,
+            "USDT-USD": 0.0
+          }
+        },
+        "A_naif_c0.70": {
+          "rendement_brut": 0.44162535667419434,
+          "rendement_net": 0.44133148988042653,
+          "turnover": 0.19591119584521657,
+          "poids": {
+            "BTC-USD": 0.0,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.0,
+            "XRP-USD": 1.0,
+            "USDT-USD": 0.0
+          }
+        },
+        "A_naif_c0.90": {
+          "rendement_brut": 0.44162535667419434,
+          "rendement_net": 0.4415720033983984,
+          "turnover": 0.03556885053061243,
+          "poids": {
+            "BTC-USD": 0.0,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.0,
+            "XRP-USD": 1.0,
+            "USDT-USD": 0.0
+          }
+        }
+      }
+    },
+    {
+      "rebalance_date": "2025-01-25",
+      "next_date": "2025-02-24",
+      "bras": {
+        "B_analyste_unique": {
+          "rendement_brut": -0.23203246093630792,
+          "rendement_net": -0.23345689892959504,
+          "turnover": 0.9496253288580775,
+          "poids": {
+            "BTC-USD": 0.48511,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.31655,
+            "XRP-USD": 0.11028,
+            "USDT-USD": 0.08807
+          }
+        },
+        "C_agents_mere": {
+          "rendement_brut": -0.09013683592081069,
+          "rendement_net": -0.09103683592081069,
+          "turnover": 0.6000000000000001,
+          "poids": {
+            "BTC-USD": 0.68628,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.01372,
+            "USDT-USD": 0.3
+          }
+        },
+        "D_agents_sans_mere": {
+          "rendement_brut": -0.17969779159128665,
+          "rendement_net": -0.18138514159128666,
+          "turnover": 1.1249,
+          "poids": {
+            "BTC-USD": 0.3861,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.26245,
+            "XRP-USD": 0.05145,
+            "USDT-USD": 0.3
+          }
+        },
+        "B_prime_rejoue": {
+          "rendement_brut": -0.23197234514653683,
+          "rendement_net": -0.23339715813982395,
+          "turnover": 0.9498753288580775,
+          "poids": {
+            "BTC-USD": 0.48498,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.31647,
+            "XRP-USD": 0.11025,
+            "USDT-USD": 0.0883
+          }
+        },
+        "A_naif_c0.10": {
+          "rendement_brut": -0.21210073859035966,
+          "rendement_net": -0.212734537445871,
+          "turnover": 0.42253257034089425,
+          "poids": {
+            "BTC-USD": 0.50994,
+            "ETH-USD": 0.07411,
+            "SOL-USD": 0.20442,
+            "XRP-USD": 0.14428,
+            "USDT-USD": 0.06725
+          }
+        },
+        "A_naif_c0.30": {
+          "rendement_brut": -0.28265491002976895,
+          "rendement_net": -0.28440008240121967,
+          "turnover": 1.1634482476338068,
+          "poids": {
+            "BTC-USD": 0.28116,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.38121,
+            "XRP-USD": 0.2879,
+            "USDT-USD": 0.04973
+          }
+        },
+        "A_naif_c0.50": {
+          "rendement_brut": -0.3530824389827251,
+          "rendement_net": -0.35487106898272514,
+          "turnover": 1.19242,
+          "poids": {
+            "BTC-USD": 0.00673,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.54691,
+            "XRP-USD": 0.40379,
+            "USDT-USD": 0.04257
+          }
+        },
+        "A_naif_c0.70": {
+          "rendement_brut": -0.3588840336018801,
+          "rendement_net": -0.3606009336018801,
+          "turnover": 1.1446000000000003,
+          "poids": {
+            "BTC-USD": 0.0,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.54751,
+            "XRP-USD": 0.4277,
+            "USDT-USD": 0.02479
+          }
+        },
+        "A_naif_c0.90": {
+          "rendement_brut": -0.3653303634673357,
+          "rendement_net": -0.3670628034673357,
+          "turnover": 1.1549600000000002,
+          "poids": {
+            "BTC-USD": 0.0,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.56503,
+            "XRP-USD": 0.42252,
+            "USDT-USD": 0.01245
+          }
+        }
+      }
+    },
+    {
+      "rebalance_date": "2025-02-24",
+      "next_date": "2025-03-26",
+      "bras": {
+        "B_analyste_unique": {
+          "rendement_brut": -0.06191551971673966,
+          "rendement_net": -0.06278139062669101,
+          "turnover": 0.5772472733008955,
+          "poids": {
+            "BTC-USD": 0.51141,
+            "ETH-USD": 0.16999,
+            "SOL-USD": 0.07339,
+            "XRP-USD": 0.01191,
+            "USDT-USD": 0.2333
+          }
+        },
+        "C_agents_mere": {
+          "rendement_brut": -0.035439133644104004,
+          "rendement_net": -0.035561355560734205,
+          "turnover": 0.08148127775346539,
+          "poids": {
+            "BTC-USD": 0.7,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.3
+          }
+        },
+        "D_agents_sans_mere": {
+          "rendement_brut": -0.035439133644104004,
+          "rendement_net": -0.03630495444885798,
+          "turnover": 0.5772138698359844,
+          "poids": {
+            "BTC-USD": 0.7,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.3
+          }
+        },
+        "B_prime_rejoue": {
+          "rendement_brut": -0.06188961868286133,
+          "rendement_net": -0.06275539372434853,
+          "turnover": 0.5771833609914702,
+          "poids": {
+            "BTC-USD": 0.51119,
+            "ETH-USD": 0.16992,
+            "SOL-USD": 0.07336,
+            "XRP-USD": 0.0119,
+            "USDT-USD": 0.23363
+          }
+        },
+        "A_naif_c0.10": {
+          "rendement_brut": -0.03917120672941208,
+          "rendement_net": -0.04003427305070506,
+          "turnover": 0.5753775475286553,
+          "poids": {
+            "BTC-USD": 0.63873,
+            "ETH-USD": 0.03777,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.02351,
+            "USDT-USD": 0.3
+          }
+        },
+        "A_naif_c0.30": {
+          "rendement_brut": -0.03940809505343437,
+          "rendement_net": -0.04110059378364793,
+          "turnover": 1.1283324868090385,
+          "poids": {
+            "BTC-USD": 0.63647,
+            "ETH-USD": 0.03959,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.02394,
+            "USDT-USD": 0.3
+          }
+        },
+        "A_naif_c0.50": {
+          "rendement_brut": -0.03951021168470383,
+          "rendement_net": -0.0422135099605745,
+          "turnover": 1.8021988505804427,
+          "poids": {
+            "BTC-USD": 0.63568,
+            "ETH-USD": 0.04031,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.02401,
+            "USDT-USD": 0.3
+          }
+        },
+        "A_naif_c0.70": {
+          "rendement_brut": -0.03948434311270714,
+          "rendement_net": -0.04229690886011733,
+          "turnover": 1.8750438316067959,
+          "poids": {
+            "BTC-USD": 0.63616,
+            "ETH-USD": 0.04003,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.02382,
+            "USDT-USD": 0.3
+          }
+        },
+        "A_naif_c0.90": {
+          "rendement_brut": -0.039251441391706464,
+          "rendement_net": -0.042122442763099545,
+          "turnover": 1.9140009142620538,
+          "poids": {
+            "BTC-USD": 0.63838,
+            "ETH-USD": 0.03824,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.02339,
+            "USDT-USD": 0.3
+          }
+        }
+      }
+    },
+    {
+      "rebalance_date": "2025-03-26",
+      "next_date": "2025-04-25",
+      "bras": {
+        "B_analyste_unique": {
+          "rendement_brut": 0.07952684669494628,
+          "rendement_net": 0.07865524281643588,
+          "turnover": 0.5810692523402641,
+          "poids": {
+            "BTC-USD": 0.7917,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.09212,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.11619
+          }
+        },
+        "C_agents_mere": {
+          "rendement_brut": 0.06244540214538574,
+          "rendement_net": 0.062412129725041135,
+          "turnover": 0.022181613563072355,
+          "poids": {
+            "BTC-USD": 0.7,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.3
+          }
+        },
+        "D_agents_sans_mere": {
+          "rendement_brut": 0.06244540214538574,
+          "rendement_net": 0.062412129725041135,
+          "turnover": 0.022181613563072355,
+          "poids": {
+            "BTC-USD": 0.7,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.3
+          }
+        },
+        "B_prime_rejoue": {
+          "rendement_brut": 0.07952595731735229,
+          "rendement_net": 0.07865355852717584,
+          "turnover": 0.581599193450969,
+          "poids": {
+            "BTC-USD": 0.79169,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.09212,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.11619
+          }
+        },
+        "A_naif_c0.10": {
+          "rendement_brut": 0.07318416190564632,
+          "rendement_net": 0.07256793205290146,
+          "turnover": 0.410819901829902,
+          "poids": {
+            "BTC-USD": 0.83645,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.01815,
+            "USDT-USD": 0.14539
+          }
+        },
+        "A_naif_c0.30": {
+          "rendement_brut": 0.05007412492990494,
+          "rendement_net": 0.04995989675683631,
+          "turnover": 0.07615211537908645,
+          "poids": {
+            "BTC-USD": 0.63841,
+            "ETH-USD": 0.06159,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.3
+          }
+        },
+        "A_naif_c0.50": {
+          "rendement_brut": 0.04993753670930863,
+          "rendement_net": 0.04982297524469318,
+          "turnover": 0.07637430974363271,
+          "poids": {
+            "BTC-USD": 0.63773,
+            "ETH-USD": 0.06227,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.3
+          }
+        },
+        "A_naif_c0.70": {
+          "rendement_brut": 0.05002591732263565,
+          "rendement_net": 0.04991200568877544,
+          "turnover": 0.07594108924014091,
+          "poids": {
+            "BTC-USD": 0.63817,
+            "ETH-USD": 0.06183,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.3
+          }
+        },
+        "A_naif_c0.90": {
+          "rendement_brut": -0.05085834756195545,
+          "rendement_net": -0.05292176225450729,
+          "turnover": 1.3756097950345545,
+          "poids": {
+            "BTC-USD": 0.0,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.71291,
+            "USDT-USD": 0.28709
+          }
+        }
+      }
+    },
+    {
+      "rebalance_date": "2025-04-25",
+      "next_date": "2025-05-25",
+      "bras": {
+        "B_analyste_unique": {
+          "rendement_brut": 0.15256071184158326,
+          "rendement_net": 0.15225492998421106,
+          "turnover": 0.20385457158146666,
+          "poids": {
+            "BTC-USD": 0.87178,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.12245,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.00577
+          }
+        },
+        "C_agents_mere": {
+          "rendement_brut": 0.11907199796199798,
+          "rendement_net": 0.11855409390628169,
+          "turnover": 0.34526937047752804,
+          "poids": {
+            "BTC-USD": 0.54482,
+            "ETH-USD": 0.07039,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.08479,
+            "USDT-USD": 0.3
+          }
+        },
+        "D_agents_sans_mere": {
+          "rendement_brut": 0.1222879262304306,
+          "rendement_net": 0.1217669321747143,
+          "turnover": 0.34732937047752804,
+          "poids": {
+            "BTC-USD": 0.54379,
+            "ETH-USD": 0.07965,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.07656,
+            "USDT-USD": 0.3
+          }
+        },
+        "B_prime_rejoue": {
+          "rendement_brut": 0.15256071184158326,
+          "rendement_net": 0.15225492672512386,
+          "turnover": 0.20385674430626854,
+          "poids": {
+            "BTC-USD": 0.87178,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.12245,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.00577
+          }
+        },
+        "A_naif_c0.10": {
+          "rendement_brut": 0.13800643599510193,
+          "rendement_net": 0.13780321599510192,
+          "turnover": 0.13548000000000013,
+          "poids": {
+            "BTC-USD": 0.83566,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.06774,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.0966
+          }
+        },
+        "A_naif_c0.30": {
+          "rendement_brut": 0.1382672931432724,
+          "rendement_net": 0.1375251465189103,
+          "turnover": 0.4947644162414049,
+          "poids": {
+            "BTC-USD": 0.89043,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.01899,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.09058
+          }
+        },
+        "A_naif_c0.50": {
+          "rendement_brut": 0.14093175261974336,
+          "rendement_net": 0.14013017859599405,
+          "turnover": 0.5343826824995457,
+          "poids": {
+            "BTC-USD": 0.92861,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.07139
+          }
+        },
+        "A_naif_c0.70": {
+          "rendement_brut": 0.14535607110500337,
+          "rendement_net": 0.14446845898309418,
+          "turnover": 0.5917414146061168,
+          "poids": {
+            "BTC-USD": 0.95769,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.04231
+          }
+        },
+        "A_naif_c0.90": {
+          "rendement_brut": 0.15050002598762513,
+          "rendement_net": 0.14752552598762514,
+          "turnover": 1.983,
+          "poids": {
+            "BTC-USD": 0.9915,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.0085
+          }
+        }
+      }
+    },
+    {
+      "rebalance_date": "2025-05-25",
+      "next_date": "2025-06-24",
+      "bras": {
+        "B_analyste_unique": {
+          "rendement_brut": -0.030122741383910183,
+          "rendement_net": -0.03086227138391018,
+          "turnover": 0.49302,
+          "poids": {
+            "BTC-USD": 0.75349,
+            "ETH-USD": 0.24651,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.0
+          }
+        },
+        "C_agents_mere": {
+          "rendement_brut": -0.018723177909851074,
+          "rendement_net": -0.01923697040709844,
+          "turnover": 0.3425283314982445,
+          "poids": {
+            "BTC-USD": 0.7,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.3
+          }
+        },
+        "D_agents_sans_mere": {
+          "rendement_brut": -0.018723177909851074,
+          "rendement_net": -0.019247265898866172,
+          "turnover": 0.3493919926767317,
+          "poids": {
+            "BTC-USD": 0.7,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.3
+          }
+        },
+        "B_prime_rejoue": {
+          "rendement_brut": -0.03012260654568672,
+          "rendement_net": -0.030862106545686722,
+          "turnover": 0.49300000000000005,
+          "poids": {
+            "BTC-USD": 0.7535,
+            "ETH-USD": 0.2465,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.0
+          }
+        },
+        "A_naif_c0.10": {
+          "rendement_brut": -0.03827648636043072,
+          "rendement_net": -0.03917111636043072,
+          "turnover": 0.59642,
+          "poids": {
+            "BTC-USD": 0.60704,
+            "ETH-USD": 0.28782,
+            "SOL-USD": 0.05743,
+            "XRP-USD": 0.01039,
+            "USDT-USD": 0.03732
+          }
+        },
+        "A_naif_c0.30": {
+          "rendement_brut": -0.03425779347658157,
+          "rendement_net": -0.03565364847658157,
+          "turnover": 0.9305700000000002,
+          "poids": {
+            "BTC-USD": 0.5204,
+            "ETH-USD": 0.46528,
+            "SOL-USD": 0.00925,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.00506
+          }
+        },
+        "A_naif_c0.50": {
+          "rendement_brut": -0.035163129014968875,
+          "rendement_net": -0.037024089014968876,
+          "turnover": 1.2406399999999997,
+          "poids": {
+            "BTC-USD": 0.37968,
+            "ETH-USD": 0.62032,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.0
+          }
+        },
+        "A_naif_c0.70": {
+          "rendement_brut": -0.038159369178414344,
+          "rendement_net": -0.04068695917841435,
+          "turnover": 1.6850600000000002,
+          "poids": {
+            "BTC-USD": 0.15747,
+            "ETH-USD": 0.84253,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.0
+          }
+        },
+        "A_naif_c0.90": {
+          "rendement_brut": -0.04028266668319702,
+          "rendement_net": -0.043282666683197024,
+          "turnover": 2.0,
+          "poids": {
+            "BTC-USD": 0.0,
+            "ETH-USD": 1.0,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.0
+          }
+        }
+      }
+    },
+    {
+      "rebalance_date": "2025-06-24",
+      "next_date": "2025-07-24",
+      "bras": {
+        "B_analyste_unique": {
+          "rendement_brut": 0.10058435086011887,
+          "rendement_net": 0.09985256778839235,
+          "turnover": 0.4878553811510111,
+          "poids": {
+            "BTC-USD": 0.85012,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.0093,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.14058
+          }
+        },
+        "C_agents_mere": {
+          "rendement_brut": 0.08087968826293944,
+          "rendement_net": 0.08086240578044702,
+          "turnover": 0.011521654994943509,
+          "poids": {
+            "BTC-USD": 0.7,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.3
+          }
+        },
+        "D_agents_sans_mere": {
+          "rendement_brut": 0.08087968826293944,
+          "rendement_net": 0.08086240578044702,
+          "turnover": 0.011521654994943509,
+          "poids": {
+            "BTC-USD": 0.7,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.3
+          }
+        },
+        "B_prime_rejoue": {
+          "rendement_brut": 0.10058435086011887,
+          "rendement_net": 0.09985259757586087,
+          "turnover": 0.48783552283866216,
+          "poids": {
+            "BTC-USD": 0.85012,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.0093,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.14058
+          }
+        },
+        "A_naif_c0.10": {
+          "rendement_brut": 0.13170885804533958,
+          "rendement_net": 0.13087577208277354,
+          "turnover": 0.5553906417106852,
+          "poids": {
+            "BTC-USD": 0.83199,
+            "ETH-USD": 0.06921,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.0988
+          }
+        },
+        "A_naif_c0.30": {
+          "rendement_brut": 0.08087968826293944,
+          "rendement_net": 0.07946868307549604,
+          "turnover": 0.9406701249622695,
+          "poids": {
+            "BTC-USD": 0.7,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.3
+          }
+        },
+        "A_naif_c0.50": {
+          "rendement_brut": 0.08087968826293944,
+          "rendement_net": 0.07902860273509693,
+          "turnover": 1.2340570185616702,
+          "poids": {
+            "BTC-USD": 0.7,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.3
+          }
+        },
+        "A_naif_c0.70": {
+          "rendement_brut": 0.08087968826293944,
+          "rendement_net": 0.07835767800803248,
+          "turnover": 1.681340169937973,
+          "poids": {
+            "BTC-USD": 0.7,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.3
+          }
+        },
+        "A_naif_c0.90": {
+          "rendement_brut": 0.08087968826293944,
+          "rendement_net": 0.07787968826293944,
+          "turnover": 2.0,
+          "poids": {
+            "BTC-USD": 0.7,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.3
+          }
+        }
+      }
+    },
+    {
+      "rebalance_date": "2025-07-24",
+      "next_date": "2025-08-23",
+      "bras": {
+        "B_analyste_unique": {
+          "rendement_brut": 0.04605783940255642,
+          "rendement_net": 0.04538250940255642,
+          "turnover": 0.45022000000000006,
+          "poids": {
+            "BTC-USD": 0.77489,
+            "ETH-USD": 0.22511,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.0
+          }
+        },
+        "C_agents_mere": {
+          "rendement_brut": 0.2890416383743286,
+          "rendement_net": 0.2860416383743286,
+          "turnover": 2.0,
+          "poids": {
+            "BTC-USD": 0.0,
+            "ETH-USD": 1.0,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.0
+          }
+        },
+        "D_agents_sans_mere": {
+          "rendement_brut": 0.10548202524125576,
+          "rendement_net": 0.10397137867949097,
+          "turnover": 1.00709770784319,
+          "poids": {
+            "BTC-USD": 0.21891,
+            "ETH-USD": 0.31928,
+            "SOL-USD": 0.16182,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.3
+          }
+        },
+        "B_prime_rejoue": {
+          "rendement_brut": 0.04605783940255642,
+          "rendement_net": 0.04538250940255642,
+          "turnover": 0.45022000000000006,
+          "poids": {
+            "BTC-USD": 0.77489,
+            "ETH-USD": 0.22511,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.0
+          }
+        },
+        "A_naif_c0.10": {
+          "rendement_brut": 0.07096980952739716,
+          "rendement_net": 0.06975006592577641,
+          "turnover": 0.8131624010804958,
+          "poids": {
+            "BTC-USD": 0.47122,
+            "ETH-USD": 0.27202,
+            "SOL-USD": 0.07424,
+            "XRP-USD": 0.15291,
+            "USDT-USD": 0.02961
+          }
+        },
+        "A_naif_c0.30": {
+          "rendement_brut": 0.12020299145758151,
+          "rendement_net": 0.11803297145758151,
+          "turnover": 1.44668,
+          "poids": {
+            "BTC-USD": 0.26977,
+            "ETH-USD": 0.44615,
+            "SOL-USD": 0.04352,
+            "XRP-USD": 0.23367,
+            "USDT-USD": 0.00689
+          }
+        },
+        "A_naif_c0.50": {
+          "rendement_brut": 0.18063288211524486,
+          "rendement_net": 0.17773419211524485,
+          "turnover": 1.93246,
+          "poids": {
+            "BTC-USD": 0.03377,
+            "ETH-USD": 0.66037,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.30586,
+            "USDT-USD": 0.0
+          }
+        },
+        "A_naif_c0.70": {
+          "rendement_brut": 0.2085435327887535,
+          "rendement_net": 0.2055435327887535,
+          "turnover": 2.0,
+          "poids": {
+            "BTC-USD": 0.0,
+            "ETH-USD": 0.7483,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.2517,
+            "USDT-USD": 0.0
+          }
+        },
+        "A_naif_c0.90": {
+          "rendement_brut": 0.23987287098169327,
+          "rendement_net": 0.23687287098169327,
+          "turnover": 2.0,
+          "poids": {
+            "BTC-USD": 0.0,
+            "ETH-USD": 0.84626,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.15374,
+            "USDT-USD": 0.0
+          }
+        }
+      }
+    },
+    {
+      "rebalance_date": "2025-08-23",
+      "next_date": "2025-09-22",
+      "bras": {
+        "B_analyste_unique": {
+          "rendement_brut": -0.05564138488829135,
+          "rendement_net": -0.056126815695424034,
+          "turnover": 0.3236205380884564,
+          "poids": {
+            "BTC-USD": 0.56079,
+            "ETH-USD": 0.34806,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.09115
+          }
+        },
+        "C_agents_mere": {
+          "rendement_brut": -0.03556411059558391,
+          "rendement_net": -0.03718214559558391,
+          "turnover": 1.07869,
+          "poids": {
+            "BTC-USD": 0.21816,
+            "ETH-USD": 0.46065,
+            "SOL-USD": 0.32118,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.0
+          }
+        },
+        "D_agents_sans_mere": {
+          "rendement_brut": -0.03606391108334066,
+          "rendement_net": -0.03745682528188442,
+          "turnover": 0.9286094656958405,
+          "poids": {
+            "BTC-USD": 0.0,
+            "ETH-USD": 0.57581,
+            "SOL-USD": 0.42419,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.0
+          }
+        },
+        "B_prime_rejoue": {
+          "rendement_brut": -0.05564163682579994,
+          "rendement_net": -0.05612703763293262,
+          "turnover": 0.32360053808845646,
+          "poids": {
+            "BTC-USD": 0.5608,
+            "ETH-USD": 0.34806,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.09114
+          }
+        },
+        "A_naif_c0.10": {
+          "rendement_brut": -0.04590679323732853,
+          "rendement_net": -0.046446088607379,
+          "turnover": 0.35953024670031136,
+          "poids": {
+            "BTC-USD": 0.58199,
+            "ETH-USD": 0.30292,
+            "SOL-USD": 0.06049,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.0546
+          }
+        },
+        "A_naif_c0.30": {
+          "rendement_brut": -0.10742561068654062,
+          "rendement_net": -0.1086254011926906,
+          "turnover": 0.7998603374333159,
+          "poids": {
+            "BTC-USD": 0.04004,
+            "ETH-USD": 0.9048,
+            "SOL-USD": 0.04049,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.01467
+          }
+        },
+        "A_naif_c0.50": {
+          "rendement_brut": -0.12123721837997437,
+          "rendement_net": -0.12207419775020464,
+          "turnover": 0.5579862468201813,
+          "poids": {
+            "BTC-USD": 0.0,
+            "ETH-USD": 1.0,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.0
+          }
+        },
+        "A_naif_c0.70": {
+          "rendement_brut": -0.12123721837997437,
+          "rendement_net": -0.12184279112478973,
+          "turnover": 0.40371516321023604,
+          "poids": {
+            "BTC-USD": 0.0,
+            "ETH-USD": 1.0,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.0
+          }
+        },
+        "A_naif_c0.90": {
+          "rendement_brut": -0.12123721837997437,
+          "rendement_net": -0.12159775976509167,
+          "turnover": 0.24036092341153253,
+          "poids": {
+            "BTC-USD": 0.0,
+            "ETH-USD": 1.0,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.0
+          }
+        }
+      }
+    },
+    {
+      "rebalance_date": "2025-09-22",
+      "next_date": "2025-10-22",
+      "bras": {
+        "B_analyste_unique": {
+          "rendement_brut": -0.0376670615118742,
+          "rendement_net": -0.03863871201267834,
+          "turnover": 0.6477670005360951,
+          "poids": {
+            "BTC-USD": 0.83281,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.16719
+          }
+        },
+        "C_agents_mere": {
+          "rendement_brut": -0.06548720380544663,
+          "rendement_net": -0.067089006598794,
+          "turnover": 1.067868528898241,
+          "poids": {
+            "BTC-USD": 0.45468,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.24532,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.3
+          }
+        },
+        "D_agents_sans_mere": {
+          "rendement_brut": -0.031741493940353395,
+          "rendement_net": -0.0347414939403534,
+          "turnover": 2.0,
+          "poids": {
+            "BTC-USD": 0.7,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.3
+          }
+        },
+        "B_prime_rejoue": {
+          "rendement_brut": -0.0376670615118742,
+          "rendement_net": -0.03863871227189689,
+          "turnover": 0.6477671733484623,
+          "poids": {
+            "BTC-USD": 0.83281,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.16719
+          }
+        },
+        "A_naif_c0.10": {
+          "rendement_brut": -0.04818181982398033,
+          "rendement_net": -0.0490188286819877,
+          "turnover": 0.5580059053382477,
+          "poids": {
+            "BTC-USD": 0.7767,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.07146,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.15184
+          }
+        },
+        "A_naif_c0.30": {
+          "rendement_brut": -0.08715395238220693,
+          "rendement_net": -0.08982635002546006,
+          "turnover": 1.7815984288354252,
+          "poids": {
+            "BTC-USD": 0.29717,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.40283,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.3
+          }
+        },
+        "A_naif_c0.50": {
+          "rendement_brut": -0.031741493940353395,
+          "rendement_net": -0.0347414939403534,
+          "turnover": 2.0,
+          "poids": {
+            "BTC-USD": 0.7,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.3
+          }
+        },
+        "A_naif_c0.70": {
+          "rendement_brut": -0.12803204059600828,
+          "rendement_net": -0.1310320405960083,
+          "turnover": 2.0,
+          "poids": {
+            "BTC-USD": 0.0,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.7,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.3
+          }
+        },
+        "A_naif_c0.90": {
+          "rendement_brut": -0.12803204059600828,
+          "rendement_net": -0.1310320405960083,
+          "turnover": 2.0,
+          "poids": {
+            "BTC-USD": 0.0,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.7,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.3
+          }
+        }
+      }
+    },
+    {
+      "rebalance_date": "2025-10-22",
+      "next_date": "2025-11-21",
+      "bras": {
+        "B_analyste_unique": {
+          "rendement_brut": -0.14626235365867615,
+          "rendement_net": -0.14664141715105508,
+          "turnover": 0.25270899491928106,
+          "poids": {
+            "BTC-USD": 0.7,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.3
+          }
+        },
+        "C_agents_mere": {
+          "rendement_brut": -0.14626235365867615,
+          "rendement_net": -0.1469685947117511,
+          "turnover": 0.4708273687166441,
+          "poids": {
+            "BTC-USD": 0.7,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.3
+          }
+        },
+        "D_agents_sans_mere": {
+          "rendement_brut": -0.14626235365867615,
+          "rendement_net": -0.14629138375031459,
+          "turnover": 0.01935339442561329,
+          "poids": {
+            "BTC-USD": 0.7,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.3
+          }
+        },
+        "B_prime_rejoue": {
+          "rendement_brut": -0.14626235365867615,
+          "rendement_net": -0.14664141715105508,
+          "turnover": 0.25270899491928106,
+          "poids": {
+            "BTC-USD": 0.7,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.3
+          }
+        },
+        "A_naif_c0.10": {
+          "rendement_brut": -0.1480679168266058,
+          "rendement_net": -0.14846351195093332,
+          "turnover": 0.2637300828850122,
+          "poids": {
+            "BTC-USD": 0.70869,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.29131
+          }
+        },
+        "A_naif_c0.30": {
+          "rendement_brut": -0.14626235365867615,
+          "rendement_net": -0.14742979857441163,
+          "turnover": 0.7782966104903091,
+          "poids": {
+            "BTC-USD": 0.7,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.3
+          }
+        },
+        "A_naif_c0.50": {
+          "rendement_brut": -0.14626235365867615,
+          "rendement_net": -0.14629138375031459,
+          "turnover": 0.01935339442561329,
+          "poids": {
+            "BTC-USD": 0.7,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.3
+          }
+        },
+        "A_naif_c0.70": {
+          "rendement_brut": -0.14626235365867615,
+          "rendement_net": -0.14836235365867614,
+          "turnover": 1.4,
+          "poids": {
+            "BTC-USD": 0.7,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.3
+          }
+        },
+        "A_naif_c0.90": {
+          "rendement_brut": -0.14626235365867615,
+          "rendement_net": -0.14836235365867614,
+          "turnover": 1.4,
+          "poids": {
+            "BTC-USD": 0.7,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.3
+          }
+        }
+      }
+    },
+    {
+      "rebalance_date": "2025-11-21",
+      "next_date": "2025-12-21",
+      "bras": {
+        "B_analyste_unique": {
+          "rendement_brut": 0.02914478778839111,
+          "rendement_net": 0.028991464181466416,
+          "turnover": 0.10221573794979638,
+          "poids": {
+            "BTC-USD": 0.7,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.3
+          }
+        },
+        "C_agents_mere": {
+          "rendement_brut": 0.02914478778839111,
+          "rendement_net": 0.028991464181466416,
+          "turnover": 0.10221573794979638,
+          "poids": {
+            "BTC-USD": 0.7,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.3
+          }
+        },
+        "D_agents_sans_mere": {
+          "rendement_brut": 0.02914478778839111,
+          "rendement_net": 0.028991464181466416,
+          "turnover": 0.10221573794979638,
+          "poids": {
+            "BTC-USD": 0.7,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.3
+          }
+        },
+        "B_prime_rejoue": {
+          "rendement_brut": 0.02914478778839111,
+          "rendement_net": 0.028991464181466416,
+          "turnover": 0.10221573794979638,
+          "poids": {
+            "BTC-USD": 0.7,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.3
+          }
+        },
+        "A_naif_c0.10": {
+          "rendement_brut": 0.02914478778839111,
+          "rendement_net": 0.02901980773286109,
+          "turnover": 0.08332003702001378,
+          "poids": {
+            "BTC-USD": 0.7,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.3
+          }
+        },
+        "A_naif_c0.30": {
+          "rendement_brut": 0.02914478778839111,
+          "rendement_net": 0.028991464181466416,
+          "turnover": 0.10221573794979638,
+          "poids": {
+            "BTC-USD": 0.7,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.3
+          }
+        },
+        "A_naif_c0.50": {
+          "rendement_brut": 0.02914478778839111,
+          "rendement_net": 0.028991464181466416,
+          "turnover": 0.10221573794979638,
+          "poids": {
+            "BTC-USD": 0.7,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.3
+          }
+        },
+        "A_naif_c0.70": {
+          "rendement_brut": 0.02914478778839111,
+          "rendement_net": 0.028991464181466416,
+          "turnover": 0.10221573794979638,
+          "poids": {
+            "BTC-USD": 0.7,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.3
+          }
+        },
+        "A_naif_c0.90": {
+          "rendement_brut": 0.02914478778839111,
+          "rendement_net": 0.028991464181466416,
+          "turnover": 0.10221573794979638,
+          "poids": {
+            "BTC-USD": 0.7,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.3
+          }
+        }
+      }
+    },
+    {
+      "rebalance_date": "2025-12-21",
+      "next_date": "2026-01-20",
+      "bras": {
+        "B_analyste_unique": {
+          "rendement_brut": -0.0020955145359039303,
+          "rendement_net": -0.0021206431891111787,
+          "turnover": 0.01675243547149885,
+          "poids": {
+            "BTC-USD": 0.7,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.3
+          }
+        },
+        "C_agents_mere": {
+          "rendement_brut": -0.0029138011598587032,
+          "rendement_net": -0.0030746198130659516,
+          "turnover": 0.10721243547149883,
+          "poids": {
+            "BTC-USD": 0.65477,
+            "ETH-USD": 0.04523,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.3
+          }
+        },
+        "D_agents_sans_mere": {
+          "rendement_brut": -0.005111035528182983,
+          "rendement_net": -0.0056362041813902315,
+          "turnover": 0.3501124354714988,
+          "poids": {
+            "BTC-USD": 0.53332,
+            "ETH-USD": 0.16668,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.3
+          }
+        },
+        "B_prime_rejoue": {
+          "rendement_brut": -0.0020955145359039303,
+          "rendement_net": -0.0021206431891111787,
+          "turnover": 0.01675243547149885,
+          "poids": {
+            "BTC-USD": 0.7,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.3
+          }
+        },
+        "A_naif_c0.10": {
+          "rendement_brut": -0.004812907388210296,
+          "rendement_net": -0.005454378735003048,
+          "turnover": 0.42764756452850117,
+          "poids": {
+            "BTC-USD": 0.79297,
+            "ETH-USD": 0.12923,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.0778
+          }
+        },
+        "A_naif_c0.30": {
+          "rendement_brut": -0.004477413780093194,
+          "rendement_net": -0.0050449801268859455,
+          "turnover": 0.37837756452850124,
+          "poids": {
+            "BTC-USD": 0.78456,
+            "ETH-USD": 0.11301,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.10244
+          }
+        },
+        "A_naif_c0.50": {
+          "rendement_brut": -0.004474888086915016,
+          "rendement_net": -0.004987794433707768,
+          "turnover": 0.3419375645285012,
+          "poids": {
+            "BTC-USD": 0.76476,
+            "ETH-USD": 0.11459,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.12066
+          }
+        },
+        "A_naif_c0.70": {
+          "rendement_brut": -0.004991150475144387,
+          "rendement_net": -0.005475031821937139,
+          "turnover": 0.3225875645285012,
+          "poids": {
+            "BTC-USD": 0.72563,
+            "ETH-USD": 0.14404,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.13033
+          }
+        },
+        "A_naif_c0.90": {
+          "rendement_brut": -0.007169600775837898,
+          "rendement_net": -0.007962740775837899,
+          "turnover": 0.5287600000000001,
+          "poids": {
+            "BTC-USD": 0.60605,
+            "ETH-USD": 0.26438,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.12957
+          }
+        }
+      }
+    },
+    {
+      "rebalance_date": "2026-01-20",
+      "next_date": "2026-02-19",
+      "bras": {
+        "B_analyste_unique": {
+          "rendement_brut": -0.2422763705253601,
+          "rendement_net": -0.2431774485056666,
+          "turnover": 0.6007186535376643,
+          "poids": {
+            "BTC-USD": 1.0,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.0
+          }
+        },
+        "C_agents_mere": {
+          "rendement_brut": -0.16936218142509457,
+          "rendement_net": -0.16949726851414795,
+          "turnover": 0.09005805936892154,
+          "poids": {
+            "BTC-USD": 0.7,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.3
+          }
+        },
+        "D_agents_sans_mere": {
+          "rendement_brut": -0.16936218142509457,
+          "rendement_net": -0.16985819571332622,
+          "turnover": 0.3306761921544337,
+          "poids": {
+            "BTC-USD": 0.7,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.3
+          }
+        },
+        "B_prime_rejoue": {
+          "rendement_brut": -0.2422763705253601,
+          "rendement_net": -0.2431774485056666,
+          "turnover": 0.6007186535376643,
+          "poids": {
+            "BTC-USD": 1.0,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.0
+          }
+        },
+        "A_naif_c0.10": {
+          "rendement_brut": -0.25195293512463574,
+          "rendement_net": -0.25226407391430855,
+          "turnover": 0.20742585978187297,
+          "poids": {
+            "BTC-USD": 0.89438,
+            "ETH-USD": 0.10156,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.00406,
+            "USDT-USD": 0.0
+          }
+        },
+        "A_naif_c0.30": {
+          "rendement_brut": -0.2422763705253601,
+          "rendement_net": -0.24291829386035138,
+          "turnover": 0.42794888999417524,
+          "poids": {
+            "BTC-USD": 1.0,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.0
+          }
+        },
+        "A_naif_c0.50": {
+          "rendement_brut": -0.2422763705253601,
+          "rendement_net": -0.24297781065082716,
+          "turnover": 0.4676267503113667,
+          "poids": {
+            "BTC-USD": 1.0,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.0
+          }
+        },
+        "A_naif_c0.70": {
+          "rendement_brut": -0.2422763705253601,
+          "rendement_net": -0.24309426612674537,
+          "turnover": 0.5452637342568452,
+          "poids": {
+            "BTC-USD": 1.0,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.0
+          }
+        },
+        "A_naif_c0.90": {
+          "rendement_brut": -0.16936218142509457,
+          "rendement_net": -0.17014451287428148,
+          "turnover": 0.5215542994579471,
+          "poids": {
+            "BTC-USD": 0.7,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.3
+          }
+        }
+      }
+    },
+    {
+      "rebalance_date": "2026-02-19",
+      "next_date": "2026-03-21",
+      "bras": {
+        "B_analyste_unique": {
+          "rendement_brut": 0.028038266377449033,
+          "rendement_net": 0.027981776377449034,
+          "turnover": 0.03766000000000001,
+          "poids": {
+            "BTC-USD": 0.98117,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.01883
+          }
+        },
+        "C_agents_mere": {
+          "rendement_brut": 0.020077991485595702,
+          "rendement_net": 0.019893651459550105,
+          "turnover": 0.12289335069706597,
+          "poids": {
+            "BTC-USD": 0.7,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.3
+          }
+        },
+        "D_agents_sans_mere": {
+          "rendement_brut": 0.020077991485595702,
+          "rendement_net": 0.019893651459550105,
+          "turnover": 0.12289335069706597,
+          "poids": {
+            "BTC-USD": 0.7,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.3
+          }
+        },
+        "B_prime_rejoue": {
+          "rendement_brut": 0.028038266377449033,
+          "rendement_net": 0.027981776377449034,
+          "turnover": 0.03766000000000001,
+          "poids": {
+            "BTC-USD": 0.98117,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.01883
+          }
+        },
+        "A_naif_c0.10": {
+          "rendement_brut": 0.020077991485595702,
+          "rendement_net": 0.0191779914855957,
+          "turnover": 0.6000000000000001,
+          "poids": {
+            "BTC-USD": 0.7,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.3
+          }
+        },
+        "A_naif_c0.30": {
+          "rendement_brut": 0.020077991485595702,
+          "rendement_net": 0.0191779914855957,
+          "turnover": 0.6000000000000001,
+          "poids": {
+            "BTC-USD": 0.7,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.3
+          }
+        },
+        "A_naif_c0.50": {
+          "rendement_brut": 0.020077991485595702,
+          "rendement_net": 0.0191779914855957,
+          "turnover": 0.6000000000000001,
+          "poids": {
+            "BTC-USD": 0.7,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.3
+          }
+        },
+        "A_naif_c0.70": {
+          "rendement_brut": 0.020077991485595702,
+          "rendement_net": 0.0191779914855957,
+          "turnover": 0.6000000000000001,
+          "poids": {
+            "BTC-USD": 0.7,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.3
+          }
+        },
+        "A_naif_c0.90": {
+          "rendement_brut": 0.020077991485595702,
+          "rendement_net": 0.019893651459550105,
+          "turnover": 0.12289335069706597,
+          "poids": {
+            "BTC-USD": 0.7,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.3
+          }
+        }
+      }
+    },
+    {
+      "rebalance_date": "2026-03-21",
+      "next_date": "2026-04-20",
+      "bras": {
+        "B_analyste_unique": {
+          "rendement_brut": 0.0756863951063156,
+          "rendement_net": 0.0741400937158676,
+          "turnover": 1.0308675936319922,
+          "poids": {
+            "BTC-USD": 0.46624,
+            "ETH-USD": 0.26191,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.27184
+          }
+        },
+        "C_agents_mere": {
+          "rendement_brut": 0.07041126489639281,
+          "rendement_net": 0.0703937798714407,
+          "turnover": 0.011656683301401793,
+          "poids": {
+            "BTC-USD": 0.7,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.3
+          }
+        },
+        "D_agents_sans_mere": {
+          "rendement_brut": 0.07041126489639281,
+          "rendement_net": 0.0703937798714407,
+          "turnover": 0.011656683301401793,
+          "poids": {
+            "BTC-USD": 0.7,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.3
+          }
+        },
+        "B_prime_rejoue": {
+          "rendement_brut": 0.0756863951063156,
+          "rendement_net": 0.0741400937158676,
+          "turnover": 1.0308675936319922,
+          "poids": {
+            "BTC-USD": 0.46624,
+            "ETH-USD": 0.26191,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.27184
+          }
+        },
+        "A_naif_c0.10": {
+          "rendement_brut": 0.09085157612085343,
+          "rendement_net": 0.09014972114580554,
+          "turnover": 0.4679033166985983,
+          "poids": {
+            "BTC-USD": 0.71891,
+            "ETH-USD": 0.17932,
+            "SOL-USD": 0.04142,
+            "XRP-USD": 0.00013,
+            "USDT-USD": 0.06022
+          }
+        },
+        "A_naif_c0.30": {
+          "rendement_brut": 0.09228023025214672,
+          "rendement_net": 0.09147527025214673,
+          "turnover": 0.5366400000000001,
+          "poids": {
+            "BTC-USD": 0.66551,
+            "ETH-USD": 0.23843,
+            "SOL-USD": 0.02989,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.06617
+          }
+        },
+        "A_naif_c0.50": {
+          "rendement_brut": 0.09179896484971048,
+          "rendement_net": 0.09059659484971049,
+          "turnover": 0.8015800000000002,
+          "poids": {
+            "BTC-USD": 0.52683,
+            "ETH-USD": 0.36279,
+            "SOL-USD": 0.038,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.07238
+          }
+        },
+        "A_naif_c0.70": {
+          "rendement_brut": 0.08904411143004892,
+          "rendement_net": 0.08689684643004893,
+          "turnover": 1.4315100000000003,
+          "poids": {
+            "BTC-USD": 0.2019,
+            "ETH-USD": 0.64308,
+            "SOL-USD": 0.07267,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.08234
+          }
+        },
+        "A_naif_c0.90": {
+          "rendement_brut": 0.10123074237823486,
+          "rendement_net": 0.09846630237823487,
+          "turnover": 1.84296,
+          "poids": {
+            "BTC-USD": 0.0,
+            "ETH-USD": 0.92148,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.07852
+          }
+        }
+      }
+    },
+    {
+      "rebalance_date": "2026-04-20",
+      "next_date": "2026-05-20",
+      "bras": {
+        "B_analyste_unique": {
+          "rendement_brut": 0.010418752183318138,
+          "rendement_net": 0.009505801231557798,
+          "turnover": 0.6086339678402264,
+          "poids": {
+            "BTC-USD": 0.7813,
+            "ETH-USD": 0.08861,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.1301
+          }
+        },
+        "C_agents_mere": {
+          "rendement_brut": 0.022563815116882324,
+          "rendement_net": 0.021722747770634824,
+          "turnover": 0.5607115641650001,
+          "poids": {
+            "BTC-USD": 1.0,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.0
+          }
+        },
+        "D_agents_sans_mere": {
+          "rendement_brut": 0.022563815116882324,
+          "rendement_net": 0.021722747770634824,
+          "turnover": 0.5607115641650001,
+          "poids": {
+            "BTC-USD": 1.0,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.0
+          }
+        },
+        "B_prime_rejoue": {
+          "rendement_brut": 0.01041954916715622,
+          "rendement_net": 0.00950658321539588,
+          "turnover": 0.6086439678402262,
+          "poids": {
+            "BTC-USD": 0.7813,
+            "ETH-USD": 0.0886,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.1301
+          }
+        },
+        "A_naif_c0.10": {
+          "rendement_brut": 0.004085225997567178,
+          "rendement_net": 0.003928065610941744,
+          "turnover": 0.10477359108362248,
+          "poids": {
+            "BTC-USD": 0.7744,
+            "ETH-USD": 0.16715,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.05844
+          }
+        },
+        "A_naif_c0.30": {
+          "rendement_brut": 0.008956618078351021,
+          "rendement_net": 0.008487306958542638,
+          "turnover": 0.31287407987225563,
+          "poids": {
+            "BTC-USD": 0.82693,
+            "ETH-USD": 0.12099,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.05209
+          }
+        },
+        "A_naif_c0.50": {
+          "rendement_brut": 0.015358165308833122,
+          "rendement_net": 0.014263509135754464,
+          "turnover": 0.7297707820524385,
+          "poids": {
+            "BTC-USD": 0.89589,
+            "ETH-USD": 0.06031,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.0438
+          }
+        },
+        "A_naif_c0.70": {
+          "rendement_brut": 0.02178491563796997,
+          "rendement_net": 0.019495545157987,
+          "turnover": 1.5262469866553137,
+          "poids": {
+            "BTC-USD": 0.96714,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.03286
+          }
+        },
+        "A_naif_c0.90": {
+          "rendement_brut": 0.02216512098312378,
+          "rendement_net": 0.01921558098312378,
+          "turnover": 1.96636,
+          "poids": {
+            "BTC-USD": 0.98318,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.01682
+          }
+        }
+      }
+    },
+    {
+      "rebalance_date": "2026-05-20",
+      "next_date": "2026-06-19",
+      "bras": {
+        "B_analyste_unique": {
+          "rendement_brut": -0.16185494321227073,
+          "rendement_net": -0.16217107340561834,
+          "turnover": 0.21075346223173658,
+          "poids": {
+            "BTC-USD": 0.89606,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.10394
+          }
+        },
+        "C_agents_mere": {
+          "rendement_brut": -0.18063074350357056,
+          "rendement_net": -0.18063074350357056,
+          "turnover": 0.0,
+          "poids": {
+            "BTC-USD": 1.0,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.0
+          }
+        },
+        "D_agents_sans_mere": {
+          "rendement_brut": -0.18063074350357056,
+          "rendement_net": -0.18063074350357056,
+          "turnover": 0.0,
+          "poids": {
+            "BTC-USD": 1.0,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.0
+          }
+        },
+        "B_prime_rejoue": {
+          "rendement_brut": -0.16185494321227073,
+          "rendement_net": -0.16217105180071895,
+          "turnover": 0.21073905896547263,
+          "poids": {
+            "BTC-USD": 0.89606,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.10394
+          }
+        },
+        "A_naif_c0.10": {
+          "rendement_brut": -0.17093214125573636,
+          "rendement_net": -0.17140509289697411,
+          "turnover": 0.3153010941585121,
+          "poids": {
+            "BTC-USD": 0.94631,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.05369
+          }
+        },
+        "A_naif_c0.30": {
+          "rendement_brut": -0.18063074350357056,
+          "rendement_net": -0.18111652148526905,
+          "turnover": 0.32385198779898683,
+          "poids": {
+            "BTC-USD": 1.0,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.0
+          }
+        },
+        "A_naif_c0.50": {
+          "rendement_brut": -0.18063074350357056,
+          "rendement_net": -0.1809240000283366,
+          "turnover": 0.19550434984403814,
+          "poids": {
+            "BTC-USD": 1.0,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.0
+          }
+        },
+        "A_naif_c0.70": {
+          "rendement_brut": -0.18063074350357056,
+          "rendement_net": -0.18072711177144227,
+          "turnover": 0.0642455119144816,
+          "poids": {
+            "BTC-USD": 1.0,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.0
+          }
+        },
+        "A_naif_c0.90": {
+          "rendement_brut": -0.18063074350357056,
+          "rendement_net": -0.18068005303945164,
+          "turnover": 0.03287302392073069,
+          "poids": {
+            "BTC-USD": 1.0,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.0
+          }
+        }
+      }
+    },
+    {
+      "rebalance_date": "2026-06-19",
+      "next_date": "2026-07-01",
+      "bras": {
+        "B_analyste_unique": {
+          "rendement_brut": -0.026531607856750485,
+          "rendement_net": -0.027281208291630686,
+          "turnover": 0.49973362325346726,
+          "poids": {
+            "BTC-USD": 0.62612,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.07388,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.3
+          }
+        },
+        "C_agents_mere": {
+          "rendement_brut": -0.03880235552787781,
+          "rendement_net": -0.039702355527877806,
+          "turnover": 0.6000000000000001,
+          "poids": {
+            "BTC-USD": 0.7,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.3
+          }
+        },
+        "D_agents_sans_mere": {
+          "rendement_brut": -0.03880235552787781,
+          "rendement_net": -0.039702355527877806,
+          "turnover": 0.6000000000000001,
+          "poids": {
+            "BTC-USD": 0.7,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.3
+          }
+        },
+        "B_prime_rejoue": {
+          "rendement_brut": -0.026531607856750485,
+          "rendement_net": -0.027281208291630686,
+          "turnover": 0.49973362325346726,
+          "poids": {
+            "BTC-USD": 0.62612,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.07388,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.3
+          }
+        },
+        "A_naif_c0.10": {
+          "rendement_brut": -0.03880235552787781,
+          "rendement_net": -0.039508075154819626,
+          "turnover": 0.47047975129454633,
+          "poids": {
+            "BTC-USD": 0.7,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.3
+          }
+        },
+        "A_naif_c0.30": {
+          "rendement_brut": -0.03880235552787781,
+          "rendement_net": -0.039702355527877806,
+          "turnover": 0.6000000000000001,
+          "poids": {
+            "BTC-USD": 0.7,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.3
+          }
+        },
+        "A_naif_c0.50": {
+          "rendement_brut": -0.03880235552787781,
+          "rendement_net": -0.039702355527877806,
+          "turnover": 0.6000000000000001,
+          "poids": {
+            "BTC-USD": 0.7,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.3
+          }
+        },
+        "A_naif_c0.70": {
+          "rendement_brut": -0.03880235552787781,
+          "rendement_net": -0.039702355527877806,
+          "turnover": 0.6000000000000001,
+          "poids": {
+            "BTC-USD": 0.7,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.3
+          }
+        },
+        "A_naif_c0.90": {
+          "rendement_brut": -0.03880235552787781,
+          "rendement_net": -0.039702355527877806,
+          "turnover": 0.6000000000000001,
+          "poids": {
+            "BTC-USD": 0.7,
+            "ETH-USD": 0.0,
+            "SOL-USD": 0.0,
+            "XRP-USD": 0.0,
+            "USDT-USD": 0.3
+          }
+        }
+      }
+    }
+  ],
+  "duels": {
+    "A_naif_c0.10 vs A_naif_c0.30": {
+      "ecart_observe": 0.08654086773702674,
+      "probabilite_a_bat_b": 0.6286,
+      "ecart_ic95_bas": -1.7068267575734077,
+      "ecart_ic95_haut": 0.695440526843624,
+      "zero_dans_ic95": true,
+      "avantage_log_par_periode": 0.0023748492829799395,
+      "avantage_log_ic95_bas": -0.014675338436517403,
+      "avantage_log_ic95_haut": 0.0174778800971076,
+      "zero_dans_ic95_log": true,
+      "effet_minimal_detectable_par_periode": 0.023368951905312654,
+      "depasse_le_seuil": false
+    },
+    "A_naif_c0.10 vs A_naif_c0.50": {
+      "ecart_observe": 0.08056242917710632,
+      "probabilite_a_bat_b": 0.5766,
+      "ecart_ic95_bas": -3.1418523221507364,
+      "ecart_ic95_haut": 0.8318096310664786,
+      "zero_dans_ic95": true,
+      "avantage_log_par_periode": 0.0022050469843106373,
+      "avantage_log_ic95_bas": -0.022829047049263595,
+      "avantage_log_ic95_haut": 0.026386699371203533,
+      "zero_dans_ic95_log": true,
+      "effet_minimal_detectable_par_periode": 0.035364728983019636,
+      "depasse_le_seuil": false
+    },
+    "A_naif_c0.10 vs A_naif_c0.70": {
+      "ecart_observe": 0.23485911028149298,
+      "probabilite_a_bat_b": 0.6856,
+      "ecart_ic95_bas": -3.100820741274097,
+      "ecart_ic95_haut": 1.1768185048073907,
+      "zero_dans_ic95": true,
+      "avantage_log_par_periode": 0.006901859074800522,
+      "avantage_log_ic95_bas": -0.02245253172407558,
+      "avantage_log_ic95_haut": 0.03559161780812692,
+      "zero_dans_ic95_log": true,
+      "effet_minimal_detectable_par_periode": 0.041865464229870836,
+      "depasse_le_seuil": false
+    },
+    "A_naif_c0.10 vs A_naif_c0.90": {
+      "ecart_observe": 0.2466753040629065,
+      "probabilite_a_bat_b": 0.6644,
+      "ecart_ic95_bas": -3.5855644778555815,
+      "ecart_ic95_haut": 1.415787540945252,
+      "zero_dans_ic95": true,
+      "avantage_log_par_periode": 0.007291392006818894,
+      "avantage_log_ic95_bas": -0.027417441218822298,
+      "avantage_log_ic95_haut": 0.04162730717396085,
+      "zero_dans_ic95_log": true,
+      "effet_minimal_detectable_par_periode": 0.04921465913397359,
+      "depasse_le_seuil": false
+    },
+    "A_naif_c0.10 vs B_analyste_unique": {
+      "ecart_observe": -0.10442721981148995,
+      "probabilite_a_bat_b": 0.3398,
+      "ecart_ic95_bas": -1.6576324194240974,
+      "ecart_ic95_haut": 0.610856888986325,
+      "zero_dans_ic95": true,
+      "avantage_log_par_periode": -0.002650782214443541,
+      "avantage_log_ic95_bas": -0.015444572751509608,
+      "avantage_log_ic95_haut": 0.010592565482085536,
+      "zero_dans_ic95_log": true,
+      "effet_minimal_detectable_par_periode": 0.018971377195306546,
+      "depasse_le_seuil": false
+    },
+    "A_naif_c0.10 vs B_prime_rejoue": {
+      "ecart_observe": -0.10452634831481311,
+      "probabilite_a_bat_b": 0.3398,
+      "ecart_ic95_bas": -1.657540993300729,
+      "ecart_ic95_haut": 0.610778704168509,
+      "zero_dans_ic95": true,
+      "avantage_log_par_periode": -0.0026531977914935694,
+      "avantage_log_ic95_bas": -0.01544619121799477,
+      "avantage_log_ic95_haut": 0.010593839744871646,
+      "zero_dans_ic95_log": true,
+      "effet_minimal_detectable_par_periode": 0.01897102328989386,
+      "depasse_le_seuil": false
+    },
+    "A_naif_c0.10 vs C_agents_mere": {
+      "ecart_observe": -0.1620373505091246,
+      "probabilite_a_bat_b": 0.3552,
+      "ecart_ic95_bas": -1.4195067236072234,
+      "ecart_ic95_haut": 1.1313121467653824,
+      "zero_dans_ic95": true,
+      "avantage_log_par_periode": -0.004024995125433064,
+      "avantage_log_ic95_bas": -0.0246429375276533,
+      "avantage_log_ic95_haut": 0.013246092622670716,
+      "zero_dans_ic95_log": true,
+      "effet_minimal_detectable_par_periode": 0.02724663100226903,
+      "depasse_le_seuil": false
+    },
+    "A_naif_c0.10 vs D_agents_sans_mere": {
+      "ecart_observe": 0.04878967499328035,
+      "probabilite_a_bat_b": 0.5863,
+      "ecart_ic95_bas": -0.39731223655321746,
+      "ecart_ic95_haut": 1.1166317826244234,
+      "zero_dans_ic95": true,
+      "avantage_log_par_periode": 0.0013173215991698025,
+      "avantage_log_ic95_bas": -0.010998043887836848,
+      "avantage_log_ic95_haut": 0.013335892779732786,
+      "zero_dans_ic95_log": true,
+      "effet_minimal_detectable_par_periode": 0.017450561404272525,
+      "depasse_le_seuil": false
+    },
+    "A_naif_c0.30 vs A_naif_c0.50": {
+      "ecart_observe": -0.005978438559920418,
+      "probabilite_a_bat_b": 0.477,
+      "ecart_ic95_bas": -1.5446699321054387,
+      "ecart_ic95_haut": 0.2658470300099571,
+      "zero_dans_ic95": true,
+      "avantage_log_par_periode": -0.0001698022986693013,
+      "avantage_log_ic95_bas": -0.010289294901068812,
+      "avantage_log_ic95_haut": 0.010487265619985057,
+      "zero_dans_ic95_log": true,
+      "effet_minimal_detectable_par_periode": 0.015089140272846155,
+      "depasse_le_seuil": false
+    },
+    "A_naif_c0.30 vs A_naif_c0.70": {
+      "ecart_observe": 0.14831824254446624,
+      "probabilite_a_bat_b": 0.73,
+      "ecart_ic95_bas": -1.5129753436729974,
+      "ecart_ic95_haut": 0.6257843774886038,
+      "zero_dans_ic95": true,
+      "avantage_log_par_periode": 0.0045270097918205816,
+      "avantage_log_ic95_bas": -0.009822126551658173,
+      "avantage_log_ic95_haut": 0.019545078681033574,
+      "zero_dans_ic95_log": true,
+      "effet_minimal_detectable_par_periode": 0.021289144927450612,
+      "depasse_le_seuil": false
+    },
+    "A_naif_c0.30 vs A_naif_c0.90": {
+      "ecart_observe": 0.16013443632587976,
+      "probabilite_a_bat_b": 0.6782,
+      "ecart_ic95_bas": -2.2100878962971175,
+      "ecart_ic95_haut": 0.9291931496581767,
+      "zero_dans_ic95": true,
+      "avantage_log_par_periode": 0.004916542723838953,
+      "avantage_log_ic95_bas": -0.01535802619265393,
+      "avantage_log_ic95_haut": 0.025976342042192097,
+      "zero_dans_ic95_log": true,
+      "effet_minimal_detectable_par_periode": 0.029998635397727777,
+      "depasse_le_seuil": false
+    },
+    "A_naif_c0.30 vs B_analyste_unique": {
+      "ecart_observe": -0.19096808754851669,
+      "probabilite_a_bat_b": 0.3231,
+      "ecart_ic95_bas": -1.9911799086338402,
+      "ecart_ic95_haut": 1.9677287231371927,
+      "zero_dans_ic95": true,
+      "avantage_log_par_periode": -0.005025631497423481,
+      "avantage_log_ic95_bas": -0.025845866991717984,
+      "avantage_log_ic95_haut": 0.020674398990284993,
+      "zero_dans_ic95_log": true,
+      "effet_minimal_detectable_par_periode": 0.03421953947243414,
+      "depasse_le_seuil": false
+    },
+    "A_naif_c0.30 vs B_prime_rejoue": {
+      "ecart_observe": -0.19106721605183985,
+      "probabilite_a_bat_b": 0.323,
+      "ecart_ic95_bas": -1.9913413596639702,
+      "ecart_ic95_haut": 1.9677316804334164,
+      "zero_dans_ic95": true,
+      "avantage_log_par_periode": -0.005028047074473508,
+      "avantage_log_ic95_bas": -0.025847522303835947,
+      "avantage_log_ic95_haut": 0.020673201003397822,
+      "zero_dans_ic95_log": true,
+      "effet_minimal_detectable_par_periode": 0.03422158630628944,
+      "depasse_le_seuil": false
+    },
+    "A_naif_c0.30 vs C_agents_mere": {
+      "ecart_observe": -0.24857821824615134,
+      "probabilite_a_bat_b": 0.3106,
+      "ecart_ic95_bas": -1.3704484222320399,
+      "ecart_ic95_haut": 2.097381126023923,
+      "zero_dans_ic95": true,
+      "avantage_log_par_periode": -0.006399844408413004,
+      "avantage_log_ic95_bas": -0.03233294677096021,
+      "avantage_log_ic95_haut": 0.018137182066850308,
+      "zero_dans_ic95_log": true,
+      "effet_minimal_detectable_par_periode": 0.03681856212273741,
+      "depasse_le_seuil": false
+    },
+    "A_naif_c0.30 vs D_agents_sans_mere": {
+      "ecart_observe": -0.03775119274374639,
+      "probabilite_a_bat_b": 0.4466,
+      "ecart_ic95_bas": -0.46031189092763686,
+      "ecart_ic95_haut": 2.1987815676887523,
+      "zero_dans_ic95": true,
+      "avantage_log_par_periode": -0.0010575276838101348,
+      "avantage_log_ic95_bas": -0.0183947669727499,
+      "avantage_log_ic95_haut": 0.01624711557518895,
+      "zero_dans_ic95_log": true,
+      "effet_minimal_detectable_par_periode": 0.025527310505741096,
+      "depasse_le_seuil": false
+    },
+    "A_naif_c0.50 vs A_naif_c0.70": {
+      "ecart_observe": 0.15429668110438666,
+      "probabilite_a_bat_b": 0.8608,
+      "ecart_ic95_bas": -0.32572775713366,
+      "ecart_ic95_haut": 0.874180868559795,
+      "zero_dans_ic95": true,
+      "avantage_log_par_periode": 0.004696812090489885,
+      "avantage_log_ic95_bas": -0.002944190259091126,
+      "avantage_log_ic95_haut": 0.014357005763892337,
+      "zero_dans_ic95_log": true,
+      "effet_minimal_detectable_par_periode": 0.012645772651203466,
+      "depasse_le_seuil": false
+    },
+    "A_naif_c0.50 vs A_naif_c0.90": {
+      "ecart_observe": 0.16611287488580018,
+      "probabilite_a_bat_b": 0.7434,
+      "ecart_ic95_bas": -1.0204431670644514,
+      "ecart_ic95_haut": 1.1382451771858333,
+      "zero_dans_ic95": true,
+      "avantage_log_par_periode": 0.005086345022508256,
+      "avantage_log_ic95_bas": -0.009522741193706191,
+      "avantage_log_ic95_haut": 0.0206576045317096,
+      "zero_dans_ic95_log": true,
+      "effet_minimal_detectable_par_periode": 0.021681258272179427,
+      "depasse_le_seuil": false
+    },
+    "A_naif_c0.50 vs B_analyste_unique": {
+      "ecart_observe": -0.18498964898859627,
+      "probabilite_a_bat_b": 0.3609,
+      "ecart_ic95_bas": -1.9827892650772196,
+      "ecart_ic95_haut": 3.2744397105006624,
+      "zero_dans_ic95": true,
+      "avantage_log_par_periode": -0.00485582919875418,
+      "avantage_log_ic95_bas": -0.032833034116691105,
+      "avantage_log_ic95_haut": 0.028268328568438222,
+      "zero_dans_ic95_log": true,
+      "effet_minimal_detectable_par_periode": 0.044353203522524615,
+      "depasse_le_seuil": false
+    },
+    "A_naif_c0.50 vs B_prime_rejoue": {
+      "ecart_observe": -0.18508877749191943,
+      "probabilite_a_bat_b": 0.3609,
+      "ecart_ic95_bas": -1.9830186184968481,
+      "ecart_ic95_haut": 3.274392986694201,
+      "zero_dans_ic95": true,
+      "avantage_log_par_periode": -0.0048582447758042085,
+      "avantage_log_ic95_bas": -0.03283710685975267,
+      "avantage_log_ic95_haut": 0.028267105798677163,
+      "zero_dans_ic95_log": true,
+      "effet_minimal_detectable_par_periode": 0.044356573864927244,
+      "depasse_le_seuil": false
+    },
+    "A_naif_c0.50 vs C_agents_mere": {
+      "ecart_observe": -0.24259977968623092,
+      "probabilite_a_bat_b": 0.3553,
+      "ecart_ic95_bas": -1.3447803165466077,
+      "ecart_ic95_haut": 3.3493157365205994,
+      "zero_dans_ic95": true,
+      "avantage_log_par_periode": -0.006230042109743704,
+      "avantage_log_ic95_bas": -0.03959969929283749,
+      "avantage_log_ic95_haut": 0.024254753167250606,
+      "zero_dans_ic95_log": true,
+      "effet_minimal_detectable_par_periode": 0.046397351686010994,
+      "depasse_le_seuil": false
+    },
+    "A_naif_c0.50 vs D_agents_sans_mere": {
+      "ecart_observe": -0.03177275418382597,
+      "probabilite_a_bat_b": 0.474,
+      "ecart_ic95_bas": -0.5455452438172385,
+      "ecart_ic95_haut": 3.4976308892491583,
+      "zero_dans_ic95": true,
+      "avantage_log_par_periode": -0.0008877253851408349,
+      "avantage_log_ic95_bas": -0.025568120137110125,
+      "avantage_log_ic95_haut": 0.022609368968226427,
+      "zero_dans_ic95_log": true,
+      "effet_minimal_detectable_par_periode": 0.0354321184362098,
+      "depasse_le_seuil": false
+    },
+    "A_naif_c0.70 vs A_naif_c0.90": {
+      "ecart_observe": 0.01181619378141352,
+      "probabilite_a_bat_b": 0.5286,
+      "ecart_ic95_bas": -0.9168407860243385,
+      "ecart_ic95_haut": 0.5661060390826845,
+      "zero_dans_ic95": true,
+      "avantage_log_par_periode": 0.00038953293201837176,
+      "avantage_log_ic95_bas": -0.00940292664872804,
+      "avantage_log_ic95_haut": 0.010664031696760659,
+      "zero_dans_ic95_log": true,
+      "effet_minimal_detectable_par_periode": 0.014290083585879874,
+      "depasse_le_seuil": false
+    },
+    "A_naif_c0.70 vs B_analyste_unique": {
+      "ecart_observe": -0.3392863300929829,
+      "probabilite_a_bat_b": 0.2838,
+      "ecart_ic95_bas": -2.350356241154036,
+      "ecart_ic95_haut": 3.3033750263322985,
+      "zero_dans_ic95": true,
+      "avantage_log_par_periode": -0.009552641289244067,
+      "avantage_log_ic95_bas": -0.04218513209838736,
+      "avantage_log_ic95_haut": 0.027270185850046237,
+      "zero_dans_ic95_log": true,
+      "effet_minimal_detectable_par_periode": 0.05050558807333742,
+      "depasse_le_seuil": false
+    },
+    "A_naif_c0.70 vs B_prime_rejoue": {
+      "ecart_observe": -0.3393854585963061,
+      "probabilite_a_bat_b": 0.2837,
+      "ecart_ic95_bas": -2.3507197817628778,
+      "ecart_ic95_haut": 3.303344799561156,
+      "zero_dans_ic95": true,
+      "avantage_log_par_periode": -0.009555056866294095,
+      "avantage_log_ic95_bas": -0.04218966834536427,
+      "avantage_log_ic95_haut": 0.027271953838163193,
+      "zero_dans_ic95_log": true,
+      "effet_minimal_detectable_par_periode": 0.05050876572040377,
+      "depasse_le_seuil": false
+    },
+    "A_naif_c0.70 vs C_agents_mere": {
+      "ecart_observe": -0.3968964607906176,
+      "probabilite_a_bat_b": 0.2627,
+      "ecart_ic95_bas": -1.4813322157001356,
+      "ecart_ic95_haut": 3.097738670849912,
+      "zero_dans_ic95": true,
+      "avantage_log_par_periode": -0.010926854200233588,
+      "avantage_log_ic95_bas": -0.04603859145383234,
+      "avantage_log_ic95_haut": 0.022700170888843105,
+      "zero_dans_ic95_log": true,
+      "effet_minimal_detectable_par_periode": 0.05013982020429681,
+      "depasse_le_seuil": false
+    },
+    "A_naif_c0.70 vs D_agents_sans_mere": {
+      "ecart_observe": -0.18606943528821263,
+      "probabilite_a_bat_b": 0.3437,
+      "ecart_ic95_bas": -0.7420242740915578,
+      "ecart_ic95_haut": 3.358939211451907,
+      "zero_dans_ic95": true,
+      "avantage_log_par_periode": -0.005584537475630719,
+      "avantage_log_ic95_bas": -0.03367129695897603,
+      "avantage_log_ic95_haut": 0.022110244441035282,
+      "zero_dans_ic95_log": true,
+      "effet_minimal_detectable_par_periode": 0.04073730597043284,
+      "depasse_le_seuil": false
+    },
+    "A_naif_c0.90 vs B_analyste_unique": {
+      "ecart_observe": -0.35110252387439644,
+      "probabilite_a_bat_b": 0.2991,
+      "ecart_ic95_bas": -2.5708483039888153,
+      "ecart_ic95_haut": 3.652181938666896,
+      "zero_dans_ic95": true,
+      "avantage_log_par_periode": -0.009942174221262439,
+      "avantage_log_ic95_bas": -0.04765735982371717,
+      "avantage_log_ic95_haut": 0.031332851150934274,
+      "zero_dans_ic95_log": true,
+      "effet_minimal_detectable_par_periode": 0.05720818913919928,
+      "depasse_le_seuil": false
+    },
+    "A_naif_c0.90 vs B_prime_rejoue": {
+      "ecart_observe": -0.3512016523777196,
+      "probabilite_a_bat_b": 0.299,
+      "ecart_ic95_bas": -2.571056990489477,
+      "ecart_ic95_haut": 3.651992167939316,
+      "zero_dans_ic95": true,
+      "avantage_log_par_periode": -0.009944589798312465,
+      "avantage_log_ic95_bas": -0.04765823553209705,
+      "avantage_log_ic95_haut": 0.03133199131569786,
+      "zero_dans_ic95_log": true,
+      "effet_minimal_detectable_par_periode": 0.057211192746990824,
+      "depasse_le_seuil": false
+    },
+    "A_naif_c0.90 vs C_agents_mere": {
+      "ecart_observe": -0.4087126545720311,
+      "probabilite_a_bat_b": 0.2715,
+      "ecart_ic95_bas": -1.560917438377932,
+      "ecart_ic95_haut": 3.69439598495635,
+      "zero_dans_ic95": true,
+      "avantage_log_par_periode": -0.011316387132251958,
+      "avantage_log_ic95_bas": -0.04931966519815496,
+      "avantage_log_ic95_haut": 0.025577033960005116,
+      "zero_dans_ic95_log": true,
+      "effet_minimal_detectable_par_periode": 0.05418052432362005,
+      "depasse_le_seuil": false
+    },
+    "A_naif_c0.90 vs D_agents_sans_mere": {
+      "ecart_observe": -0.19788562906962615,
+      "probabilite_a_bat_b": 0.3487,
+      "ecart_ic95_bas": -0.8653023062405792,
+      "ecart_ic95_haut": 3.894014118201906,
+      "zero_dans_ic95": true,
+      "avantage_log_par_periode": -0.005974070407649088,
+      "avantage_log_ic95_bas": -0.03709679800800362,
+      "avantage_log_ic95_haut": 0.02539819725902863,
+      "zero_dans_ic95_log": true,
+      "effet_minimal_detectable_par_periode": 0.04555037974245912,
+      "depasse_le_seuil": false
+    },
+    "B_analyste_unique vs B_prime_rejoue": {
+      "ecart_observe": -9.912850332316481e-05,
+      "probabilite_a_bat_b": 0.2054,
+      "ecart_ic95_bas": -0.00048827845480170495,
+      "ecart_ic95_haut": 0.0001606042045761756,
+      "zero_dans_ic95": true,
+      "avantage_log_par_periode": -2.4155770500273407e-06,
+      "avantage_log_ic95_bas": -8.585595229798969e-06,
+      "avantage_log_ic95_haut": 1.896743270744094e-06,
+      "zero_dans_ic95_log": true,
+      "effet_minimal_detectable_par_periode": 7.878211062353479e-06,
+      "depasse_le_seuil": false
+    },
+    "B_analyste_unique vs C_agents_mere": {
+      "ecart_observe": -0.057610130697634654,
+      "probabilite_a_bat_b": 0.4646,
+      "ecart_ic95_bas": -1.376582101466472,
+      "ecart_ic95_haut": 2.122357105974043,
+      "zero_dans_ic95": true,
+      "avantage_log_par_periode": -0.0013742129109895233,
+      "avantage_log_ic95_bas": -0.025549697309712942,
+      "avantage_log_ic95_haut": 0.019719790130499782,
+      "zero_dans_ic95_log": true,
+      "effet_minimal_detectable_par_periode": 0.03264713620595076,
+      "depasse_le_seuil": false
+    },
+    "B_analyste_unique vs D_agents_sans_mere": {
+      "ecart_observe": 0.1532168948047703,
+      "probabilite_a_bat_b": 0.6762,
+      "ecart_ic95_bas": -0.5455472183791713,
+      "ecart_ic95_haut": 2.3494965167814565,
+      "zero_dans_ic95": true,
+      "avantage_log_par_periode": 0.003968103813613347,
+      "avantage_log_ic95_bas": -0.013669335054681495,
+      "avantage_log_ic95_haut": 0.021038883186860684,
+      "zero_dans_ic95_log": true,
+      "effet_minimal_detectable_par_periode": 0.024822394238323418,
+      "depasse_le_seuil": false
+    },
+    "B_prime_rejoue vs C_agents_mere": {
+      "ecart_observe": -0.05751100219431149,
+      "probabilite_a_bat_b": 0.4645,
+      "ecart_ic95_bas": -1.3766521682858486,
+      "ecart_ic95_haut": 2.1223776821558946,
+      "zero_dans_ic95": true,
+      "avantage_log_par_periode": -0.0013717973339394942,
+      "avantage_log_ic95_bas": -0.025546097776960635,
+      "avantage_log_ic95_haut": 0.019722496701335173,
+      "zero_dans_ic95_log": true,
+      "effet_minimal_detectable_par_periode": 0.03264404311466326,
+      "depasse_le_seuil": false
+    },
+    "B_prime_rejoue vs D_agents_sans_mere": {
+      "ecart_observe": 0.15331602330809346,
+      "probabilite_a_bat_b": 0.6762,
+      "ecart_ic95_bas": -0.545443233535056,
+      "ecart_ic95_haut": 2.349779023366073,
+      "zero_dans_ic95": true,
+      "avantage_log_par_periode": 0.003970519390663374,
+      "avantage_log_ic95_bas": -0.013667963276765286,
+      "avantage_log_ic95_haut": 0.02104153002852998,
+      "zero_dans_ic95_log": true,
+      "effet_minimal_detectable_par_periode": 0.024821074406767143,
+      "depasse_le_seuil": false
+    },
+    "C_agents_mere vs D_agents_sans_mere": {
+      "ecart_observe": 0.21082702550240495,
+      "probabilite_a_bat_b": 0.7903,
+      "ecart_ic95_bas": -0.37289797831029786,
+      "ecart_ic95_haut": 1.4195928878374224,
+      "zero_dans_ic95": true,
+      "avantage_log_par_periode": 0.005342316724602867,
+      "avantage_log_ic95_bas": -0.00584610098289149,
+      "avantage_log_ic95_haut": 0.01991861492401841,
+      "zero_dans_ic95_log": true,
+      "effet_minimal_detectable_par_periode": 0.018613860066362446,
+      "depasse_le_seuil": false
+    }
+  },
+  "avertissement": "Le classement décrit UN chemin historique. Sur 31 périodes, l'effet minimal détectable vaut 1,19 % par période entre deux bras partageant leurs vues — +15,4 % par an composé — et 1,95 % sur le duel IA contre BTC (mesuré par power_analysis.py). Un duel « indistinguable » est donc ATTENDU, et ne renseigne pas sur l'architecture. Publier estimation, IC et effet minimal détectable ensemble, jamais un verdict binaire."
+}

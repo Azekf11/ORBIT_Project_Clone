@@ -1,0 +1,163 @@
+{
+  "genere_le": "2026-08-06 04:12:14",
+  "source": "campagne du bras C (31 périodes)",
+  "n_periodes": 31,
+  "resultat_ou_illustration": "résultat",
+  "niveaux": [
+    0.05,
+    0.1,
+    0.2,
+    0.3,
+    0.5,
+    0.7,
+    0.9,
+    0.95
+  ],
+  "regime_observe": {
+    "min": 0.9,
+    "max": 0.98
+  },
+  "confiances_mesurees": {
+    "minimum": 0.4,
+    "maximum": 1.0,
+    "moyenne": 0.8030470967741935,
+    "n": 155
+  },
+  "performance_des_confiances_mesurees": {
+    "rendement_brut": 0.42068188422489117,
+    "rendement_net": 0.3813410093068439,
+    "turnover_moyen": 0.6263221041031433
+  },
+  "balayage": [
+    {
+      "confiance": 0.05,
+      "ecart_a_lallocation_publiee": 0.29260145161290313,
+      "part_du_chemin_vers_la_vue": 0.11210385509913312,
+      "nombre_effectif_actifs": 2.0919336548466387,
+      "allocation_moyenne": {
+        "BTC-USD": 0.6558983870967742,
+        "ETH-USD": 0.14616096774193546,
+        "SOL-USD": 0.018293225806451614,
+        "XRP-USD": 0.017075161290322584,
+        "USDT-USD": 0.16257258064516122
+      },
+      "rendement_brut": 0.12595415842079127,
+      "rendement_net": 0.116075033026249,
+      "turnover_moyen": 0.1899128285502871
+    },
+    {
+      "confiance": 0.1,
+      "ecart_a_lallocation_publiee": 0.2503103225806452,
+      "part_du_chemin_vers_la_vue": 0.20631375013289271,
+      "nombre_effectif_actifs": 2.0651898356125056,
+      "allocation_moyenne": {
+        "BTC-USD": 0.6579441935483872,
+        "ETH-USD": 0.1209858064516129,
+        "SOL-USD": 0.014148387096774193,
+        "XRP-USD": 0.01029483870967742,
+        "USDT-USD": 0.19662741935483866
+      },
+      "rendement_brut": 0.11457943143100269,
+      "rendement_net": 0.10225354554767518,
+      "turnover_moyen": 0.23980945508859502
+    },
+    {
+      "confiance": 0.2,
+      "ecart_a_lallocation_publiee": 0.19539354838709677,
+      "part_du_chemin_vers_la_vue": 0.3572023351676871,
+      "nombre_effectif_actifs": 1.9982286504905287,
+      "allocation_moyenne": {
+        "BTC-USD": 0.6688209677419353,
+        "ETH-USD": 0.08327483870967743,
+        "SOL-USD": 0.013660000000000002,
+        "XRP-USD": 0.0077854838709677425,
+        "USDT-USD": 0.22645870967741932
+      },
+      "rendement_brut": 0.1543060268887655,
+      "rendement_net": 0.1393750857697007,
+      "turnover_moyen": 0.2812595982651942
+    },
+    {
+      "confiance": 0.3,
+      "ecart_a_lallocation_publiee": 0.16363435483870972,
+      "part_du_chemin_vers_la_vue": 0.4745616840484103,
+      "nombre_effectif_actifs": 1.9909388673919126,
+      "allocation_moyenne": {
+        "BTC-USD": 0.6654164516129031,
+        "ETH-USD": 0.06639032258064516,
+        "SOL-USD": 0.016669032258064514,
+        "XRP-USD": 0.009791290322580644,
+        "USDT-USD": 0.24173129032258062
+      },
+      "rendement_brut": 0.17421163865022304,
+      "rendement_net": 0.15788754172151642,
+      "turnover_moyen": 0.3043476738455396
+    },
+    {
+      "confiance": 0.5,
+      "ecart_a_lallocation_publiee": 0.11483112903225806,
+      "part_du_chemin_vers_la_vue": 0.652118687895562,
+      "nombre_effectif_actifs": 2.0642942295576368,
+      "allocation_moyenne": {
+        "BTC-USD": 0.640066129032258,
+        "ETH-USD": 0.06385548387096775,
+        "SOL-USD": 0.02901935483870968,
+        "XRP-USD": 0.02100064516129032,
+        "USDT-USD": 0.2460587096774193
+      },
+      "rendement_brut": 0.22382590735852093,
+      "rendement_net": 0.2017277036336278,
+      "turnover_moyen": 0.39724948522782166
+    },
+    {
+      "confiance": 0.7,
+      "ecart_a_lallocation_publiee": 0.0653208064516129,
+      "part_du_chemin_vers_la_vue": 0.7915786186382923,
+      "nombre_effectif_actifs": 2.0362024104754974,
+      "allocation_moyenne": {
+        "BTC-USD": 0.5869209677419354,
+        "ETH-USD": 0.07888096774193548,
+        "SOL-USD": 0.04967,
+        "XRP-USD": 0.04382516129032258,
+        "USDT-USD": 0.24070258064516123
+      },
+      "rendement_brut": 0.2494690933472996,
+      "rendement_net": 0.21848676237184472,
+      "turnover_moyen": 0.5501965142350701
+    },
+    {
+      "confiance": 0.9,
+      "ecart_a_lallocation_publiee": 0.047470806451612904,
+      "part_du_chemin_vers_la_vue": 0.9235149966743698,
+      "nombre_effectif_actifs": 2.041041848632774,
+      "allocation_moyenne": {
+        "BTC-USD": 0.514462258064516,
+        "ETH-USD": 0.10908000000000001,
+        "SOL-USD": 0.0831641935483871,
+        "XRP-USD": 0.05830645161290322,
+        "USDT-USD": 0.23498741935483866
+      },
+      "rendement_brut": 0.38225904153835133,
+      "rendement_net": 0.33822366887160427,
+      "turnover_moyen": 0.7165168080939828
+    },
+    {
+      "confiance": 0.95,
+      "ecart_a_lallocation_publiee": 0.06300258064516129,
+      "part_du_chemin_vers_la_vue": 0.9597977413490975,
+      "nombre_effectif_actifs": 2.049276496918397,
+      "allocation_moyenne": {
+        "BTC-USD": 0.4922558064516129,
+        "ETH-USD": 0.11488580645161289,
+        "SOL-USD": 0.09649935483870968,
+        "XRP-USD": 0.06149290322580645,
+        "USDT-USD": 0.23486612903225804
+      },
+      "rendement_brut": 0.39098500416576076,
+      "rendement_net": 0.343365239385782,
+      "turnover_moyen": 0.7689558107383793
+    }
+  ],
+  "ecart_maximal": 0.29260145161290313,
+  "lecture": "La confiance ne règle pas un détail : elle décide de l'arbitrage entre le prior de marché et la vue du modèle. Le portefeuille publié se situe dans le régime 0,90-0,98, où le prior ne pèse presque plus — alors que la calibration a démontré que ces confiances ne mesurent pas la fiabilité des vues."
+}

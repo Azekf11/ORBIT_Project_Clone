@@ -1,0 +1,659 @@
+{
+  "n_periodes": 31,
+  "n_tirages_bootstrap": 10000,
+  "graine": 20260803,
+  "bootstrap_net": {
+    "n_tirages": 10000,
+    "par_strategie": {
+      "ia": {
+        "observe": 0.32373087860920924,
+        "ic95_bas": -0.7267080132869375,
+        "ic95_haut": 5.263862430889257,
+        "median_bootstrap": 0.3076504648892531,
+        "probabilite_rang_1": 0.1303,
+        "rang_median": 4.0,
+        "rang_observe": 3
+      },
+      "equal_weight": {
+        "observe": 0.29564871271985993,
+        "ic95_bas": -0.7503004576644355,
+        "ic95_haut": 5.930670579700714,
+        "median_bootstrap": 0.2618052743915291,
+        "probabilite_rang_1": 0.1014,
+        "rang_median": 4.0,
+        "rang_observe": 5
+      },
+      "markowitz": {
+        "observe": 0.04489741270186398,
+        "ic95_bas": -0.8428218084546069,
+        "ic95_haut": 6.052207194839051,
+        "median_bootstrap": 0.030052291058529135,
+        "probabilite_rang_1": 0.1725,
+        "rang_median": 7.0,
+        "rang_observe": 7
+      },
+      "risk_parity": {
+        "observe": 0.3430024687166171,
+        "ic95_bas": -0.6666588181227759,
+        "ic95_haut": 4.759184310367553,
+        "median_bootstrap": 0.30663951636017317,
+        "probabilite_rang_1": 0.1238,
+        "rang_median": 4.0,
+        "rang_observe": 2
+      },
+      "btc_hold": {
+        "observe": 0.35652324709853156,
+        "ic95_bas": -0.7001579309149897,
+        "ic95_haut": 5.316423268303501,
+        "median_bootstrap": 0.33752067737378066,
+        "probabilite_rang_1": 0.212,
+        "rang_median": 3.0,
+        "rang_observe": 1
+      },
+      "eth_hold": {
+        "observe": -0.31672385777458145,
+        "ic95_bas": -0.9231466802948336,
+        "ic95_haut": 5.6665958682722,
+        "median_bootstrap": -0.32974514322594406,
+        "probabilite_rang_1": 0.0721,
+        "rang_median": 8.0,
+        "rang_observe": 8
+      },
+      "sixty_forty": {
+        "observe": 0.11358463059503343,
+        "ic95_bas": -0.6161747851982606,
+        "ic95_haut": 2.4053943028347367,
+        "median_bootstrap": 0.10266985609394641,
+        "probabilite_rang_1": 0.0947,
+        "rang_median": 6.0,
+        "rang_observe": 6
+      },
+      "momentum": {
+        "observe": -0.3626036469657019,
+        "ic95_bas": -0.8868869275733529,
+        "ic95_haut": 2.531194655100604,
+        "median_bootstrap": -0.36765804412336583,
+        "probabilite_rang_1": 0.067,
+        "rang_median": 8.0,
+        "rang_observe": 9
+      },
+      "ia_partial": {
+        "observe": 0.30262205190248537,
+        "ic95_bas": -0.7160812461101719,
+        "ic95_haut": 4.9402702868614545,
+        "median_bootstrap": 0.2891795588750704,
+        "probabilite_rang_1": 0.0262,
+        "rang_median": 4.0,
+        "rang_observe": 4
+      }
+    }
+  },
+  "bootstrap_brut": {
+    "n_tirages": 10000,
+    "par_strategie": {
+      "ia": {
+        "observe": 0.36059401154832726,
+        "ic95_bas": -0.7186697913750838,
+        "ic95_haut": 5.424922175218548,
+        "median_bootstrap": 0.34259009584561484,
+        "probabilite_rang_1": 0.154,
+        "rang_median": 4.0,
+        "rang_observe": 1
+      },
+      "equal_weight": {
+        "observe": 0.30307925899791655,
+        "ic95_bas": -0.7485717614859227,
+        "ic95_haut": 5.965955522321888,
+        "median_bootstrap": 0.2687300547092858,
+        "probabilite_rang_1": 0.0958,
+        "rang_median": 4.0,
+        "rang_observe": 5
+      },
+      "markowitz": {
+        "observe": 0.07571246533320797,
+        "ic95_bas": -0.8386232848589281,
+        "ic95_haut": 6.231965146813569,
+        "median_bootstrap": 0.061340455429255036,
+        "probabilite_rang_1": 0.1786,
+        "rang_median": 7.0,
+        "rang_observe": 7
+      },
+      "risk_parity": {
+        "observe": 0.35139278423132536,
+        "ic95_bas": -0.6646829501211319,
+        "ic95_haut": 4.791557348349405,
+        "median_bootstrap": 0.31483281436970145,
+        "probabilite_rang_1": 0.117,
+        "rang_median": 4.0,
+        "rang_observe": 3
+      },
+      "btc_hold": {
+        "observe": 0.35863776122340774,
+        "ic95_bas": -0.6996946930540268,
+        "ic95_haut": 5.316609856285425,
+        "median_bootstrap": 0.3388519659005843,
+        "probabilite_rang_1": 0.194,
+        "rang_median": 3.0,
+        "rang_observe": 2
+      },
+      "eth_hold": {
+        "observe": -0.31566637982252965,
+        "ic95_bas": -0.922932519163059,
+        "ic95_haut": 5.666898969582862,
+        "median_bootstrap": -0.32875170768578793,
+        "probabilite_rang_1": 0.0702,
+        "rang_median": 8.0,
+        "rang_observe": 8
+      },
+      "sixty_forty": {
+        "observe": 0.11890068807514842,
+        "ic95_bas": -0.6144479311889725,
+        "ic95_haut": 2.422264641882683,
+        "median_bootstrap": 0.10816575488127045,
+        "probabilite_rang_1": 0.0914,
+        "rang_median": 6.0,
+        "rang_observe": 6
+      },
+      "momentum": {
+        "observe": -0.3157573373755419,
+        "ic95_bas": -0.8784537739388528,
+        "ic95_haut": 2.778860862581306,
+        "median_bootstrap": -0.3206534893176153,
+        "probabilite_rang_1": 0.0762,
+        "rang_median": 8.0,
+        "rang_observe": 9
+      },
+      "ia_partial": {
+        "observe": 0.3190788235841566,
+        "ic95_bas": -0.7122037393107717,
+        "ic95_haut": 5.016450901551474,
+        "median_bootstrap": 0.3049943072146386,
+        "probabilite_rang_1": 0.0228,
+        "rang_median": 4.0,
+        "rang_observe": 4
+      }
+    }
+  },
+  "duels": {
+    "ia_brut vs btc_hold_brut": {
+      "ecart_observe": 0.0019562503249195284,
+      "probabilite_a_bat_b": 0.5056,
+      "ecart_ic95_bas": -0.8756738821449147,
+      "ecart_ic95_haut": 1.0248097574429076,
+      "zero_dans_ic95": true,
+      "avantage_log_par_periode": 4.641374134386093e-05,
+      "avantage_log_ic95_bas": -0.013709040187864431,
+      "avantage_log_ic95_haut": 0.012860191854984193,
+      "zero_dans_ic95_log": true
+    },
+    "ia_net vs btc_hold_net": {
+      "ecart_observe": -0.03279236848932232,
+      "probabilite_a_bat_b": 0.4569,
+      "ecart_ic95_bas": -0.948319902105605,
+      "ecart_ic95_haut": 0.9290217576375474,
+      "zero_dans_ic95": true,
+      "avantage_log_par_periode": -0.0007893812117816198,
+      "avantage_log_ic95_bas": -0.014539375751780907,
+      "avantage_log_ic95_haut": 0.012070743255711837,
+      "zero_dans_ic95_log": true
+    },
+    "ia_net vs risk_parity_net": {
+      "ecart_observe": -0.019271590107407865,
+      "probabilite_a_bat_b": 0.4789,
+      "ecart_ic95_bas": -1.218160377641011,
+      "ecart_ic95_haut": 1.6387004874327602,
+      "zero_dans_ic95": true,
+      "avantage_log_par_periode": -0.0004662446060083907,
+      "avantage_log_ic95_bas": -0.017834966939521094,
+      "avantage_log_ic95_haut": 0.016515960924414364,
+      "zero_dans_ic95_log": true
+    },
+    "ia_net vs equal_weight_net": {
+      "ecart_observe": 0.02808216588934931,
+      "probabilite_a_bat_b": 0.5385,
+      "ecart_ic95_bas": -1.9128339389494533,
+      "ecart_ic95_haut": 1.2792997902994858,
+      "zero_dans_ic95": true,
+      "avantage_log_par_periode": 0.0006916989282470611,
+      "avantage_log_ic95_bas": -0.017956985846857405,
+      "avantage_log_ic95_haut": 0.017852860173588787,
+      "zero_dans_ic95_log": true
+    }
+  },
+  "jackknife": {
+    "ia_brut vs btc_hold_brut": {
+      "ecart_log_cumule": 0.0014388259816596888,
+      "n_periodes": 31,
+      "n_periodes_qui_inversent_le_signe": 12,
+      "part_des_periodes_qui_inversent": 0.3870967741935484,
+      "indices_les_plus_influents": [
+        13,
+        22,
+        19
+      ],
+      "contributions_les_plus_influentes": [
+        -0.129378070723753,
+        0.07581384012703957,
+        0.06986489275419018
+      ],
+      "ecart_sans_la_plus_influente": 0.1308168967054127,
+      "ecart_sans_les_trois_plus_influentes": -0.014861836175817045,
+      "verdict": "non concluant : le retrait d'une seule période inverse le signe"
+    },
+    "ia_net vs btc_hold_net": {
+      "ecart_log_cumule": -0.024470817565230216,
+      "n_periodes": 31,
+      "n_periodes_qui_inversent_le_signe": 5,
+      "part_des_periodes_qui_inversent": 0.16129032258064516,
+      "indices_les_plus_influents": [
+        13,
+        22,
+        19
+      ],
+      "contributions_les_plus_influentes": [
+        -0.1312346083914236,
+        0.07536973686897205,
+        0.06921908899138426
+      ],
+      "ecart_sans_la_plus_influente": 0.10676379082619337,
+      "ecart_sans_les_trois_plus_influentes": -0.03782503503416294,
+      "verdict": "non concluant : le retrait d'une seule période inverse le signe"
+    }
+  },
+  "regimes": {
+    "haussier": {
+      "n_periodes": 8,
+      "rendement_moyen_par_periode": {
+        "ia": 0.1840301248391945,
+        "equal_weight": 0.20917134238983062,
+        "markowitz": 0.1879149291047644,
+        "risk_parity": 0.17926781914667617,
+        "btc_hold": 0.1960231214761734,
+        "eth_hold": 0.2817317992448807,
+        "sixty_forty": 0.14333574251954387,
+        "momentum": 0.08843216623226724,
+        "ia_partial": 0.1909356621563514
+      },
+      "classement": [
+        "eth_hold",
+        "equal_weight",
+        "btc_hold",
+        "ia_partial",
+        "markowitz",
+        "ia",
+        "risk_parity",
+        "sixty_forty",
+        "momentum"
+      ],
+      "rang_ia": 6,
+      "ecart_type": {
+        "ia": 0.13729370617257625,
+        "equal_weight": 0.15964675214178267,
+        "markowitz": 0.11358179773626498,
+        "risk_parity": 0.152559059907038,
+        "btc_hold": 0.13561669202988286,
+        "eth_hold": 0.19017349737263267,
+        "sixty_forty": 0.08521595708942345,
+        "momentum": 0.12032671756015077,
+        "ia_partial": 0.12654976508889773
+      }
+    },
+    "lateral": {
+      "n_periodes": 16,
+      "rendement_moyen_par_periode": {
+        "ia": 0.018263027226936034,
+        "equal_weight": 0.009118088443580719,
+        "markowitz": 0.024459274851142417,
+        "risk_parity": 0.007560626947908099,
+        "btc_hold": 0.011181638300418854,
+        "eth_hold": -0.025206021308898926,
+        "sixty_forty": -0.004408384063494875,
+        "momentum": 0.020465300720162293,
+        "ia_partial": 0.011826159789340613
+      },
+      "classement": [
+        "markowitz",
+        "momentum",
+        "ia",
+        "ia_partial",
+        "btc_hold",
+        "equal_weight",
+        "risk_parity",
+        "sixty_forty",
+        "eth_hold"
+      ],
+      "rang_ia": 3,
+      "ecart_type": {
+        "ia": 0.0651065158899577,
+        "equal_weight": 0.07462463641593893,
+        "markowitz": 0.15520606585442093,
+        "risk_parity": 0.05946721003128055,
+        "btc_hold": 0.05205388365847986,
+        "eth_hold": 0.10947658458391739,
+        "sixty_forty": 0.03794134619501987,
+        "momentum": 0.15189529072418653,
+        "ia_partial": 0.05928223887726177
+      }
+    },
+    "baissier": {
+      "n_periodes": 7,
+      "rendement_moyen_par_periode": {
+        "ia": -0.16581416577215977,
+        "equal_weight": -0.169188625108077,
+        "markowitz": -0.19483741667572343,
+        "risk_parity": -0.14036402910745238,
+        "btc_hold": -0.1614405001912798,
+        "eth_hold": -0.2226912805012294,
+        "sixty_forty": -0.11542336344007123,
+        "momentum": -0.1563351810693252,
+        "ia_partial": -0.1637409218807384
+      },
+      "classement": [
+        "sixty_forty",
+        "risk_parity",
+        "momentum",
+        "btc_hold",
+        "ia_partial",
+        "ia",
+        "equal_weight",
+        "markowitz",
+        "eth_hold"
+      ],
+      "rang_ia": 6,
+      "ecart_type": {
+        "ia": 0.06408702196199538,
+        "equal_weight": 0.05128511044650705,
+        "markowitz": 0.06797794017247209,
+        "risk_parity": 0.04138137159446564,
+        "btc_hold": 0.050805484699107714,
+        "eth_hold": 0.07618275265958038,
+        "sixty_forty": 0.035337280857746005,
+        "momentum": 0.13015059662274125,
+        "ia_partial": 0.04289206189510866
+      }
+    }
+  },
+  "sensibilite_seuil_regime": {
+    "par_seuil": {
+      "0.050": {
+        "haussier": {
+          "rang_ia": 5,
+          "n_periodes": 11
+        },
+        "lateral": {
+          "rang_ia": 2,
+          "n_periodes": 11
+        },
+        "baissier": {
+          "rang_ia": 7,
+          "n_periodes": 9
+        }
+      },
+      "0.075": {
+        "haussier": {
+          "rang_ia": 5,
+          "n_periodes": 11
+        },
+        "lateral": {
+          "rang_ia": 3,
+          "n_periodes": 13
+        },
+        "baissier": {
+          "rang_ia": 6,
+          "n_periodes": 7
+        }
+      },
+      "0.100": {
+        "haussier": {
+          "rang_ia": 6,
+          "n_periodes": 8
+        },
+        "lateral": {
+          "rang_ia": 3,
+          "n_periodes": 16
+        },
+        "baissier": {
+          "rang_ia": 6,
+          "n_periodes": 7
+        }
+      },
+      "0.125": {
+        "haussier": {
+          "rang_ia": 6,
+          "n_periodes": 5
+        },
+        "lateral": {
+          "rang_ia": 2,
+          "n_periodes": 21
+        },
+        "baissier": {
+          "rang_ia": 7,
+          "n_periodes": 5
+        }
+      },
+      "0.150": {
+        "haussier": {
+          "rang_ia": 4,
+          "n_periodes": 3
+        },
+        "lateral": {
+          "rang_ia": 3,
+          "n_periodes": 25
+        },
+        "baissier": {
+          "rang_ia": 5,
+          "n_periodes": 3
+        }
+      },
+      "0.200": {
+        "haussier": {
+          "rang_ia": 4,
+          "n_periodes": 2
+        },
+        "lateral": {
+          "rang_ia": 4,
+          "n_periodes": 27
+        },
+        "baissier": {
+          "rang_ia": 5,
+          "n_periodes": 2
+        }
+      }
+    },
+    "seuils_retenus": [
+      "0.050",
+      "0.075",
+      "0.100",
+      "0.125"
+    ],
+    "seuils_ecartes": [
+      "0.150",
+      "0.200"
+    ],
+    "n_min_par_regime": 5,
+    "conclusion_stable": true,
+    "rang_lateral_min_max": [
+      2,
+      3
+    ],
+    "rang_directionnel_min_max": [
+      5,
+      7
+    ]
+  },
+  "etiquettes_regimes": [
+    {
+      "rebalance_date": "2024-01-01",
+      "regime": "lateral",
+      "rendement_btc": -0.0362057089805603
+    },
+    {
+      "rebalance_date": "2024-01-31",
+      "regime": "haussier",
+      "rendement_btc": 0.4651925563812256
+    },
+    {
+      "rebalance_date": "2024-03-01",
+      "regime": "haussier",
+      "rendement_btc": 0.14252936840057373
+    },
+    {
+      "rebalance_date": "2024-03-31",
+      "regime": "baissier",
+      "rendement_btc": -0.1488216519355774
+    },
+    {
+      "rebalance_date": "2024-04-30",
+      "regime": "haussier",
+      "rendement_btc": 0.12658512592315674
+    },
+    {
+      "rebalance_date": "2024-05-30",
+      "regime": "baissier",
+      "rendement_btc": -0.10775798559188843
+    },
+    {
+      "rebalance_date": "2024-06-29",
+      "regime": "lateral",
+      "rendement_btc": 0.09507012367248535
+    },
+    {
+      "rebalance_date": "2024-07-29",
+      "regime": "baissier",
+      "rendement_btc": -0.11604142189025879
+    },
+    {
+      "rebalance_date": "2024-08-28",
+      "regime": "haussier",
+      "rendement_btc": 0.11408603191375732
+    },
+    {
+      "rebalance_date": "2024-09-27",
+      "regime": "lateral",
+      "rendement_btc": 0.034236788749694824
+    },
+    {
+      "rebalance_date": "2024-10-27",
+      "regime": "haussier",
+      "rendement_btc": 0.3519972562789917
+    },
+    {
+      "rebalance_date": "2024-11-26",
+      "regime": "lateral",
+      "rendement_btc": 0.04160749912261963
+    },
+    {
+      "rebalance_date": "2024-12-26",
+      "regime": "lateral",
+      "rendement_btc": 0.09348678588867188
+    },
+    {
+      "rebalance_date": "2025-01-25",
+      "regime": "baissier",
+      "rendement_btc": -0.12596052885055542
+    },
+    {
+      "rebalance_date": "2025-02-24",
+      "regime": "lateral",
+      "rendement_btc": -0.05072164535522461
+    },
+    {
+      "rebalance_date": "2025-03-26",
+      "regime": "lateral",
+      "rendement_btc": 0.08893775939941406
+    },
+    {
+      "rebalance_date": "2025-04-25",
+      "regime": "haussier",
+      "rendement_btc": 0.1517932415008545
+    },
+    {
+      "rebalance_date": "2025-05-25",
+      "regime": "lateral",
+      "rendement_btc": -0.02679884433746338
+    },
+    {
+      "rebalance_date": "2025-06-24",
+      "regime": "haussier",
+      "rendement_btc": 0.11555099487304688
+    },
+    {
+      "rebalance_date": "2025-07-24",
+      "regime": "lateral",
+      "rendement_btc": -0.024530351161956787
+    },
+    {
+      "rebalance_date": "2025-08-23",
+      "regime": "lateral",
+      "rendement_btc": -0.0241432785987854
+    },
+    {
+      "rebalance_date": "2025-09-22",
+      "regime": "lateral",
+      "rendement_btc": -0.04512655735015869
+    },
+    {
+      "rebalance_date": "2025-10-22",
+      "regime": "baissier",
+      "rendement_btc": -0.20859479904174805
+    },
+    {
+      "rebalance_date": "2025-11-21",
+      "regime": "lateral",
+      "rendement_btc": 0.04145956039428711
+    },
+    {
+      "rebalance_date": "2025-12-21",
+      "regime": "lateral",
+      "rendement_btc": -0.0026077628135681152
+    },
+    {
+      "rebalance_date": "2026-01-20",
+      "regime": "baissier",
+      "rendement_btc": -0.2422763705253601
+    },
+    {
+      "rebalance_date": "2026-02-19",
+      "regime": "lateral",
+      "rendement_btc": 0.028571367263793945
+    },
+    {
+      "rebalance_date": "2026-03-21",
+      "regime": "haussier",
+      "rendement_btc": 0.10045039653778076
+    },
+    {
+      "rebalance_date": "2026-04-20",
+      "regime": "lateral",
+      "rendement_btc": 0.022563815116882324
+    },
+    {
+      "rebalance_date": "2026-05-20",
+      "regime": "baissier",
+      "rendement_btc": -0.18063074350357056
+    },
+    {
+      "rebalance_date": "2026-06-19",
+      "regime": "lateral",
+      "rendement_btc": -0.055393338203430176
+    }
+  ],
+  "reserve": "Le bootstrap ne rééchantillonne que des statistiques invariantes à l'ordre (rendement cumulé) : le max drawdown suit le chemin et serait dénué de sens. Le tirage est conjoint entre stratégies pour préserver leur corrélation. Les périodes sont supposées échangeables — elles sont non chevauchantes, mais la volatilité crypto s'agglutine, donc les intervalles publiés sont plutôt optimistes. Le jackknife complète : il dit de combien de périodes la conclusion dépend réellement.",
+  "lecture": [
+    "L'avantage BRUT de l'IA sur BTC achat-conservation (+0.20%) n'est réel que dans 51% des rééchantillonnages.",
+    "Par période, l'avantage vaut +0.005% en log-rendement, IC 95 % [-1.37% , +1.29%].",
+    "L'intervalle contient zéro : sur cet échantillon, les deux stratégies sont STATISTIQUEMENT INDISTINGUABLES en brut.",
+    "",
+    "En net, l'IA est observée au rang 3 et n'est première que dans 13% des tirages.",
+    "Son intervalle de confiance à 95 % va de -73% à +526% — c'est la largeur qu'impose un échantillon de 31.",
+    "",
+    "Conclusion défendable : « sur le chemin historique testé, la stratégie IA",
+    "produit le meilleur rendement brut des neuf ». Conclusion NON défendable :",
+    "« la stratégie IA est meilleure ». L'échantillon ne permet pas de trancher.",
+    "",
+    "Par régime, l'IA est au mieux 3e (marché lateral) et au pire 6e (marché haussier).",
+    "Ce classement ne dépend PAS du seuil choisi : de 5 % à 20 %, l'IA reste entre 2e et 3e en marché latéral, et entre 5e et 7e en marché directionnel.",
+    "C'est la piste la plus solide du projet — mais avec 5 à 25 périodes par",
+    "régime, elle appelle une validation hors échantillon avant publication."
+  ]
+}

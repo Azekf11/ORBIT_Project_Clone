@@ -1,0 +1,668 @@
+{
+  "genere_le": "2026-08-06 14:00:02",
+  "mode": "live",
+  "date_analyse": "2026-08-05",
+  "fenetre_debut": "2026-02-06",
+  "horizon_jours": 30,
+  "lookback_jours": 180,
+  "tickers": [
+    "BTC-USD",
+    "ETH-USD",
+    "SOL-USD",
+    "XRP-USD",
+    "USDT-USD"
+  ],
+  "fournisseurs": {
+    "mode": "live",
+    "modele_vues": "gemini-3.6-flash (Gemini)",
+    "modele_audit": "gemini-3.6-flash (Gemini)",
+    "regle": "En backtest, les vues viennent obligatoirement de Llama (coupure fin 2023) : Gemini connaît la période testée et fausserait le test. Les agents auditeurs, qui ne produisent aucune vue, utilisent Gemini dans les deux modes."
+  },
+  "duree_execution_s": 196.2,
+  "macro": {
+    "regime": "risk-off",
+    "synthese": "Au 5 août 2026, l'environnement de marché se caractérise par une nette aversion pour le risque, illustrée par un indice Crypto Fear & Greed retombé en zone d'extrême peur à 25/100. La politique monétaire de la Fed reste une source d'incertitude majeure : bien que le taux directeur s'affiche à 3,63 %, les déclarations restrictives de la gouverneure Cook menacent de futures hausses de taux si la trajectoire d'inflation dévie. À cela s'ajoutent des tensions géopolitiques persistantes en mer Noire et des alertes réglementaires européennes autour de la mise en place de MiCA. Seules quelques perspectives microéconomiques solides dans le secteur technologique, à l'instar de Block, limitent une baisse plus prononcée.",
+    "facteurs_favorables": [
+      "Relèvement des perspectives financières 2026 de l'entreprise Block après un trimestre solide porté par l'adoption de l'IA.",
+      "Discussions en phase finale entre l'Iran et l'Oman concernant un accord sur le détroit stratégique d'Hormuz."
+    ],
+    "facteurs_defavorables": [
+      "Sentiment de marché crypto très dégradé avec un indice Fear & Greed à 25/100 (Extreme Fear).",
+      "Menace de nouvelles hausses de taux d'intérêt par Cook (gouverneure de la Fed) si la désinflation venait à stagner, malgré un taux directeur à 3.63%.",
+      "Risques géopolitiques accrus avec de nouvelles frappes russes sur Odesa en mer Noire.",
+      "Mises en garde des régulateurs de l'UE concernant des escroqueries par usurpation d'identité en pleine transition vers les licences MiCA."
+    ]
+  },
+  "agents_actifs": [
+    {
+      "ticker": "BTC-USD",
+      "agent": "Agent BTC",
+      "specialite": "Bitcoin comme actif macro",
+      "vue_moyenne_pct": -2.833,
+      "dispersion_pct": 0.351,
+      "confiance": 0.95,
+      "signal_majoritaire": "baissier",
+      "raisonnement": "Malgré une stabilisation technique à court terme (+0,97% sur 30 jours et prix à +0,77% de sa MM30), la tendance à moyen terme reste fortement dégradée (-19,17% sur 90 jours) avec un drawdown de -21,34%. En environnement macroéconomique \"risk-off\" marqué par la fermeté de la Fed et une extrême peur du marché ( Fear & Greed à 25/100), les conditions de liquidité restent défavorables aux actifs à fort bêta. Compte tenu d'une volatilité mensuelle type d'environ 11% (38,80% annualisé), nous anticipons une légère poursuite de la dérive baissière pour retester le bas du canal.",
+      "risque_principal": "Un pivot rapide du ton de la Fed ou un rebond massif des flux d'inflows sur les ETF spot inversant le sentiment d'extrême peur.",
+      "echantillons_pct": [
+        -3.2,
+        -2.8,
+        -2.5
+      ],
+      "n_echantillons_reussis": 3,
+      "provider": "gemini",
+      "modele": "gemini-3.6-flash"
+    },
+    {
+      "ticker": "ETH-USD",
+      "agent": "Agent ETH",
+      "specialite": "Ethereum comme plateforme applicative",
+      "vue_moyenne_pct": -5.5,
+      "dispersion_pct": 1.732,
+      "confiance": 0.9203,
+      "signal_majoritaire": "baissier",
+      "raisonnement": "Bien qu'ETH montre une résilience relative intéressante sur 30 jours (+6.08%) et surperforme BTC de +5.1 points, le contexte macroéconomique global est lourdement orienté vers le risk-off. L'indice Fear & Greed à 25/100 (Extreme Fear) et la posture restrictive de la Fed limitent sévèrement tout potentiel de hausse durable. Nous anticipons une correction modérée de l'ordre de -4.5% à un horizon de 30 jours, ramenant le cours vers des niveaux de support plus bas en phase avec la dégradation macro.",
+      "risque_principal": "Un assouplissement surprise de la Fed ou un apaisement géopolitique rapide qui déclencherait un rebond violent des actifs risqués.",
+      "echantillons_pct": [
+        -7.5,
+        -4.5,
+        -4.5
+      ],
+      "n_echantillons_reussis": 3,
+      "provider": "gemini",
+      "modele": "gemini-3.5-flash"
+    },
+    {
+      "ticker": "SOL-USD",
+      "agent": "Agent SOL",
+      "specialite": "Solana, actif à bêta élevé",
+      "vue_moyenne_pct": -10.333,
+      "dispersion_pct": 4.252,
+      "confiance": 0.8247,
+      "signal_majoritaire": "baissier",
+      "raisonnement": "Dans un régime macroéconomique risk-off marqué par une extrême peur (Fear & Greed à 25), le bêta élevé de Solana amplifie mécaniquement la pression vendeuse. Avec une tendance baissière de fond (-9.64% sur 30 jours, un drawdown de -23.96%) et une corrélation forte de 0.86 avec le marché, SOL subit une sous-performance face au Bitcoin qui pèse sur son momentum. Par conséquent, l'actif devrait accuser une baisse modérée supplémentaire, cohérente avec sa volatilité annualisée de 56% et l'incertitude macroéconomique ambiante.",
+      "risque_principal": "Un retournement macroéconomique inattendu ou un afflux massif de liquidités sur les altcoins à haute bêta pourrait invalider la baisse anticipée et provoquer un rallye de rattrapage.",
+      "echantillons_pct": [
+        -14.5,
+        -10.5,
+        -6.0
+      ],
+      "n_echantillons_reussis": 3,
+      "provider": "gemini",
+      "modele": "gemini-3.5-flash-lite"
+    },
+    {
+      "ticker": "XRP-USD",
+      "agent": "Agent XRP",
+      "specialite": "XRP, actif dirigé par le réglementaire",
+      "vue_moyenne_pct": -3.267,
+      "dispersion_pct": 6.638,
+      "confiance": 0.7508,
+      "signal_majoritaire": "baissier",
+      "raisonnement": "Le XRP se trouve dans une zone de capitulation technique, positionné dans le percentile 4/100 de sa fenêtre de prix, ce qui indique une pression vendeuse épuisée mais sans catalyseur de retournement. L'environnement macro 'risk-off' et la corrélation élevée (0.85) avec le BTC imposent une poursuite de la corrélation baissière, tandis que l'absence de nouvelles réglementaires positives maintient l'actif dans sa phase de latence historique. Une stabilisation est probable, mais sans potentiel de hausse significatif en raison de l'extrême peur sur le marché.",
+      "risque_principal": "L'annonce soudaine d'un partenariat majeur ou d'une avancée juridique imprévue par Ripple Labs pourrait déclencher une cassure haussière immédiate, invalidant le biais de continuation baissière.",
+      "echantillons_pct": [
+        -8.5,
+        -5.5,
+        4.2
+      ],
+      "n_echantillons_reussis": 3,
+      "provider": "gemini",
+      "modele": "gemini-3.1-flash-lite"
+    },
+    {
+      "ticker": "USDT-USD",
+      "agent": "Agent USDT",
+      "specialite": "Tether, stabilité du peg",
+      "vue_moyenne_pct": 0.1,
+      "dispersion_pct": 0.0,
+      "confiance": 0.95,
+      "signal_majoritaire": "haussier",
+      "raisonnement": "Le cours actuel de 0,9990 USD se situe dans le bas de son range historique récent (percentile 31), suggérant une légère décote par rapport à la parité. Dans un contexte de 'Extreme Fear' (25/100), la demande organique pour l'USDT comme actif refuge au sein de l'écosystème crypto devrait s'intensifier, poussant mécaniquement le prix vers son ancrage de 1,00 USD. Une appréciation de 10 points de base est donc l'ajustement technique le plus probable pour retrouver l'équilibre.",
+      "risque_principal": "Une intensification des pressions réglementaires européennes (MiCA) couplée à une crise de confiance sur les réserves de Tether en période de forte tension macroéconomique.",
+      "echantillons_pct": [
+        0.1,
+        0.1,
+        0.1
+      ],
+      "n_echantillons_reussis": 3,
+      "provider": "gemini",
+      "modele": "gemini-3-flash-preview"
+    }
+  ],
+  "agent_mere": {
+    "lecture_globale": "L'ensemble des analyses spécialisées converge vers un diagnostic aligné sur le régime macroéconomique risk-off et la zone d'extrême peur (Fear & Greed à 25/100). Les actifs à fort bêta comme Solana subissent la plus forte pression vendeuse, tandis que le Bitcoin fait preuve d'une dérive baissière plus contenue. Ethereum conserve une relative résilience applicative mais n'échappe pas à la pesanteur générale imposée par les taux élevés de la Fed et les tensions géopolitiques. Tether joue pleinement son rôle de refuge intra-crypto avec un retour attendu vers sa parité exact. L'arbitrage global confirme une exposition défensive et prudente sur l'ensemble du portefeuille.",
+    "arbitrages": [
+      {
+        "ticker": "BTC-USD",
+        "vue_retenue_pct": -2.83,
+        "confiance_retenue": 0.95,
+        "justification": "Vue retenue en l'état (-2,83 %) avec une confiance maximale (0,95) compte tenu de la très faible dispersion entre les échantillons (-3,2 % à -2,5 %) et du parfait alignement avec le régime macroéconomique risk-off."
+      },
+      {
+        "ticker": "ETH-USD",
+        "vue_retenue_pct": -5.0,
+        "confiance_retenue": 0.9,
+        "justification": "Vue légèrement modérée à -5,00 % pour refléter la résilience relative récente de la paire ETH/BTC, tout en conservant le biais baissier imposé par le contexte macroéconomique défavorable."
+      },
+      {
+        "ticker": "SOL-USD",
+        "vue_retenue_pct": -8.0,
+        "confiance_retenue": 0.75,
+        "justification": "Atténuation à -8,00 % en raison d'une forte dispersion entre les échantillons (-14,5 % à -6,0 %) et abaissement de la confiance à 0,75 pour sanctionner l'incertitude sur l'ampleur exacte de la baisse."
+      },
+      {
+        "ticker": "XRP-USD",
+        "vue_retenue_pct": -1.5,
+        "confiance_retenue": 0.6,
+        "justification": "Atténuation marquée à -1,50 % et baisse importante de la confiance à 0,60 en raison d'une dispersion extrême (6,64 pts, incluant un échantillon haussier à +4,2 %) qui fragilise la prédiction."
+      },
+      {
+        "ticker": "USDT-USD",
+        "vue_retenue_pct": 0.1,
+        "confiance_retenue": 0.95,
+        "justification": "Vue pleinement validée à +0,10 % avec une confiance de 0,95, portée par une dispersion nulle et le retour logique du cours vers son ancrage de 1,00 USD en période d'extrême peur."
+      }
+    ],
+    "desaccords_notables": [
+      "Forte contradiction interne au sein de l'équipe sur XRP (échantillons de -8,5 % à +4,2 %), traduisant des hésitations majeures entre potentiel de rebond technique et pesanteur macroéconomique.",
+      "Dispersion élevée sur SOL (échantillons de -14,5 % à -6,0 %), reflétant des divergences d'évaluation quant à l'impact du bêta élevé en période de retrait de liquidité."
+    ],
+    "niveau_de_conviction": "fort"
+  },
+  "vues_consolidees": {
+    "BTC-USD": {
+      "vue_pct": -2.83,
+      "confiance": 0.95,
+      "source": "arbitrage agent mère (atténuation)",
+      "vue_specialiste_pct": -2.833,
+      "vue_proposee_pct": -2.83,
+      "attenuation": 0.9989
+    },
+    "ETH-USD": {
+      "vue_pct": -5.0,
+      "confiance": 0.9,
+      "source": "arbitrage agent mère (atténuation)",
+      "vue_specialiste_pct": -5.5,
+      "vue_proposee_pct": -5.0,
+      "attenuation": 0.9091
+    },
+    "SOL-USD": {
+      "vue_pct": -8.0,
+      "confiance": 0.75,
+      "source": "arbitrage agent mère (atténuation)",
+      "vue_specialiste_pct": -10.333,
+      "vue_proposee_pct": -8.0,
+      "attenuation": 0.7742
+    },
+    "XRP-USD": {
+      "vue_pct": -1.5,
+      "confiance": 0.6,
+      "source": "arbitrage agent mère (atténuation)",
+      "vue_specialiste_pct": -3.267,
+      "vue_proposee_pct": -1.5,
+      "attenuation": 0.4591
+    },
+    "USDT-USD": {
+      "vue_pct": 0.1,
+      "confiance": 0.95,
+      "source": "specialiste (vue quasi nulle, arbitrage sans effet)",
+      "vue_specialiste_pct": 0.1,
+      "vue_proposee_pct": 0.1,
+      "attenuation": 1.0
+    }
+  },
+  "allocation": {
+    "BTC-USD": 0.58117,
+    "ETH-USD": 0.0,
+    "SOL-USD": 0.0,
+    "XRP-USD": 0.11883,
+    "USDT-USD": 0.3
+  },
+  "bl_diagnostics": {
+    "risk_aversion_delta": 2.5,
+    "horizon_days": 30,
+    "scale": "horizon 30 jours",
+    "covariance": {
+      "BTC-USD": {
+        "BTC-USD": 0.01238666009157896,
+        "ETH-USD": 0.015138249844312668,
+        "SOL-USD": 0.014842391014099121,
+        "XRP-USD": 0.011528868228197098,
+        "USDT-USD": 2.488878817530349e-05
+      },
+      "ETH-USD": {
+        "BTC-USD": 0.015138249844312668,
+        "ETH-USD": 0.0239254180341959,
+        "SOL-USD": 0.020915191620588303,
+        "XRP-USD": 0.01632803864777088,
+        "USDT-USD": 2.2019215975888073e-05
+      },
+      "SOL-USD": {
+        "BTC-USD": 0.014842391014099121,
+        "ETH-USD": 0.020915191620588303,
+        "SOL-USD": 0.025379879400134087,
+        "XRP-USD": 0.016797542572021484,
+        "USDT-USD": 2.4470766220474616e-05
+      },
+      "XRP-USD": {
+        "BTC-USD": 0.011528868228197098,
+        "ETH-USD": 0.01632803864777088,
+        "SOL-USD": 0.016797542572021484,
+        "XRP-USD": 0.01567782089114189,
+        "USDT-USD": 2.2535592506756075e-05
+      },
+      "USDT-USD": {
+        "BTC-USD": 2.488878817530349e-05,
+        "ETH-USD": 2.2019215975888073e-05,
+        "SOL-USD": 2.4470766220474616e-05,
+        "XRP-USD": 2.2535592506756075e-05,
+        "USDT-USD": 0.0004056294565089047
+      }
+    },
+    "per_asset": {
+      "BTC-USD": {
+        "prior": 0.028795431315354815,
+        "view": -0.028300000000000002,
+        "view_annualized": -0.2948062305592488,
+        "posterior": -0.0280215101396203,
+        "confidence": 0.95,
+        "shift": -0.056816941454975116,
+        "market_cap": 1299683584860.0,
+        "volatility": 0.11129537224769592,
+        "posterior_volatility": 0.11141637324977098
+      },
+      "ETH-USD": {
+        "prior": 0.037271342336242456,
+        "view": -0.05,
+        "view_annualized": -0.46423969765350404,
+        "posterior": -0.04580514428245499,
+        "confidence": 0.9,
+        "shift": -0.08307648661869745,
+        "market_cap": 230596241863.0,
+        "volatility": 0.15467843413352966,
+        "posterior_volatility": 0.1549633171488056
+      },
+      "SOL-USD": {
+        "prior": 0.03609776356296859,
+        "view": -0.08,
+        "view_annualized": -0.6374077093127075,
+        "posterior": -0.054747350984646656,
+        "confidence": 0.75,
+        "shift": -0.09084511454761525,
+        "market_cap": 42995319515.0,
+        "volatility": 0.15931063890457153,
+        "posterior_volatility": 0.15988995399928105
+      },
+      "XRP-USD": {
+        "prior": 0.028130808971155566,
+        "view": -0.015,
+        "view_annualized": -0.16796651564817422,
+        "posterior": -0.030060107369847842,
+        "confidence": 0.6,
+        "shift": -0.05819091634100341,
+        "market_cap": 65659196548.0,
+        "volatility": 0.12521110475063324,
+        "posterior_volatility": 0.12580048231719976
+      },
+      "USDT-USD": {
+        "prior": 0.00015684321142948833,
+        "view": 0.001,
+        "view_annualized": 0.01223482795975106,
+        "posterior": 0.0009535446389250219,
+        "confidence": 0.95,
+        "shift": 0.0007967014274955336,
+        "market_cap": 183338670875.0,
+        "volatility": 0.02014024555683136,
+        "posterior_volatility": 0.02016540412372004
+      }
+    }
+  },
+  "audits": [
+    {
+      "agent": "analyste_resultats",
+      "titre": "Lecture du backtest",
+      "rapport": {
+        "verdict_global": "L'IA apporte une valeur ajoutée par rapport à l'équipondéré et à Markowitz grâce à une meilleure estimation des amplitudes (MAE), mais sa surperformance réelle est bridée par une incapacité à prédire correctement le sens des mouvements (Hit Ratio).",
+        "ce_qui_marche": [
+          "La stratégie IA (+32.37%) surperforme l'approche équipondérée (+29.56%) et réduit le Max Drawdown de près de 6 points par rapport à cette dernière.",
+          "L'IA affiche une Erreur Absolue Moyenne (18.06) inférieure à l'extrapolation naïve (21.30), prouvant que le LLM apporte une information plus granulaire que la simple tendance.",
+          "L'approche Risk Parity (ERC) se distingue comme la plus robuste avec le meilleur Sharpe (0.46) et la volatilité la plus contenue (50.3%) des stratégies 100% crypto."
+        ],
+        "ce_qui_marche_moins": [
+          "Le taux de bonne direction de l'IA (47.1%) est inférieur au hasard (50%), ce qui indique une incapacité chronique à anticiper les retournements de tendance.",
+          "Markowitz (Mean-Variance) confirme sa réputation de fragilité avec une volatilité de 65.2% et un drawdown massif de -63.4%, terminant loin derrière les autres optimisateurs.",
+          "Aucune stratégie active ne parvient à battre le simple achat-conservation de Bitcoin (+35.65%) sur cette période."
+        ],
+        "lecture_par_strategie": [
+          "BTC Hold : Benchmark à battre (+35.65%), référence absolue de rendement sur la période.",
+          "IA (BL + LLM) : Performance solide mais portée par la structure Black-Litterman plus que par la justesse directionnelle.",
+          "Risk Parity (ERC) : Meilleure gestion du risque (Vol 50.3%), confirmant l'intérêt d'ignorer les rendements espérés au profit des risques.",
+          "Equipondéré : Stratégie 'naïve' robuste mais subissant de plein fouet la volatilité du marché (58.1%).",
+          "Markowitz : Échec flagrant illustrant l'instabilité des poids face à des estimations de rendement bruitées.",
+          "Momentum 30j : Pire stratégie (-36.26%), victime directe des retournements brutaux de la période.",
+          "IA Partiel : Résultats quasi identiques à l'IA complète, suggérant une faible sensibilité aux ajustements de rotation."
+        ],
+        "recommandations": [
+          "Améliorer le signal directionnel : Le Hit Ratio < 50% suggère que l'IA prédit bien l'amplitude (MAE faible) mais se trompe de sens ; une fonction de perte spécifique à la direction pourrait être explorée.",
+          "Hybrider Risk Parity et Black-Litterman : Puisque ERC est la méthode de construction la plus performante, l'utiliser comme 'prior' dans le modèle IA au lieu de Markowitz.",
+          "Analyser la période de sous-performance de l'IA par rapport au BTC seul pour identifier si le modèle a trop diversifié vers des actifs perdants (comme l'ETH à -31.67%)."
+        ]
+      }
+    },
+    {
+      "agent": "auditeur_calculs",
+      "titre": "Vérification des calculs",
+      "rapport": {
+        "verdict": "non_conforme",
+        "synthese": "L'analyse quantitative révèle que le portefeuille n'est pas conforme en raison d'un dépassement majeur de la limite de risque sur le BTC-USD, qui représente 58,12% de l'allocation pour un plafond autorisé de 45%. De plus, bien que cohérente avec le fonctionnement du modèle Black-Litterman (qui arbitre entre vues, prior de marché et risques), la forte concentration sur le BTC-USD en dépit d'une vue négative doit être surveillée. La somme des poids et le plafond USDT sont quant à eux parfaitement respectés.",
+        "constats": [
+          {
+            "severite": "critique",
+            "titre": "Dépassement de la limite de risque sur BTC-USD",
+            "detail": "Le poids de l'actif BTC-USD atteint 58.12%, dépassant ainsi le plafond réglementaire de 45% établi pour le profil de risque « modere »."
+          },
+          {
+            "severite": "avertissement",
+            "titre": "Divergence entre le poids et la vue sur BTC-USD",
+            "detail": "BTC-USD est l'actif le plus pondéré du portefeuille (58.12%) en dépit d'une vue négative (-2.83%, confiance 0.95). Ce phénomène n'est pas une anomalie mathématique : le modèle Black-Litterman ne suit pas mécaniquement les vues haussières mais réalise un arbitrage complexe en combinant ces vues avec un prior de marché (l'allocation d'équilibre) et la matrice de covariance (le risque). Néanmoins, cette divergence marquée requiert une attention particulière pour valider sa pertinence économique."
+          },
+          {
+            "severite": "info",
+            "titre": "Respect du plafond USDT",
+            "detail": "L'allocation pour l'actif USDT-USD s'établit à 30.00%, respectant parfaitement le plafond maximal autorisé de 30%."
+          },
+          {
+            "severite": "info",
+            "titre": "Cohérence de la somme des poids",
+            "detail": "La somme de l'ensemble des poids calculés est rigoureusement égale à 1.000000 (100%), ce qui confirme la cohérence arithmétique globale de l'allocation."
+          }
+        ]
+      }
+    },
+    {
+      "agent": "auditeur_donnees",
+      "titre": "Intégrité des données",
+      "rapport": {
+        "verdict": "conforme",
+        "synthese": "Les données transmises pour l'analyse de votre portefeuille sont complètes et cohérentes sur la période étudiée. Aucune donnée ne manque à l'appel et la valeur de référence de l'USDT reste suffisamment stable pour garantir la fiabilité des calculs financiers qui en découleront.",
+        "constats": [
+          {
+            "severite": "info",
+            "titre": "Continuité des données",
+            "detail": "La série temporelle couvre 181 jours consécutifs sans aucune interruption pour les 5 actifs audités."
+          },
+          {
+            "severite": "info",
+            "titre": "Stabilité du Peg USDT",
+            "detail": "Le stablecoin USDT a maintenu une stabilité satisfaisante, avec des variations maximales de ±0,16% par rapport à sa cible de 1,00 USD."
+          }
+        ]
+      }
+    }
+  ],
+  "erreurs": [],
+  "journal_appels": [
+    {
+      "agent": "agent_macro",
+      "provider": "gemini",
+      "modele": "gemini-3.5-flash",
+      "temperature": 0.0,
+      "produit_des_vues": true,
+      "tentatives": 1,
+      "essais_transitoires": 0,
+      "essais_format": 0,
+      "duree_s": 103.12,
+      "transport": "function_calling",
+      "statut": "ok"
+    },
+    {
+      "agent": "agent_BTC-USD",
+      "provider": "gemini",
+      "modele": "gemini-3.6-flash",
+      "temperature": 0.7,
+      "produit_des_vues": true,
+      "tentatives": 1,
+      "essais_transitoires": 0,
+      "essais_format": 0,
+      "duree_s": 9.63,
+      "transport": "function_calling",
+      "statut": "ok"
+    },
+    {
+      "agent": "agent_USDT-USD",
+      "provider": "gemini",
+      "modele": "gemini-3-flash-preview",
+      "temperature": 0.7,
+      "produit_des_vues": true,
+      "tentatives": 1,
+      "essais_transitoires": 0,
+      "essais_format": 0,
+      "duree_s": 6.14,
+      "transport": "function_calling",
+      "statut": "ok"
+    },
+    {
+      "agent": "agent_XRP-USD",
+      "provider": "gemini",
+      "modele": "gemini-3.1-flash-lite",
+      "temperature": 0.7,
+      "produit_des_vues": true,
+      "tentatives": 1,
+      "essais_transitoires": 0,
+      "essais_format": 0,
+      "duree_s": 2.31,
+      "transport": "function_calling",
+      "statut": "ok"
+    },
+    {
+      "agent": "agent_SOL-USD",
+      "provider": "gemini",
+      "modele": "gemini-3.5-flash-lite",
+      "temperature": 0.7,
+      "produit_des_vues": true,
+      "tentatives": 1,
+      "essais_transitoires": 0,
+      "essais_format": 0,
+      "duree_s": 1.92,
+      "transport": "function_calling",
+      "statut": "ok"
+    },
+    {
+      "agent": "agent_ETH-USD",
+      "provider": "gemini",
+      "modele": "gemini-3.5-flash",
+      "temperature": 0.7,
+      "produit_des_vues": true,
+      "tentatives": 1,
+      "essais_transitoires": 0,
+      "essais_format": 0,
+      "duree_s": 6.11,
+      "transport": "function_calling",
+      "statut": "ok"
+    },
+    {
+      "agent": "agent_BTC-USD",
+      "provider": "gemini",
+      "modele": "gemini-3.6-flash",
+      "temperature": 0.7,
+      "produit_des_vues": true,
+      "tentatives": 1,
+      "essais_transitoires": 0,
+      "essais_format": 0,
+      "duree_s": 8.07,
+      "transport": "function_calling",
+      "statut": "ok"
+    },
+    {
+      "agent": "agent_XRP-USD",
+      "provider": "gemini",
+      "modele": "gemini-3.1-flash-lite",
+      "temperature": 0.7,
+      "produit_des_vues": true,
+      "tentatives": 1,
+      "essais_transitoires": 0,
+      "essais_format": 0,
+      "duree_s": 1.71,
+      "transport": "function_calling",
+      "statut": "ok"
+    },
+    {
+      "agent": "agent_USDT-USD",
+      "provider": "gemini",
+      "modele": "gemini-3-flash-preview",
+      "temperature": 0.7,
+      "produit_des_vues": true,
+      "tentatives": 1,
+      "essais_transitoires": 0,
+      "essais_format": 0,
+      "duree_s": 6.97,
+      "transport": "function_calling",
+      "statut": "ok"
+    },
+    {
+      "agent": "agent_SOL-USD",
+      "provider": "gemini",
+      "modele": "gemini-3.5-flash-lite",
+      "temperature": 0.7,
+      "produit_des_vues": true,
+      "tentatives": 1,
+      "essais_transitoires": 0,
+      "essais_format": 0,
+      "duree_s": 1.71,
+      "transport": "function_calling",
+      "statut": "ok"
+    },
+    {
+      "agent": "agent_ETH-USD",
+      "provider": "gemini",
+      "modele": "gemini-3.5-flash",
+      "temperature": 0.7,
+      "produit_des_vues": true,
+      "tentatives": 1,
+      "essais_transitoires": 0,
+      "essais_format": 0,
+      "duree_s": 7.49,
+      "transport": "function_calling",
+      "statut": "ok"
+    },
+    {
+      "agent": "agent_XRP-USD",
+      "provider": "gemini",
+      "modele": "gemini-3.1-flash-lite",
+      "temperature": 0.7,
+      "produit_des_vues": true,
+      "tentatives": 1,
+      "essais_transitoires": 0,
+      "essais_format": 0,
+      "duree_s": 1.97,
+      "transport": "function_calling",
+      "statut": "ok"
+    },
+    {
+      "agent": "agent_BTC-USD",
+      "provider": "gemini",
+      "modele": "gemini-3.6-flash",
+      "temperature": 0.7,
+      "produit_des_vues": true,
+      "tentatives": 1,
+      "essais_transitoires": 0,
+      "essais_format": 0,
+      "duree_s": 7.82,
+      "transport": "function_calling",
+      "statut": "ok"
+    },
+    {
+      "agent": "agent_SOL-USD",
+      "provider": "gemini",
+      "modele": "gemini-3.5-flash-lite",
+      "temperature": 0.7,
+      "produit_des_vues": true,
+      "tentatives": 1,
+      "essais_transitoires": 0,
+      "essais_format": 0,
+      "duree_s": 1.61,
+      "transport": "function_calling",
+      "statut": "ok"
+    },
+    {
+      "agent": "agent_USDT-USD",
+      "provider": "gemini",
+      "modele": "gemini-3-flash-preview",
+      "temperature": 0.7,
+      "produit_des_vues": true,
+      "tentatives": 1,
+      "essais_transitoires": 0,
+      "essais_format": 0,
+      "duree_s": 6.7,
+      "transport": "function_calling",
+      "statut": "ok"
+    },
+    {
+      "agent": "agent_ETH-USD",
+      "provider": "gemini",
+      "modele": "gemini-3.5-flash",
+      "temperature": 0.7,
+      "produit_des_vues": true,
+      "tentatives": 1,
+      "essais_transitoires": 0,
+      "essais_format": 0,
+      "duree_s": 6.84,
+      "transport": "function_calling",
+      "statut": "ok"
+    },
+    {
+      "agent": "agent_mere",
+      "provider": "gemini",
+      "modele": "gemini-3.6-flash",
+      "temperature": 0.0,
+      "produit_des_vues": true,
+      "tentatives": 1,
+      "essais_transitoires": 0,
+      "essais_format": 0,
+      "duree_s": 9.62,
+      "transport": "function_calling",
+      "statut": "ok"
+    },
+    {
+      "agent": "auditeur_donnees",
+      "provider": "gemini",
+      "modele": "gemini-3.1-flash-lite",
+      "temperature": 0.0,
+      "produit_des_vues": false,
+      "tentatives": 1,
+      "essais_transitoires": 0,
+      "essais_format": 0,
+      "duree_s": 1.71,
+      "transport": "function_calling",
+      "statut": "ok"
+    },
+    {
+      "agent": "analyste_resultats",
+      "provider": "gemini",
+      "modele": "gemini-3-flash-preview",
+      "temperature": 0.0,
+      "produit_des_vues": false,
+      "tentatives": 1,
+      "essais_transitoires": 0,
+      "essais_format": 0,
+      "duree_s": 8.76,
+      "transport": "function_calling",
+      "statut": "ok"
+    },
+    {
+      "agent": "auditeur_calculs",
+      "provider": "gemini",
+      "modele": "gemini-3.5-flash",
+      "temperature": 0.0,
+      "produit_des_vues": false,
+      "tentatives": 1,
+      "essais_transitoires": 0,
+      "essais_format": 0,
+      "duree_s": 7.22,
+      "transport": "function_calling",
+      "statut": "ok"
+    }
+  ],
+  "n_appels_llm": 20
+}

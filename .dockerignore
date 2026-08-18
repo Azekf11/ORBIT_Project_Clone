@@ -1,0 +1,40 @@
+# Ce qui n'entre PAS dans l'image du backend.
+#
+# La règle : tout ce qui n'est ni du code Python, ni une donnée que l'API sert.
+# Une image qui embarquerait `frontend/node_modules` (567 Mo) et `.git` mettrait
+# plusieurs minutes à se construire pour rien, et chaque `docker build`
+# repartirait de zéro au moindre `npm install`.
+
+.git
+.github
+.venv
+.demarrage
+
+# Le site a son propre Dockerfile, et son propre contexte.
+frontend
+node_modules
+
+# La documentation ne sert à rien à l'exécution : `docs/`, `experiments/` et
+# les migrations se lisent dans le dépôt, pas dans un conteneur.
+docs
+experiments
+supabase
+
+# ⚠ JAMAIS dans une image. Une clé cuite dans un calque y reste même si un
+# calque suivant supprime le fichier : `docker history` la ressort. Le fichier
+# est MONTÉ à l'exécution — voir docker-compose.yml.
+.env
+.env.*
+!.env.example
+
+# Régénérés à chaque exécution, et propres à la machine qui les a produits.
+__pycache__
+*.pyc
+agents_run_progress.json
+agents_campaign_progress.json
+paper_portfolio.json
+
+# `data/` n'est pas versionné (archive USDT, ~700 jours de prix Coinbase) et
+# ne doit pas l'être dans l'image non plus : il se monte, pour que le
+# télécharger une fois serve à toutes les reconstructions.
+data

@@ -1,0 +1,3249 @@
+{
+  "generated_at": "2026-08-03 11:12:17",
+  "n_periods_collected": 31,
+  "n_periods_planned": 31,
+  "tickers": [
+    "BTC-USD",
+    "ETH-USD",
+    "SOL-USD",
+    "XRP-USD",
+    "USDT-USD"
+  ],
+  "metrics_by_strategy": {
+    "ia": {
+      "cumulative_return": 0.3237308786092101,
+      "annualized_volatility": 0.5293704038881372,
+      "sharpe_ratio": 0.45676526472861634,
+      "max_drawdown": -0.45610201157637253,
+      "gross_cumulative_return": 0.3605940115483288,
+      "avg_turnover": 0.5877940769852793,
+      "total_cost": 0.027332424579815492
+    },
+    "equal_weight": {
+      "cumulative_return": 0.29564871271986015,
+      "annualized_volatility": 0.5812740399365963,
+      "sharpe_ratio": 0.43746870936355814,
+      "max_drawdown": -0.514131377962493,
+      "gross_cumulative_return": 0.30307925899791655,
+      "avg_turnover": 0.1208776937947993,
+      "total_cost": 0.0056208127614581676
+    },
+    "markowitz": {
+      "cumulative_return": 0.04489741270186398,
+      "annualized_volatility": 0.6522747937135179,
+      "sharpe_ratio": 0.32591214370395244,
+      "max_drawdown": -0.634210340942583,
+      "gross_cumulative_return": 0.07571246533320797,
+      "avg_turnover": 0.6464467471722576,
+      "total_cost": 0.030059773743509977
+    },
+    "risk_parity": {
+      "cumulative_return": 0.34300246871661644,
+      "annualized_volatility": 0.5030924250325182,
+      "sharpe_ratio": 0.45579749593656915,
+      "max_drawdown": -0.4373465068726612,
+      "gross_cumulative_return": 0.3513927842313258,
+      "avg_turnover": 0.13378968183940898,
+      "total_cost": 0.006221220205532518
+    },
+    "btc_hold": {
+      "cumulative_return": 0.35652324709853156,
+      "annualized_volatility": 0.5243780816963687,
+      "sharpe_ratio": 0.4712392194044818,
+      "max_drawdown": -0.49278773064781956,
+      "gross_cumulative_return": 0.35863776122340774,
+      "avg_turnover": 0.03225806451612903,
+      "total_cost": 0.0015
+    },
+    "eth_hold": {
+      "cumulative_return": -0.31672385777458145,
+      "annualized_volatility": 0.7765921557137732,
+      "sharpe_ratio": 0.1504413549426847,
+      "max_drawdown": -0.6631550325073119,
+      "gross_cumulative_return": -0.31566637982252965,
+      "avg_turnover": 0.03225806451612903,
+      "total_cost": 0.0015
+    },
+    "sixty_forty": {
+      "cumulative_return": 0.11358463059503343,
+      "annualized_volatility": 0.3726336081112662,
+      "sharpe_ratio": 0.28823924577689697,
+      "max_drawdown": -0.38577034300710844,
+      "gross_cumulative_return": 0.11890068807514842,
+      "avg_turnover": 0.10222681530733603,
+      "total_cost": 0.004753546911791125
+    },
+    "momentum": {
+      "cumulative_return": -0.3626036469657019,
+      "annualized_volatility": 0.5715304414044653,
+      "sharpe_ratio": -0.04165479159183395,
+      "max_drawdown": -0.5391230376905569,
+      "gross_cumulative_return": -0.3157573373755419,
+      "avg_turnover": 1.500266187193493,
+      "total_cost": 0.06976237770449742
+    },
+    "ia_partial": {
+      "cumulative_return": 0.30262205190248515,
+      "annualized_volatility": 0.5174220372672985,
+      "sharpe_ratio": 0.4415901317021136,
+      "max_drawdown": -0.44445162894986545,
+      "gross_cumulative_return": 0.3190788235841566,
+      "avg_turnover": 0.2685489797635756,
+      "total_cost": 0.012487527559006267
+    }
+  },
+  "strategy_labels": {
+    "ia": "IA (Black-Litterman + LLM)",
+    "equal_weight": "Equipond\u00e9r\u00e9",
+    "markowitz": "Markowitz mean-variance",
+    "risk_parity": "Risk Parity (ERC)",
+    "btc_hold": "BTC achat-conservation",
+    "eth_hold": "ETH achat-conservation",
+    "sixty_forty": "60/40 crypto-stable",
+    "momentum": "Momentum 30 j",
+    "ia_partial": "IA \u2014 rebalancement partiel"
+  },
+  "cost_assumptions": {
+    "transaction_fee_rate": 0.001,
+    "slippage_rate": 0.0005,
+    "note": "Frais et glissement appliqu\u00e9s au notionnel \u00e9chang\u00e9 \u00e0 chaque rebalancement, d\u00e9rive des poids prise en compte."
+  },
+  "period_details": [
+    {
+      "rebalance_date": "2024-01-01",
+      "next_date": "2024-01-31",
+      "returns": {
+        "ia": -0.061466600252285,
+        "equal_weight": -0.07845047855377198,
+        "markowitz": -0.11012455395877362,
+        "risk_parity": -0.06203605462248187,
+        "btc_hold": -0.037705708980560304,
+        "eth_hold": -0.03079377555847168,
+        "sixty_forty": -0.021581692934036254,
+        "momentum": -0.10210643749133924,
+        "ia_partial": -0.061466600252285
+      },
+      "weights": {
+        "ia": {
+          "BTC-USD": 0.42088,
+          "ETH-USD": 0.25938,
+          "SOL-USD": 0.31509,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.00466
+        },
+        "equal_weight": {
+          "BTC-USD": 0.2,
+          "ETH-USD": 0.2,
+          "SOL-USD": 0.2,
+          "XRP-USD": 0.2,
+          "USDT-USD": 0.2
+        },
+        "markowitz": {
+          "BTC-USD": 0.11271,
+          "ETH-USD": 0.0,
+          "SOL-USD": 0.88729,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.0
+        },
+        "risk_parity": {
+          "BTC-USD": 0.21760615419587326,
+          "ETH-USD": 0.21163200647848915,
+          "SOL-USD": 0.15256889139554394,
+          "XRP-USD": 0.1406646893681907,
+          "USDT-USD": 0.27752825856190294
+        },
+        "btc_hold": {
+          "BTC-USD": 1.0,
+          "ETH-USD": 0.0,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.0
+        },
+        "eth_hold": {
+          "BTC-USD": 0.0,
+          "ETH-USD": 1.0,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.0
+        },
+        "sixty_forty": {
+          "BTC-USD": 0.3,
+          "ETH-USD": 0.3,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.4
+        },
+        "momentum": {
+          "BTC-USD": 0.12661713050628948,
+          "ETH-USD": 0.09138780699305736,
+          "SOL-USD": 0.7673631217627328,
+          "XRP-USD": 0.01463194073792032,
+          "USDT-USD": 0.0
+        },
+        "ia_partial": {
+          "BTC-USD": 0.42088,
+          "ETH-USD": 0.25938,
+          "SOL-USD": 0.31509,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.00466
+        }
+      },
+      "ai_views": {
+        "BTC-USD": 0.157,
+        "ETH-USD": 0.11499999999999999,
+        "SOL-USD": 0.31,
+        "XRP-USD": 0.0365,
+        "USDT-USD": 0.00115
+      },
+      "naive_views": {
+        "BTC-USD": 0.11987721920013428,
+        "ETH-USD": 0.08652317523956299,
+        "SOL-USD": 0.7265158891677856,
+        "XRP-USD": 0.013853073120117188,
+        "USDT-USD": -6.99162483215332e-05
+      },
+      "actual_returns": {
+        "BTC-USD": -0.0362057089805603,
+        "ETH-USD": -0.02929377555847168,
+        "SOL-USD": -0.11782371997833252,
+        "XRP-USD": -0.2003495693206787,
+        "USDT-USD": -0.0010796189308166504
+      }
+    },
+    {
+      "rebalance_date": "2024-01-31",
+      "next_date": "2024-03-01",
+      "returns": {
+        "ia": 0.45917655102772015,
+        "equal_weight": 0.29990487848281316,
+        "markowitz": 0.3345147510099714,
+        "risk_parity": 0.268981609102293,
+        "btc_hold": 0.4651925563812256,
+        "eth_hold": 0.5038193464279175,
+        "sixty_forty": 0.29126075492993286,
+        "momentum": -0.00154886531829834,
+        "ia_partial": 0.44694302256915147
+      },
+      "weights": {
+        "ia": {
+          "BTC-USD": 0.72965,
+          "ETH-USD": 0.17822,
+          "SOL-USD": 0.09213,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.0
+        },
+        "equal_weight": {
+          "BTC-USD": 0.2,
+          "ETH-USD": 0.2,
+          "SOL-USD": 0.2,
+          "XRP-USD": 0.2,
+          "USDT-USD": 0.2
+        },
+        "markowitz": {
+          "BTC-USD": 0.0,
+          "ETH-USD": 0.0,
+          "SOL-USD": 1.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.0
+        },
+        "risk_parity": {
+          "BTC-USD": 0.2136119247491493,
+          "ETH-USD": 0.19976100983610598,
+          "SOL-USD": 0.09245932550940969,
+          "XRP-USD": 0.19416773990533498,
+          "USDT-USD": 0.3
+        },
+        "btc_hold": {
+          "BTC-USD": 1.0,
+          "ETH-USD": 0.0,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.0
+        },
+        "eth_hold": {
+          "BTC-USD": 0.0,
+          "ETH-USD": 1.0,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.0
+        },
+        "sixty_forty": {
+          "BTC-USD": 0.3,
+          "ETH-USD": 0.3,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.4
+        },
+        "momentum": {
+          "BTC-USD": 0.0,
+          "ETH-USD": 0.0,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 1.0
+        },
+        "ia_partial": {
+          "BTC-USD": 0.5805819186914236,
+          "ETH-USD": 0.2230302937575047,
+          "SOL-USD": 0.1939118545767252,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.00247593297434655
+        }
+      },
+      "ai_views": {
+        "BTC-USD": 0.185,
+        "ETH-USD": 0.13999999999999999,
+        "SOL-USD": 0.28500000000000003,
+        "XRP-USD": 0.046,
+        "USDT-USD": 0.0
+      },
+      "naive_views": {
+        "BTC-USD": -0.0362057089805603,
+        "ETH-USD": -0.02929377555847168,
+        "SOL-USD": -0.11782371997833252,
+        "XRP-USD": -0.2003495693206787,
+        "USDT-USD": -0.0010796189308166504
+      },
+      "actual_returns": {
+        "BTC-USD": 0.4651925563812256,
+        "ETH-USD": 0.5038193464279175,
+        "SOL-USD": 0.33488035202026367,
+        "XRP-USD": 0.19471490383148193,
+        "USDT-USD": 0.0014511346817016602
+      }
+    },
+    {
+      "rebalance_date": "2024-03-01",
+      "next_date": "2024-03-31",
+      "returns": {
+        "ia": 0.12587134205648998,
+        "equal_weight": 0.16263969109510762,
+        "markowitz": 0.29575574271136285,
+        "risk_parity": 0.10173337611086247,
+        "btc_hold": 0.14252936840057373,
+        "eth_hold": 0.06170511245727539,
+        "sixty_forty": 0.06073316093115556,
+        "momentum": 0.19408609418345288,
+        "ia_partial": 0.16249043566441695
+      },
+      "weights": {
+        "ia": {
+          "BTC-USD": 0.44883,
+          "ETH-USD": 0.4148,
+          "SOL-USD": 0.06206,
+          "XRP-USD": 0.04799,
+          "USDT-USD": 0.02631
+        },
+        "equal_weight": {
+          "BTC-USD": 0.2,
+          "ETH-USD": 0.2,
+          "SOL-USD": 0.2,
+          "XRP-USD": 0.2,
+          "USDT-USD": 0.2
+        },
+        "markowitz": {
+          "BTC-USD": 0.53601,
+          "ETH-USD": 0.08072,
+          "SOL-USD": 0.38327,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.0
+        },
+        "risk_parity": {
+          "BTC-USD": 0.20331743617693263,
+          "ETH-USD": 0.19177610284801705,
+          "SOL-USD": 0.09127077011992238,
+          "XRP-USD": 0.21363569085512787,
+          "USDT-USD": 0.29999999999999993
+        },
+        "btc_hold": {
+          "BTC-USD": 1.0,
+          "ETH-USD": 0.0,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.0
+        },
+        "eth_hold": {
+          "BTC-USD": 0.0,
+          "ETH-USD": 1.0,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.0
+        },
+        "sixty_forty": {
+          "BTC-USD": 0.3,
+          "ETH-USD": 0.3,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.4
+        },
+        "momentum": {
+          "BTC-USD": 0.31041661164684947,
+          "ETH-USD": 0.3361917387863779,
+          "SOL-USD": 0.22346106521972237,
+          "XRP-USD": 0.12993058434705027,
+          "USDT-USD": 0.0
+        },
+        "ia_partial": {
+          "BTC-USD": 0.5182764237810736,
+          "ETH-USD": 0.32326276609402305,
+          "SOL-USD": 0.1204492595414388,
+          "XRP-USD": 0.023995,
+          "USDT-USD": 0.014011550583464528
+        }
+      },
+      "ai_views": {
+        "BTC-USD": 0.29,
+        "ETH-USD": 0.33199999999999996,
+        "SOL-USD": 0.41500000000000004,
+        "XRP-USD": 0.152,
+        "USDT-USD": 0.0017000000000000001
+      },
+      "naive_views": {
+        "BTC-USD": 0.4651925563812256,
+        "ETH-USD": 0.5038193464279175,
+        "SOL-USD": 0.33488035202026367,
+        "XRP-USD": 0.19471490383148193,
+        "USDT-USD": 0.0014511346817016602
+      },
+      "actual_returns": {
+        "BTC-USD": 0.14252936840057373,
+        "ETH-USD": 0.06170511245727539,
+        "SOL-USD": 0.5641660690307617,
+        "XRP-USD": 0.046399474143981934,
+        "USDT-USD": -0.0006695985794067383
+      }
+    },
+    {
+      "rebalance_date": "2024-03-31",
+      "next_date": "2024-04-30",
+      "returns": {
+        "ia": -0.20082942932278933,
+        "equal_weight": -0.1804340310065297,
+        "markowitz": -0.286184476865135,
+        "risk_parity": -0.14444456149503315,
+        "btc_hold": -0.1488216519355774,
+        "eth_hold": -0.1731659173965454,
+        "sixty_forty": -0.09704198456444023,
+        "momentum": -0.31081963420598796,
+        "ia_partial": -0.196159270850593
+      },
+      "weights": {
+        "ia": {
+          "BTC-USD": 0.77497,
+          "ETH-USD": 0.0,
+          "SOL-USD": 0.22503,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.0
+        },
+        "equal_weight": {
+          "BTC-USD": 0.2,
+          "ETH-USD": 0.2,
+          "SOL-USD": 0.2,
+          "XRP-USD": 0.2,
+          "USDT-USD": 0.2
+        },
+        "markowitz": {
+          "BTC-USD": 0.39145,
+          "ETH-USD": 0.0,
+          "SOL-USD": 0.60855,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.0
+        },
+        "risk_parity": {
+          "BTC-USD": 0.20124909479182812,
+          "ETH-USD": 0.19341447911979956,
+          "SOL-USD": 0.10743461081787697,
+          "XRP-USD": 0.19790181527049555,
+          "USDT-USD": 0.3
+        },
+        "btc_hold": {
+          "BTC-USD": 1.0,
+          "ETH-USD": 0.0,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.0
+        },
+        "eth_hold": {
+          "BTC-USD": 0.0,
+          "ETH-USD": 1.0,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.0
+        },
+        "sixty_forty": {
+          "BTC-USD": 0.3,
+          "ETH-USD": 0.3,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.4
+        },
+        "momentum": {
+          "BTC-USD": 0.1749255819792077,
+          "ETH-USD": 0.07573037633441101,
+          "SOL-USD": 0.6923981988103065,
+          "XRP-USD": 0.056945842876074716,
+          "USDT-USD": 0.0
+        },
+        "ia_partial": {
+          "BTC-USD": 0.6420906641414758,
+          "ETH-USD": 0.14757025535548904,
+          "SOL-USD": 0.1935226867260474,
+          "XRP-USD": 0.01079586642215011,
+          "USDT-USD": 0.006020527354837774
+        }
+      },
+      "ai_views": {
+        "BTC-USD": 0.18919999999999998,
+        "ETH-USD": 0.1025,
+        "SOL-USD": 0.48,
+        "XRP-USD": 0.0305,
+        "USDT-USD": 0.0
+      },
+      "naive_views": {
+        "BTC-USD": 0.14252936840057373,
+        "ETH-USD": 0.06170511245727539,
+        "SOL-USD": 0.5641660690307617,
+        "XRP-USD": 0.046399474143981934,
+        "USDT-USD": -0.0006695985794067383
+      },
+      "actual_returns": {
+        "BTC-USD": -0.1488216519355774,
+        "ETH-USD": -0.1731659173965454,
+        "SOL-USD": -0.3738207221031189,
+        "XRP-USD": -0.20438653230667114,
+        "USDT-USD": -0.0009399056434631348
+      }
+    },
+    {
+      "rebalance_date": "2024-04-30",
+      "next_date": "2024-05-30",
+      "returns": {
+        "ia": 0.1553813501842308,
+        "equal_weight": 0.14443701011766086,
+        "markowitz": 0.22613717340813638,
+        "risk_parity": 0.11389959323935467,
+        "btc_hold": 0.12658512592315674,
+        "eth_hold": 0.24347960948944092,
+        "sixty_forty": 0.11111601566879838,
+        "momentum": -0.0024394779205322266,
+        "ia_partial": 0.16315353138758207
+      },
+      "weights": {
+        "ia": {
+          "BTC-USD": 0.8076,
+          "ETH-USD": 0.10174,
+          "SOL-USD": 0.09066,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.0
+        },
+        "equal_weight": {
+          "BTC-USD": 0.2,
+          "ETH-USD": 0.2,
+          "SOL-USD": 0.2,
+          "XRP-USD": 0.2,
+          "USDT-USD": 0.2
+        },
+        "markowitz": {
+          "BTC-USD": 0.45308,
+          "ETH-USD": 0.05613,
+          "SOL-USD": 0.49079,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.0
+        },
+        "risk_parity": {
+          "BTC-USD": 0.21077421032115495,
+          "ETH-USD": 0.18679157483715597,
+          "SOL-USD": 0.10999447240340735,
+          "XRP-USD": 0.19243974243828174,
+          "USDT-USD": 0.3
+        },
+        "btc_hold": {
+          "BTC-USD": 1.0,
+          "ETH-USD": 0.0,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.0
+        },
+        "eth_hold": {
+          "BTC-USD": 0.0,
+          "ETH-USD": 1.0,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.0
+        },
+        "sixty_forty": {
+          "BTC-USD": 0.3,
+          "ETH-USD": 0.3,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.4
+        },
+        "momentum": {
+          "BTC-USD": 0.0,
+          "ETH-USD": 0.0,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 1.0
+        },
+        "ia_partial": {
+          "BTC-USD": 0.7435430334716084,
+          "ETH-USD": 0.1267191705748135,
+          "SOL-USD": 0.12065934883973056,
+          "XRP-USD": 0.005339409937411614,
+          "USDT-USD": 0.0037390371764358336
+        }
+      },
+      "ai_views": {
+        "BTC-USD": 0.16899999999999998,
+        "ETH-USD": 0.128,
+        "SOL-USD": 0.22999999999999998,
+        "XRP-USD": 0.067,
+        "USDT-USD": -0.0004
+      },
+      "naive_views": {
+        "BTC-USD": -0.1488216519355774,
+        "ETH-USD": -0.1731659173965454,
+        "SOL-USD": -0.3738207221031189,
+        "XRP-USD": -0.20438653230667114,
+        "USDT-USD": -0.0009399056434631348
+      },
+      "actual_returns": {
+        "BTC-USD": 0.12658512592315674,
+        "ETH-USD": 0.24347960948944092,
+        "SOL-USD": 0.31639981269836426,
+        "XRP-USD": 0.03595685958862305,
+        "USDT-USD": 0.0005605220794677734
+      }
+    },
+    {
+      "rebalance_date": "2024-05-30",
+      "next_date": "2024-06-29",
+      "returns": {
+        "ia": -0.079512374961999,
+        "equal_weight": -0.09123510095655604,
+        "markowitz": -0.13159906320913142,
+        "risk_parity": -0.07667550910470085,
+        "btc_hold": -0.10775798559188843,
+        "eth_hold": -0.09848415851593018,
+        "sixty_forty": -0.06252033541144465,
+        "momentum": -0.12929021608197327,
+        "ia_partial": -0.0962715844455108
+      },
+      "weights": {
+        "ia": {
+          "BTC-USD": 0.39661,
+          "ETH-USD": 0.21675,
+          "SOL-USD": 0.08664,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.3
+        },
+        "equal_weight": {
+          "BTC-USD": 0.2,
+          "ETH-USD": 0.2,
+          "SOL-USD": 0.2,
+          "XRP-USD": 0.2,
+          "USDT-USD": 0.2
+        },
+        "markowitz": {
+          "BTC-USD": 0.44408,
+          "ETH-USD": 0.08251,
+          "SOL-USD": 0.47341,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.0
+        },
+        "risk_parity": {
+          "BTC-USD": 0.2055076976321596,
+          "ETH-USD": 0.1748977363314047,
+          "SOL-USD": 0.11945325516261238,
+          "XRP-USD": 0.20014131087382314,
+          "USDT-USD": 0.3
+        },
+        "btc_hold": {
+          "BTC-USD": 1.0,
+          "ETH-USD": 0.0,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.0
+        },
+        "eth_hold": {
+          "BTC-USD": 0.0,
+          "ETH-USD": 1.0,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.0
+        },
+        "sixty_forty": {
+          "BTC-USD": 0.3,
+          "ETH-USD": 0.3,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.4
+        },
+        "momentum": {
+          "BTC-USD": 0.17522338703422874,
+          "ETH-USD": 0.3370326611233129,
+          "SOL-USD": 0.437971257947463,
+          "XRP-USD": 0.04977269389499531,
+          "USDT-USD": 0.0
+        },
+        "ia_partial": {
+          "BTC-USD": 0.5583289036195467,
+          "ETH-USD": 0.17609893813438388,
+          "SOL-USD": 0.11158687196275896,
+          "XRP-USD": 0.00237736656435931,
+          "USDT-USD": 0.15160791971895113
+        }
+      },
+      "ai_views": {
+        "BTC-USD": 0.219,
+        "ETH-USD": 0.2364,
+        "SOL-USD": 0.29660000000000003,
+        "XRP-USD": 0.036,
+        "USDT-USD": 0.005200000000000001
+      },
+      "naive_views": {
+        "BTC-USD": 0.12658512592315674,
+        "ETH-USD": 0.24347960948944092,
+        "SOL-USD": 0.31639981269836426,
+        "XRP-USD": 0.03595685958862305,
+        "USDT-USD": 0.0005605220794677734
+      },
+      "actual_returns": {
+        "BTC-USD": -0.10775798559188843,
+        "ETH-USD": -0.09848415851593018,
+        "SOL-USD": -0.1593959927558899,
+        "XRP-USD": -0.08850747346878052,
+        "USDT-USD": -0.0013204216957092285
+      }
+    },
+    {
+      "rebalance_date": "2024-06-29",
+      "next_date": "2024-07-29",
+      "returns": {
+        "ia": 0.16379750314556527,
+        "equal_weight": 0.1305869168298958,
+        "markowitz": 0.04561958556665774,
+        "risk_parity": 0.10873818298243432,
+        "btc_hold": 0.09507012367248535,
+        "eth_hold": -0.018095195293426514,
+        "sixty_forty": 0.0236032931429799,
+        "momentum": -0.00152752685546875,
+        "ia_partial": 0.1228703703035795
+      },
+      "weights": {
+        "ia": {
+          "BTC-USD": 0.65921,
+          "ETH-USD": 0.0,
+          "SOL-USD": 0.34079,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.0
+        },
+        "equal_weight": {
+          "BTC-USD": 0.2,
+          "ETH-USD": 0.2,
+          "SOL-USD": 0.2,
+          "XRP-USD": 0.2,
+          "USDT-USD": 0.2
+        },
+        "markowitz": {
+          "BTC-USD": 0.57517,
+          "ETH-USD": 0.42483,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.0
+        },
+        "risk_parity": {
+          "BTC-USD": 0.20441161069819339,
+          "ETH-USD": 0.1716119799941368,
+          "SOL-USD": 0.12404622050351585,
+          "XRP-USD": 0.19993018880415395,
+          "USDT-USD": 0.29999999999999993
+        },
+        "btc_hold": {
+          "BTC-USD": 1.0,
+          "ETH-USD": 0.0,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.0
+        },
+        "eth_hold": {
+          "BTC-USD": 0.0,
+          "ETH-USD": 1.0,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.0
+        },
+        "sixty_forty": {
+          "BTC-USD": 0.3,
+          "ETH-USD": 0.3,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.4
+        },
+        "momentum": {
+          "BTC-USD": 0.0,
+          "ETH-USD": 0.0,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 1.0
+        },
+        "ia_partial": {
+          "BTC-USD": 0.6050484147291317,
+          "ETH-USD": 0.08777881483426875,
+          "SOL-USD": 0.22225878073426691,
+          "XRP-USD": 0.0011981436092800897,
+          "USDT-USD": 0.08371584609305245
+        }
+      },
+      "ai_views": {
+        "BTC-USD": 0.11399999999999999,
+        "ETH-USD": 0.0935,
+        "SOL-USD": 0.185,
+        "XRP-USD": 0.059,
+        "USDT-USD": 0.0005
+      },
+      "naive_views": {
+        "BTC-USD": -0.10775798559188843,
+        "ETH-USD": -0.09848415851593018,
+        "SOL-USD": -0.1593959927558899,
+        "XRP-USD": -0.08850747346878052,
+        "USDT-USD": -0.0013204216957092285
+      },
+      "actual_returns": {
+        "BTC-USD": 0.09507012367248535,
+        "ETH-USD": -0.018095195293426514,
+        "SOL-USD": 0.3014686107635498,
+        "XRP-USD": 0.2733234167098999,
+        "USDT-USD": 0.00147247314453125
+      }
+    },
+    {
+      "rebalance_date": "2024-07-29",
+      "next_date": "2024-08-28",
+      "returns": {
+        "ia": -0.09491051812839509,
+        "equal_weight": -0.12404560474816115,
+        "markowitz": -0.1426562043000634,
+        "risk_parity": -0.10292564872595013,
+        "btc_hold": -0.11604142189025879,
+        "eth_hold": -0.23791766166687012,
+        "sixty_forty": -0.10614649034240281,
+        "momentum": -0.1367693439005585,
+        "ia_partial": -0.11796768455250171
+      },
+      "weights": {
+        "ia": {
+          "BTC-USD": 0.21233,
+          "ETH-USD": 0.0,
+          "SOL-USD": 0.2693,
+          "XRP-USD": 0.21838,
+          "USDT-USD": 0.3
+        },
+        "equal_weight": {
+          "BTC-USD": 0.2,
+          "ETH-USD": 0.2,
+          "SOL-USD": 0.2,
+          "XRP-USD": 0.2,
+          "USDT-USD": 0.2
+        },
+        "markowitz": {
+          "BTC-USD": 0.73381,
+          "ETH-USD": 0.0,
+          "SOL-USD": 0.26619,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.0
+        },
+        "risk_parity": {
+          "BTC-USD": 0.20934355921572043,
+          "ETH-USD": 0.17558229909748763,
+          "SOL-USD": 0.12512686471370169,
+          "XRP-USD": 0.18994727697309027,
+          "USDT-USD": 0.3
+        },
+        "btc_hold": {
+          "BTC-USD": 1.0,
+          "ETH-USD": 0.0,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.0
+        },
+        "eth_hold": {
+          "BTC-USD": 0.0,
+          "ETH-USD": 1.0,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.0
+        },
+        "sixty_forty": {
+          "BTC-USD": 0.3,
+          "ETH-USD": 0.3,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.4
+        },
+        "momentum": {
+          "BTC-USD": 0.14192490725121373,
+          "ETH-USD": 0.0,
+          "SOL-USD": 0.45004574485635085,
+          "XRP-USD": 0.40802934789243545,
+          "USDT-USD": 0.0
+        },
+        "ia_partial": {
+          "BTC-USD": 0.4010631908714963,
+          "ETH-USD": 0.03836181515647549,
+          "SOL-USD": 0.2633956831706519,
+          "XRP-USD": 0.1098690279515602,
+          "USDT-USD": 0.18731528284981613
+        }
+      },
+      "ai_views": {
+        "BTC-USD": 0.1365,
+        "ETH-USD": -0.0905,
+        "SOL-USD": 0.2783,
+        "XRP-USD": 0.1436,
+        "USDT-USD": 0.0035000000000000005
+      },
+      "naive_views": {
+        "BTC-USD": 0.09507012367248535,
+        "ETH-USD": -0.018095195293426514,
+        "SOL-USD": 0.3014686107635498,
+        "XRP-USD": 0.2733234167098999,
+        "USDT-USD": 0.00147247314453125
+      },
+      "actual_returns": {
+        "BTC-USD": -0.11604142189025879,
+        "ETH-USD": -0.23791766166687012,
+        "SOL-USD": -0.21153533458709717,
+        "XRP-USD": -0.054161787033081055,
+        "USDT-USD": 0.0002599954605102539
+      }
+    },
+    {
+      "rebalance_date": "2024-08-28",
+      "next_date": "2024-09-27",
+      "returns": {
+        "ia": 0.07795507111648362,
+        "equal_weight": 0.061701190390331374,
+        "markowitz": 0.0928358197060959,
+        "risk_parity": 0.05401835970740076,
+        "btc_hold": 0.11408603191375732,
+        "eth_hold": 0.06569552421569824,
+        "sixty_forty": 0.05381569512666492,
+        "momentum": -0.002940037727355957,
+        "ia_partial": 0.07634571239908497
+      },
+      "weights": {
+        "ia": {
+          "BTC-USD": 0.67221,
+          "ETH-USD": 0.0,
+          "SOL-USD": 0.02779,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.3
+        },
+        "equal_weight": {
+          "BTC-USD": 0.2,
+          "ETH-USD": 0.2,
+          "SOL-USD": 0.2,
+          "XRP-USD": 0.2,
+          "USDT-USD": 0.2
+        },
+        "markowitz": {
+          "BTC-USD": 0.0,
+          "ETH-USD": 0.0,
+          "SOL-USD": 1.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.0
+        },
+        "risk_parity": {
+          "BTC-USD": 0.21349833763171702,
+          "ETH-USD": 0.17051112584938174,
+          "SOL-USD": 0.12746649872157217,
+          "XRP-USD": 0.18852403779732896,
+          "USDT-USD": 0.3
+        },
+        "btc_hold": {
+          "BTC-USD": 1.0,
+          "ETH-USD": 0.0,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.0
+        },
+        "eth_hold": {
+          "BTC-USD": 0.0,
+          "ETH-USD": 1.0,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.0
+        },
+        "sixty_forty": {
+          "BTC-USD": 0.3,
+          "ETH-USD": 0.3,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.4
+        },
+        "momentum": {
+          "BTC-USD": 0.0,
+          "ETH-USD": 0.0,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 1.0
+        },
+        "ia_partial": {
+          "BTC-USD": 0.5369182856471667,
+          "ETH-USD": 0.016559559033500083,
+          "SOL-USD": 0.13153055640964156,
+          "XRP-USD": 0.0588626568650335,
+          "USDT-USD": 0.2561289420446582
+        }
+      },
+      "ai_views": {
+        "BTC-USD": 0.172,
+        "ETH-USD": 0.06899999999999999,
+        "SOL-USD": 0.166,
+        "XRP-USD": 0.073,
+        "USDT-USD": 0.0045
+      },
+      "naive_views": {
+        "BTC-USD": -0.11604142189025879,
+        "ETH-USD": -0.23791766166687012,
+        "SOL-USD": -0.21153533458709717,
+        "XRP-USD": -0.054161787033081055,
+        "USDT-USD": 0.0002599954605102539
+      },
+      "actual_returns": {
+        "BTC-USD": 0.11408603191375732,
+        "ETH-USD": 0.06569552421569824,
+        "SOL-USD": 0.09510242938995361,
+        "XRP-USD": 0.03425264358520508,
+        "USDT-USD": 5.996227264404297e-05
+      }
+    },
+    {
+      "rebalance_date": "2024-09-27",
+      "next_date": "2024-10-27",
+      "returns": {
+        "ia": 0.0352015925859286,
+        "equal_weight": -0.007701766358997939,
+        "markowitz": -0.010829929733276372,
+        "risk_parity": -0.014130502230806835,
+        "btc_hold": 0.034236788749694824,
+        "eth_hold": -0.06926506757736206,
+        "sixty_forty": -0.01113375819479678,
+        "momentum": 0.018425740720329126,
+        "ia_partial": 0.031125095296134386
+      },
+      "weights": {
+        "ia": {
+          "BTC-USD": 0.57684,
+          "ETH-USD": 0.04886,
+          "SOL-USD": 0.16342,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.21088
+        },
+        "equal_weight": {
+          "BTC-USD": 0.2,
+          "ETH-USD": 0.2,
+          "SOL-USD": 0.2,
+          "XRP-USD": 0.2,
+          "USDT-USD": 0.2
+        },
+        "markowitz": {
+          "BTC-USD": 0.49956,
+          "ETH-USD": 0.0,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.20044,
+          "USDT-USD": 0.3
+        },
+        "risk_parity": {
+          "BTC-USD": 0.21965276297398348,
+          "ETH-USD": 0.16369768327965362,
+          "SOL-USD": 0.11911738542793174,
+          "XRP-USD": 0.19753216831843115,
+          "USDT-USD": 0.3
+        },
+        "btc_hold": {
+          "BTC-USD": 1.0,
+          "ETH-USD": 0.0,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.0
+        },
+        "eth_hold": {
+          "BTC-USD": 0.0,
+          "ETH-USD": 1.0,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.0
+        },
+        "sixty_forty": {
+          "BTC-USD": 0.3,
+          "ETH-USD": 0.3,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.4
+        },
+        "momentum": {
+          "BTC-USD": 0.3690472793346974,
+          "ETH-USD": 0.2125129086319511,
+          "SOL-USD": 0.3076388251544601,
+          "XRP-USD": 0.1108009868788914,
+          "USDT-USD": 0.0
+        },
+        "ia_partial": {
+          "BTC-USD": 0.5661535378251186,
+          "ETH-USD": 0.03262376137228859,
+          "SOL-USD": 0.1485879268575461,
+          "XRP-USD": 0.028266230929515822,
+          "USDT-USD": 0.22436854301553094
+        }
+      },
+      "ai_views": {
+        "BTC-USD": 0.17723,
+        "ETH-USD": 0.15091000000000002,
+        "SOL-USD": 0.25321,
+        "XRP-USD": 0.06588000000000001,
+        "USDT-USD": 0.0025
+      },
+      "naive_views": {
+        "BTC-USD": 0.11408603191375732,
+        "ETH-USD": 0.06569552421569824,
+        "SOL-USD": 0.09510242938995361,
+        "XRP-USD": 0.03425264358520508,
+        "USDT-USD": 5.996227264404297e-05
+      },
+      "actual_returns": {
+        "BTC-USD": 0.034236788749694824,
+        "ETH-USD": -0.06926506757736206,
+        "SOL-USD": 0.12046432495117188,
+        "XRP-USD": -0.12228262424468994,
+        "USDT-USD": -0.001409769058227539
+      }
+    },
+    {
+      "rebalance_date": "2024-10-27",
+      "next_date": "2024-11-26",
+      "returns": {
+        "ia": 0.32760909284016065,
+        "equal_weight": 0.5379853593767044,
+        "markowitz": 0.30306353282928467,
+        "risk_parity": 0.5080773703749231,
+        "btc_hold": 0.3519972562789917,
+        "eth_hold": 0.32575559616088867,
+        "sixty_forty": 0.2035772610897393,
+        "momentum": 0.31490542236857255,
+        "ia_partial": 0.313816573712417
+      },
+      "weights": {
+        "ia": {
+          "BTC-USD": 0.49077,
+          "ETH-USD": 0.0,
+          "SOL-USD": 0.50923,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.0
+        },
+        "equal_weight": {
+          "BTC-USD": 0.2,
+          "ETH-USD": 0.2,
+          "SOL-USD": 0.2,
+          "XRP-USD": 0.2,
+          "USDT-USD": 0.2
+        },
+        "markowitz": {
+          "BTC-USD": 0.0,
+          "ETH-USD": 0.0,
+          "SOL-USD": 1.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.0
+        },
+        "risk_parity": {
+          "BTC-USD": 0.2171609538842031,
+          "ETH-USD": 0.16096491926923964,
+          "SOL-USD": 0.12145325024384071,
+          "XRP-USD": 0.20042087660271665,
+          "USDT-USD": 0.29999999999999993
+        },
+        "btc_hold": {
+          "BTC-USD": 1.0,
+          "ETH-USD": 0.0,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.0
+        },
+        "eth_hold": {
+          "BTC-USD": 0.0,
+          "ETH-USD": 1.0,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.0
+        },
+        "sixty_forty": {
+          "BTC-USD": 0.3,
+          "ETH-USD": 0.3,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.4
+        },
+        "momentum": {
+          "BTC-USD": 0.22130925841875834,
+          "ETH-USD": 0.0,
+          "SOL-USD": 0.7786907415812416,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.0
+        },
+        "ia_partial": {
+          "BTC-USD": 0.529281539496211,
+          "ETH-USD": 0.014721970301885648,
+          "SOL-USD": 0.3353361699901905,
+          "XRP-USD": 0.012028971336862888,
+          "USDT-USD": 0.10863134887484985
+        }
+      },
+      "ai_views": {
+        "BTC-USD": 0.11399,
+        "ETH-USD": -0.08026,
+        "SOL-USD": 0.22258,
+        "XRP-USD": -0.08410000000000001,
+        "USDT-USD": 8.999999999999998e-05
+      },
+      "naive_views": {
+        "BTC-USD": 0.034236788749694824,
+        "ETH-USD": -0.06926506757736206,
+        "SOL-USD": 0.12046432495117188,
+        "XRP-USD": -0.12228262424468994,
+        "USDT-USD": -0.001409769058227539
+      },
+      "actual_returns": {
+        "BTC-USD": 0.3519972562789917,
+        "ETH-USD": 0.32575559616088867,
+        "SOL-USD": 0.30606353282928467,
+        "XRP-USD": 1.7058823108673096,
+        "USDT-USD": 0.0007609128952026367
+      }
+    },
+    {
+      "rebalance_date": "2024-11-26",
+      "next_date": "2024-12-26",
+      "returns": {
+        "ia": 0.07936577927671433,
+        "equal_weight": 0.0800649152923628,
+        "markowitz": 0.44715537940979005,
+        "risk_parity": 0.07221261767033015,
+        "btc_hold": 0.04160749912261963,
+        "eth_hold": 0.003104090690612793,
+        "sixty_forty": 0.012915079784865436,
+        "momentum": 0.3262798686603797,
+        "ia_partial": 0.02739270205796356
+      },
+      "weights": {
+        "ia": {
+          "BTC-USD": 0.46262,
+          "ETH-USD": 0.05057,
+          "SOL-USD": 0.09575,
+          "XRP-USD": 0.14583,
+          "USDT-USD": 0.24523
+        },
+        "equal_weight": {
+          "BTC-USD": 0.2,
+          "ETH-USD": 0.2,
+          "SOL-USD": 0.2,
+          "XRP-USD": 0.2,
+          "USDT-USD": 0.2
+        },
+        "markowitz": {
+          "BTC-USD": 0.18304,
+          "ETH-USD": 0.0,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.81696,
+          "USDT-USD": 0.0
+        },
+        "risk_parity": {
+          "BTC-USD": 0.22570833585206082,
+          "ETH-USD": 0.1771202156796565,
+          "SOL-USD": 0.135065553716476,
+          "XRP-USD": 0.1621058947518067,
+          "USDT-USD": 0.3
+        },
+        "btc_hold": {
+          "BTC-USD": 1.0,
+          "ETH-USD": 0.0,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.0
+        },
+        "eth_hold": {
+          "BTC-USD": 0.0,
+          "ETH-USD": 1.0,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.0
+        },
+        "sixty_forty": {
+          "BTC-USD": 0.3,
+          "ETH-USD": 0.3,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.4
+        },
+        "momentum": {
+          "BTC-USD": 0.130868657067279,
+          "ETH-USD": 0.12111230028434379,
+          "SOL-USD": 0.11379101059494846,
+          "XRP-USD": 0.6342280320534288,
+          "USDT-USD": 0.0
+        },
+        "ia_partial": {
+          "BTC-USD": 0.503533374144952,
+          "ETH-USD": 0.032709928262182025,
+          "SOL-USD": 0.21448749154441207,
+          "XRP-USD": 0.08529726941562074,
+          "USDT-USD": 0.1639719366328331
+        }
+      },
+      "ai_views": {
+        "BTC-USD": 0.252,
+        "ETH-USD": 0.201,
+        "SOL-USD": 0.28300000000000003,
+        "XRP-USD": 0.61,
+        "USDT-USD": 0.0076
+      },
+      "naive_views": {
+        "BTC-USD": 0.3519972562789917,
+        "ETH-USD": 0.32575559616088867,
+        "SOL-USD": 0.30606353282928467,
+        "XRP-USD": 1.7058823108673096,
+        "USDT-USD": 0.0007609128952026367
+      },
+      "actual_returns": {
+        "BTC-USD": 0.04160749912261963,
+        "ETH-USD": 0.003104090690612793,
+        "SOL-USD": -0.18305951356887817,
+        "XRP-USD": 0.5416905879974365,
+        "USDT-USD": -0.000740349292755127
+      }
+    },
+    {
+      "rebalance_date": "2024-12-26",
+      "next_date": "2025-01-25",
+      "returns": {
+        "ia": 0.10260440806503325,
+        "equal_weight": 0.1781291278208531,
+        "markowitz": 0.33655179363958493,
+        "risk_parity": 0.13795750626229458,
+        "btc_hold": 0.09348678588867188,
+        "eth_hold": -0.004881501197814941,
+        "sixty_forty": 0.027012847829277157,
+        "momentum": 0.41399670117369664,
+        "ia_partial": 0.1342453633043994
+      },
+      "weights": {
+        "ia": {
+          "BTC-USD": 0.9693,
+          "ETH-USD": 0.0,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0307,
+          "USDT-USD": 0.0
+        },
+        "equal_weight": {
+          "BTC-USD": 0.2,
+          "ETH-USD": 0.2,
+          "SOL-USD": 0.2,
+          "XRP-USD": 0.2,
+          "USDT-USD": 0.2
+        },
+        "markowitz": {
+          "BTC-USD": 0.30036,
+          "ETH-USD": 0.0,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.69964,
+          "USDT-USD": 0.0
+        },
+        "risk_parity": {
+          "BTC-USD": 0.23437062337445905,
+          "ETH-USD": 0.1741736430549617,
+          "SOL-USD": 0.1467204380895698,
+          "XRP-USD": 0.1447352954810095,
+          "USDT-USD": 0.29999999999999993
+        },
+        "btc_hold": {
+          "BTC-USD": 1.0,
+          "ETH-USD": 0.0,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.0
+        },
+        "eth_hold": {
+          "BTC-USD": 0.0,
+          "ETH-USD": 1.0,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.0
+        },
+        "sixty_forty": {
+          "BTC-USD": 0.3,
+          "ETH-USD": 0.3,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.4
+        },
+        "momentum": {
+          "BTC-USD": 0.07095386186654545,
+          "ETH-USD": 0.005293450140655868,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.9237526879927986,
+          "USDT-USD": 0.0
+        },
+        "ia_partial": {
+          "BTC-USD": 0.7397811421968934,
+          "ETH-USD": 0.015960875415424933,
+          "SOL-USD": 0.0852360870552903,
+          "XRP-USD": 0.0793181018755586,
+          "USDT-USD": 0.07970379345683284
+        }
+      },
+      "ai_views": {
+        "BTC-USD": 0.135,
+        "ETH-USD": -0.0283,
+        "SOL-USD": -0.0329,
+        "XRP-USD": 0.0649,
+        "USDT-USD": 0.00030000000000000003
+      },
+      "naive_views": {
+        "BTC-USD": 0.04160749912261963,
+        "ETH-USD": 0.003104090690612793,
+        "SOL-USD": -0.18305951356887817,
+        "XRP-USD": 0.5416905879974365,
+        "USDT-USD": -0.000740349292755127
+      },
+      "actual_returns": {
+        "BTC-USD": 0.09348678588867188,
+        "ETH-USD": -0.004881501197814941,
+        "SOL-USD": 0.3605539798736572,
+        "XRP-USD": 0.44162535667419434,
+        "USDT-USD": 0.0011414289474487305
+      }
+    },
+    {
+      "rebalance_date": "2025-01-25",
+      "next_date": "2025-02-24",
+      "returns": {
+        "ia": -0.233456898929595,
+        "equal_weight": -0.2167452511680116,
+        "markowitz": -0.2314043492669942,
+        "risk_parity": -0.17584902205978623,
+        "btc_hold": -0.12596052885055542,
+        "eth_hold": -0.2426350712776184,
+        "sixty_forty": -0.11067691602768617,
+        "momentum": -0.3260491626539351,
+        "ia_partial": -0.19925267068861768
+      },
+      "weights": {
+        "ia": {
+          "BTC-USD": 0.48511,
+          "ETH-USD": 0.0,
+          "SOL-USD": 0.31655,
+          "XRP-USD": 0.11028,
+          "USDT-USD": 0.08807
+        },
+        "equal_weight": {
+          "BTC-USD": 0.2,
+          "ETH-USD": 0.2,
+          "SOL-USD": 0.2,
+          "XRP-USD": 0.2,
+          "USDT-USD": 0.2
+        },
+        "markowitz": {
+          "BTC-USD": 0.25229,
+          "ETH-USD": 0.0,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.74771,
+          "USDT-USD": 0.0
+        },
+        "risk_parity": {
+          "BTC-USD": 0.23993817082162558,
+          "ETH-USD": 0.17333836673965922,
+          "SOL-USD": 0.14878959174845374,
+          "XRP-USD": 0.13793387069026147,
+          "USDT-USD": 0.3
+        },
+        "btc_hold": {
+          "BTC-USD": 1.0,
+          "ETH-USD": 0.0,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.0
+        },
+        "eth_hold": {
+          "BTC-USD": 0.0,
+          "ETH-USD": 1.0,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.0
+        },
+        "sixty_forty": {
+          "BTC-USD": 0.3,
+          "ETH-USD": 0.3,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.4
+        },
+        "momentum": {
+          "BTC-USD": 0.10437682474174115,
+          "ETH-USD": 0.0,
+          "SOL-USD": 0.4025539995783529,
+          "XRP-USD": 0.49306917567990594,
+          "USDT-USD": 0.0
+        },
+        "ia_partial": {
+          "BTC-USD": 0.5989373801869562,
+          "ETH-USD": 0.006997307114002011,
+          "SOL-USD": 0.20936533021253712,
+          "XRP-USD": 0.10551605489814916,
+          "USDT-USD": 0.07918892758835552
+        }
+      },
+      "ai_views": {
+        "BTC-USD": 0.209,
+        "ETH-USD": -0.012999999999999998,
+        "SOL-USD": 0.343,
+        "XRP-USD": 0.284,
+        "USDT-USD": 0.0026000000000000003
+      },
+      "naive_views": {
+        "BTC-USD": 0.09348678588867188,
+        "ETH-USD": -0.004881501197814941,
+        "SOL-USD": 0.3605539798736572,
+        "XRP-USD": 0.44162535667419434,
+        "USDT-USD": 0.0011414289474487305
+      },
+      "actual_returns": {
+        "BTC-USD": -0.12596052885055542,
+        "ETH-USD": -0.2426350712776184,
+        "SOL-USD": -0.44694048166275024,
+        "XRP-USD": -0.2669562101364136,
+        "USDT-USD": -0.00010001659393310547
+      }
+    },
+    {
+      "rebalance_date": "2025-02-24",
+      "next_date": "2025-03-26",
+      "returns": {
+        "ia": -0.062781390626691,
+        "equal_weight": -0.05050125686657606,
+        "markowitz": -0.004791948195476519,
+        "risk_parity": -0.04895310755425554,
+        "btc_hold": -0.05072164535522461,
+        "eth_hold": -0.20051562786102295,
+        "sixty_forty": -0.07543227542228888,
+        "momentum": -0.002779939651489258,
+        "ia_partial": -0.04940054748073414
+      },
+      "weights": {
+        "ia": {
+          "BTC-USD": 0.51141,
+          "ETH-USD": 0.16999,
+          "SOL-USD": 0.07339,
+          "XRP-USD": 0.01191,
+          "USDT-USD": 0.2333
+        },
+        "equal_weight": {
+          "BTC-USD": 0.2,
+          "ETH-USD": 0.2,
+          "SOL-USD": 0.2,
+          "XRP-USD": 0.2,
+          "USDT-USD": 0.2
+        },
+        "markowitz": {
+          "BTC-USD": 0.43401,
+          "ETH-USD": 0.0,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.56599,
+          "USDT-USD": 0.0
+        },
+        "risk_parity": {
+          "BTC-USD": 0.2632815309092573,
+          "ETH-USD": 0.17407428832689847,
+          "SOL-USD": 0.13973313605083024,
+          "XRP-USD": 0.1229110447130139,
+          "USDT-USD": 0.3
+        },
+        "btc_hold": {
+          "BTC-USD": 1.0,
+          "ETH-USD": 0.0,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.0
+        },
+        "eth_hold": {
+          "BTC-USD": 0.0,
+          "ETH-USD": 1.0,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.0
+        },
+        "sixty_forty": {
+          "BTC-USD": 0.3,
+          "ETH-USD": 0.3,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.4
+        },
+        "momentum": {
+          "BTC-USD": 0.0,
+          "ETH-USD": 0.0,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 1.0
+        },
+        "ia_partial": {
+          "BTC-USD": 0.5824340180664528,
+          "ETH-USD": 0.08830258770885024,
+          "SOL-USD": 0.10896397263180177,
+          "XRP-USD": 0.054230158394386406,
+          "USDT-USD": 0.1660692631985088
+        }
+      },
+      "ai_views": {
+        "BTC-USD": 0.227,
+        "ETH-USD": 0.273,
+        "SOL-USD": 0.27799999999999997,
+        "XRP-USD": 0.177,
+        "USDT-USD": 0.008
+      },
+      "naive_views": {
+        "BTC-USD": -0.12596052885055542,
+        "ETH-USD": -0.2426350712776184,
+        "SOL-USD": -0.44694048166275024,
+        "XRP-USD": -0.2669562101364136,
+        "USDT-USD": -0.00010001659393310547
+      },
+      "actual_returns": {
+        "BTC-USD": -0.05072164535522461,
+        "ETH-USD": -0.20051562786102295,
+        "SOL-USD": -0.03152108192443848,
+        "XRP-USD": 0.03120744228363037,
+        "USDT-USD": 0.0002200603485107422
+      }
+    },
+    {
+      "rebalance_date": "2025-03-26",
+      "next_date": "2025-04-25",
+      "returns": {
+        "ia": 0.07865524281643588,
+        "equal_weight": 0.0007444418929664512,
+        "markowitz": -0.07283413785249676,
+        "risk_parity": 0.008894052164639777,
+        "btc_hold": 0.08893775939941406,
+        "eth_hold": -0.11192727088928223,
+        "sixty_forty": -0.006766777812303716,
+        "momentum": -0.07459274816513062,
+        "ia_partial": 0.0645413502789192
+      },
+      "weights": {
+        "ia": {
+          "BTC-USD": 0.7917,
+          "ETH-USD": 0.0,
+          "SOL-USD": 0.09212,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.11619
+        },
+        "equal_weight": {
+          "BTC-USD": 0.2,
+          "ETH-USD": 0.2,
+          "SOL-USD": 0.2,
+          "XRP-USD": 0.2,
+          "USDT-USD": 0.2
+        },
+        "markowitz": {
+          "BTC-USD": 0.0,
+          "ETH-USD": 0.0,
+          "SOL-USD": 0.0,
+          "XRP-USD": 1.0,
+          "USDT-USD": 0.0
+        },
+        "risk_parity": {
+          "BTC-USD": 0.2715669613749836,
+          "ETH-USD": 0.1818172267801222,
+          "SOL-USD": 0.13368274883315154,
+          "XRP-USD": 0.11293306301174254,
+          "USDT-USD": 0.3
+        },
+        "btc_hold": {
+          "BTC-USD": 1.0,
+          "ETH-USD": 0.0,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.0
+        },
+        "eth_hold": {
+          "BTC-USD": 0.0,
+          "ETH-USD": 1.0,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.0
+        },
+        "sixty_forty": {
+          "BTC-USD": 0.3,
+          "ETH-USD": 0.3,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.4
+        },
+        "momentum": {
+          "BTC-USD": 0.0,
+          "ETH-USD": 0.0,
+          "SOL-USD": 0.0,
+          "XRP-USD": 1.0,
+          "USDT-USD": 0.0
+        },
+        "ia_partial": {
+          "BTC-USD": 0.6865256802715042,
+          "ETH-USD": 0.037115199227717735,
+          "SOL-USD": 0.10154064308056002,
+          "XRP-USD": 0.029400539386452026,
+          "USDT-USD": 0.14542293803376605
+        }
+      },
+      "ai_views": {
+        "BTC-USD": 0.165,
+        "ETH-USD": 0.018,
+        "SOL-USD": 0.20600000000000002,
+        "XRP-USD": 0.07,
+        "USDT-USD": 0.0036999999999999997
+      },
+      "naive_views": {
+        "BTC-USD": -0.05072164535522461,
+        "ETH-USD": -0.20051562786102295,
+        "SOL-USD": -0.03152108192443848,
+        "XRP-USD": 0.03120744228363037,
+        "USDT-USD": 0.0002200603485107422
+      },
+      "actual_returns": {
+        "BTC-USD": 0.08893775939941406,
+        "ETH-USD": -0.11192727088928223,
+        "SOL-USD": 0.09815061092376709,
+        "XRP-USD": -0.07159274816513062,
+        "USDT-USD": 0.0006299018859863281
+      }
+    },
+    {
+      "rebalance_date": "2025-04-25",
+      "next_date": "2025-05-25",
+      "returns": {
+        "ia": 0.15225492998421106,
+        "equal_weight": 0.16385526520012672,
+        "markowitz": 0.07358336448669434,
+        "risk_parity": 0.1468802938270729,
+        "btc_hold": 0.1517932415008545,
+        "eth_hold": 0.42957520484924316,
+        "sixty_forty": 0.17417524189952233,
+        "momentum": 0.15584247478702576,
+        "ia_partial": 0.14550079370287478
+      },
+      "weights": {
+        "ia": {
+          "BTC-USD": 0.87178,
+          "ETH-USD": 0.0,
+          "SOL-USD": 0.12245,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.00577
+        },
+        "equal_weight": {
+          "BTC-USD": 0.2,
+          "ETH-USD": 0.2,
+          "SOL-USD": 0.2,
+          "XRP-USD": 0.2,
+          "USDT-USD": 0.2
+        },
+        "markowitz": {
+          "BTC-USD": 0.0,
+          "ETH-USD": 0.0,
+          "SOL-USD": 0.0,
+          "XRP-USD": 1.0,
+          "USDT-USD": 0.0
+        },
+        "risk_parity": {
+          "BTC-USD": 0.2765172575013108,
+          "ETH-USD": 0.17310045882778227,
+          "SOL-USD": 0.13433411042649246,
+          "XRP-USD": 0.11604817324441455,
+          "USDT-USD": 0.3
+        },
+        "btc_hold": {
+          "BTC-USD": 1.0,
+          "ETH-USD": 0.0,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.0
+        },
+        "eth_hold": {
+          "BTC-USD": 0.0,
+          "ETH-USD": 1.0,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.0
+        },
+        "sixty_forty": {
+          "BTC-USD": 0.3,
+          "ETH-USD": 0.3,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.4
+        },
+        "momentum": {
+          "BTC-USD": 0.4753783425756542,
+          "ETH-USD": 0.0,
+          "SOL-USD": 0.5246216574243459,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.0
+        },
+        "ia_partial": {
+          "BTC-USD": 0.7869138088612675,
+          "ETH-USD": 0.015476653512613356,
+          "SOL-USD": 0.11358245725349014,
+          "XRP-USD": 0.012816532760011497,
+          "USDT-USD": 0.07121054761261753
+        }
+      },
+      "ai_views": {
+        "BTC-USD": 0.183,
+        "ETH-USD": -0.093,
+        "SOL-USD": 0.25,
+        "XRP-USD": -0.038,
+        "USDT-USD": 0.0010999999999999998
+      },
+      "naive_views": {
+        "BTC-USD": 0.08893775939941406,
+        "ETH-USD": -0.11192727088928223,
+        "SOL-USD": 0.09815061092376709,
+        "XRP-USD": -0.07159274816513062,
+        "USDT-USD": 0.0006299018859863281
+      },
+      "actual_returns": {
+        "BTC-USD": 0.1517932415008545,
+        "ETH-USD": 0.42957520484924316,
+        "SOL-USD": 0.16523003578186035,
+        "XRP-USD": 0.07358336448669434,
+        "USDT-USD": -0.0003497600555419922
+      }
+    },
+    {
+      "rebalance_date": "2025-05-25",
+      "next_date": "2025-06-24",
+      "returns": {
+        "ia": -0.03086227138391018,
+        "equal_weight": -0.060439848444540985,
+        "markowitz": -0.057807778519921305,
+        "risk_parity": -0.044354321868122076,
+        "btc_hold": -0.02679884433746338,
+        "eth_hold": -0.04028266668319702,
+        "sixty_forty": -0.02027210970748829,
+        "momentum": -0.06790153236436082,
+        "ia_partial": -0.036576417891007476
+      },
+      "weights": {
+        "ia": {
+          "BTC-USD": 0.75349,
+          "ETH-USD": 0.24651,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.0
+        },
+        "equal_weight": {
+          "BTC-USD": 0.2,
+          "ETH-USD": 0.2,
+          "SOL-USD": 0.2,
+          "XRP-USD": 0.2,
+          "USDT-USD": 0.2
+        },
+        "markowitz": {
+          "BTC-USD": 0.20131,
+          "ETH-USD": 0.0,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.79869,
+          "USDT-USD": 0.0
+        },
+        "risk_parity": {
+          "BTC-USD": 0.29225988057109487,
+          "ETH-USD": 0.1577419246840758,
+          "SOL-USD": 0.13164700450035594,
+          "XRP-USD": 0.11835119024447333,
+          "USDT-USD": 0.3
+        },
+        "btc_hold": {
+          "BTC-USD": 1.0,
+          "ETH-USD": 0.0,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.0
+        },
+        "eth_hold": {
+          "BTC-USD": 0.0,
+          "ETH-USD": 1.0,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.0
+        },
+        "sixty_forty": {
+          "BTC-USD": 0.3,
+          "ETH-USD": 0.3,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.4
+        },
+        "momentum": {
+          "BTC-USD": 0.18507266666124045,
+          "ETH-USD": 0.5237560507102716,
+          "SOL-USD": 0.20145536805411018,
+          "XRP-USD": 0.08971591457437766,
+          "USDT-USD": 0.0
+        },
+        "ia_partial": {
+          "BTC-USD": 0.7722661422071716,
+          "ETH-USD": 0.13290999554630306,
+          "SOL-USD": 0.05775518000730308,
+          "XRP-USD": 0.006004465257238384,
+          "USDT-USD": 0.03106421698198388
+        }
+      },
+      "ai_views": {
+        "BTC-USD": 0.174,
+        "ETH-USD": 0.261,
+        "SOL-USD": 0.145,
+        "XRP-USD": 0.048,
+        "USDT-USD": 0.0002
+      },
+      "naive_views": {
+        "BTC-USD": 0.1517932415008545,
+        "ETH-USD": 0.42957520484924316,
+        "SOL-USD": 0.16523003578186035,
+        "XRP-USD": 0.07358336448669434,
+        "USDT-USD": -0.0003497600555419922
+      },
+      "actual_returns": {
+        "BTC-USD": -0.02679884433746338,
+        "ETH-USD": -0.04028266668319702,
+        "SOL-USD": -0.16968250274658203,
+        "XRP-USD": -0.06486743688583374,
+        "USDT-USD": 0.00012004375457763672
+      }
+    },
+    {
+      "rebalance_date": "2025-06-24",
+      "next_date": "2025-07-24",
+      "returns": {
+        "ia": 0.09985256778839235,
+        "equal_weight": 0.26374477042225963,
+        "markowitz": 0.10703526881512898,
+        "risk_parity": 0.20019635226203925,
+        "btc_hold": 0.11555099487304688,
+        "eth_hold": 0.513994574546814,
+        "sixty_forty": 0.18883092764955256,
+        "momentum": -0.0030200271606445313,
+        "ia_partial": 0.1366638964531287
+      },
+      "weights": {
+        "ia": {
+          "BTC-USD": 0.85012,
+          "ETH-USD": 0.0,
+          "SOL-USD": 0.0093,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.14058
+        },
+        "equal_weight": {
+          "BTC-USD": 0.2,
+          "ETH-USD": 0.2,
+          "SOL-USD": 0.2,
+          "XRP-USD": 0.2,
+          "USDT-USD": 0.2
+        },
+        "markowitz": {
+          "BTC-USD": 0.94688,
+          "ETH-USD": 0.0,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.05312
+        },
+        "risk_parity": {
+          "BTC-USD": 0.29378700696611204,
+          "ETH-USD": 0.15459773449800604,
+          "SOL-USD": 0.12523524510990808,
+          "XRP-USD": 0.12638001342597383,
+          "USDT-USD": 0.3
+        },
+        "btc_hold": {
+          "BTC-USD": 1.0,
+          "ETH-USD": 0.0,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.0
+        },
+        "eth_hold": {
+          "BTC-USD": 0.0,
+          "ETH-USD": 1.0,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.0
+        },
+        "sixty_forty": {
+          "BTC-USD": 0.3,
+          "ETH-USD": 0.3,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.4
+        },
+        "momentum": {
+          "BTC-USD": 0.0,
+          "ETH-USD": 0.0,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 1.0
+        },
+        "ia_partial": {
+          "BTC-USD": 0.814973922954902,
+          "ETH-USD": 0.06617593929750167,
+          "SOL-USD": 0.029529076985331276,
+          "XRP-USD": 0.002913041346146391,
+          "USDT-USD": 0.08640801941611867
+        }
+      },
+      "ai_views": {
+        "BTC-USD": 0.13,
+        "ETH-USD": 0.06799999999999999,
+        "SOL-USD": 0.182,
+        "XRP-USD": 0.072,
+        "USDT-USD": 0.0036999999999999997
+      },
+      "naive_views": {
+        "BTC-USD": -0.02679884433746338,
+        "ETH-USD": -0.04028266668319702,
+        "SOL-USD": -0.16968250274658203,
+        "XRP-USD": -0.06486743688583374,
+        "USDT-USD": 0.00012004375457763672
+      },
+      "actual_returns": {
+        "BTC-USD": 0.11555099487304688,
+        "ETH-USD": 0.513994574546814,
+        "SOL-USD": 0.25322091579437256,
+        "XRP-USD": 0.43634116649627686,
+        "USDT-USD": -2.002716064453125e-05
+      }
+    },
+    {
+      "rebalance_date": "2025-07-24",
+      "next_date": "2025-08-23",
+      "returns": {
+        "ia": 0.04538250940255642,
+        "equal_weight": 0.0696388829527519,
+        "markowitz": -0.0246739919629107,
+        "risk_parity": 0.04566376850150086,
+        "btc_hold": -0.024530351161956787,
+        "eth_hold": 0.2890416383743286,
+        "sixty_forty": 0.07876740424452976,
+        "momentum": 0.119624676821186,
+        "ia_partial": 0.027555279225921242
+      },
+      "weights": {
+        "ia": {
+          "BTC-USD": 0.77489,
+          "ETH-USD": 0.22511,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.0
+        },
+        "equal_weight": {
+          "BTC-USD": 0.2,
+          "ETH-USD": 0.2,
+          "SOL-USD": 0.2,
+          "XRP-USD": 0.2,
+          "USDT-USD": 0.2
+        },
+        "markowitz": {
+          "BTC-USD": 1.0,
+          "ETH-USD": 0.0,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.0
+        },
+        "risk_parity": {
+          "BTC-USD": 0.3004118957261992,
+          "ETH-USD": 0.14842470239521824,
+          "SOL-USD": 0.12474835017892959,
+          "XRP-USD": 0.12641505169965292,
+          "USDT-USD": 0.3
+        },
+        "btc_hold": {
+          "BTC-USD": 1.0,
+          "ETH-USD": 0.0,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.0
+        },
+        "eth_hold": {
+          "BTC-USD": 0.0,
+          "ETH-USD": 1.0,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.0
+        },
+        "sixty_forty": {
+          "BTC-USD": 0.3,
+          "ETH-USD": 0.3,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.4
+        },
+        "momentum": {
+          "BTC-USD": 0.08759785050386892,
+          "ETH-USD": 0.38965324314532485,
+          "SOL-USD": 0.191963798758969,
+          "XRP-USD": 0.3307851075918372,
+          "USDT-USD": 0.0
+        },
+        "ia_partial": {
+          "BTC-USD": 0.7872688636939139,
+          "ETH-USD": 0.1566165737024125,
+          "SOL-USD": 0.01627470322066488,
+          "XRP-USD": 0.0018400932311254795,
+          "USDT-USD": 0.03799976615188323
+        }
+      },
+      "ai_views": {
+        "BTC-USD": 0.16799999999999998,
+        "ETH-USD": 0.262,
+        "SOL-USD": 0.198,
+        "XRP-USD": 0.177,
+        "USDT-USD": 0.0002
+      },
+      "naive_views": {
+        "BTC-USD": 0.11555099487304688,
+        "ETH-USD": 0.513994574546814,
+        "SOL-USD": 0.25322091579437256,
+        "XRP-USD": 0.43634116649627686,
+        "USDT-USD": -2.002716064453125e-05
+      },
+      "actual_returns": {
+        "BTC-USD": -0.024530351161956787,
+        "ETH-USD": 0.2890416383743286,
+        "SOL-USD": 0.11631214618682861,
+        "XRP-USD": -0.030776023864746094,
+        "USDT-USD": -0.000849604606628418
+      }
+    },
+    {
+      "rebalance_date": "2025-08-23",
+      "next_date": "2025-09-22",
+      "returns": {
+        "ia": -0.056126815695424034,
+        "equal_weight": -0.025956570198770814,
+        "markowitz": -0.12423721837997437,
+        "risk_parity": -0.022532819319907013,
+        "btc_hold": -0.0241432785987854,
+        "eth_hold": -0.12123721837997437,
+        "sixty_forty": -0.043369143611420295,
+        "momentum": -0.06470753793150595,
+        "ia_partial": -0.048390209726220816
+      },
+      "weights": {
+        "ia": {
+          "BTC-USD": 0.56079,
+          "ETH-USD": 0.34806,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.09115
+        },
+        "equal_weight": {
+          "BTC-USD": 0.2,
+          "ETH-USD": 0.2,
+          "SOL-USD": 0.2,
+          "XRP-USD": 0.2,
+          "USDT-USD": 0.2
+        },
+        "markowitz": {
+          "BTC-USD": 0.0,
+          "ETH-USD": 1.0,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.0
+        },
+        "risk_parity": {
+          "BTC-USD": 0.3054033710502294,
+          "ETH-USD": 0.14117182835151912,
+          "SOL-USD": 0.12567454941612344,
+          "XRP-USD": 0.127750251182128,
+          "USDT-USD": 0.3
+        },
+        "btc_hold": {
+          "BTC-USD": 1.0,
+          "ETH-USD": 0.0,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.0
+        },
+        "eth_hold": {
+          "BTC-USD": 0.0,
+          "ETH-USD": 1.0,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.0
+        },
+        "sixty_forty": {
+          "BTC-USD": 0.3,
+          "ETH-USD": 0.3,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.4
+        },
+        "momentum": {
+          "BTC-USD": 0.0,
+          "ETH-USD": 0.713060169617634,
+          "SOL-USD": 0.2869398303823661,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.0
+        },
+        "ia_partial": {
+          "BTC-USD": 0.654001831602832,
+          "ETH-USD": 0.2722460891505539,
+          "SOL-USD": 0.00883846202182669,
+          "XRP-USD": 0.0008676447614084309,
+          "USDT-USD": 0.06404597246337898
+        }
+      },
+      "ai_views": {
+        "BTC-USD": 0.11699999999999999,
+        "ETH-USD": 0.23900000000000002,
+        "SOL-USD": 0.144,
+        "XRP-USD": 0.051000000000000004,
+        "USDT-USD": 0.00205
+      },
+      "naive_views": {
+        "BTC-USD": -0.024530351161956787,
+        "ETH-USD": 0.2890416383743286,
+        "SOL-USD": 0.11631214618682861,
+        "XRP-USD": -0.030776023864746094,
+        "USDT-USD": -0.000849604606628418
+      },
+      "actual_returns": {
+        "BTC-USD": -0.0241432785987854,
+        "ETH-USD": -0.12123721837997437,
+        "SOL-USD": 0.07955324649810791,
+        "XRP-USD": -0.06426107883453369,
+        "USDT-USD": 0.0010504722595214844
+      }
+    },
+    {
+      "rebalance_date": "2025-09-22",
+      "next_date": "2025-10-22",
+      "returns": {
+        "ia": -0.03863871201267834,
+        "equal_weight": -0.09869858113105624,
+        "markowitz": -0.09372201726187707,
+        "risk_parity": -0.07228988087433594,
+        "btc_hold": -0.04512655735015869,
+        "eth_hold": -0.09372293949127197,
+        "sixty_forty": -0.041932130571423476,
+        "momentum": -0.18469203908586854,
+        "ia_partial": -0.04713741538763997
+      },
+      "weights": {
+        "ia": {
+          "BTC-USD": 0.83281,
+          "ETH-USD": 0.0,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.16719
+        },
+        "equal_weight": {
+          "BTC-USD": 0.2,
+          "ETH-USD": 0.2,
+          "SOL-USD": 0.2,
+          "XRP-USD": 0.2,
+          "USDT-USD": 0.2
+        },
+        "markowitz": {
+          "BTC-USD": 0.0,
+          "ETH-USD": 0.99999,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.0
+        },
+        "risk_parity": {
+          "BTC-USD": 0.31801789914248346,
+          "ETH-USD": 0.11718728867554047,
+          "SOL-USD": 0.12096483579959989,
+          "XRP-USD": 0.1438299763823762,
+          "USDT-USD": 0.3
+        },
+        "btc_hold": {
+          "BTC-USD": 1.0,
+          "ETH-USD": 0.0,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.0
+        },
+        "eth_hold": {
+          "BTC-USD": 0.0,
+          "ETH-USD": 1.0,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.0
+        },
+        "sixty_forty": {
+          "BTC-USD": 0.3,
+          "ETH-USD": 0.3,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.4
+        },
+        "momentum": {
+          "BTC-USD": 0.0,
+          "ETH-USD": 0.0,
+          "SOL-USD": 1.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.0
+        },
+        "ia_partial": {
+          "BTC-USD": 0.7516291045945529,
+          "ETH-USD": 0.12566187100393444,
+          "SOL-USD": 0.005011768301480723,
+          "XRP-USD": 0.0004264487639392699,
+          "USDT-USD": 0.1172708073360927
+        }
+      },
+      "ai_views": {
+        "BTC-USD": 0.15195,
+        "ETH-USD": -0.13568,
+        "SOL-USD": 0.22418,
+        "XRP-USD": -0.07515,
+        "USDT-USD": 0.00208
+      },
+      "naive_views": {
+        "BTC-USD": -0.0241432785987854,
+        "ETH-USD": -0.12123721837997437,
+        "SOL-USD": 0.07955324649810791,
+        "XRP-USD": -0.06426107883453369,
+        "USDT-USD": 0.0010504722595214844
+      },
+      "actual_returns": {
+        "BTC-USD": -0.04512655735015869,
+        "ETH-USD": -0.09372293949127197,
+        "SOL-USD": -0.18268448114395142,
+        "XRP-USD": -0.171036958694458,
+        "USDT-USD": -0.0005096793174743652
+      }
+    },
+    {
+      "rebalance_date": "2025-10-22",
+      "next_date": "2025-11-21",
+      "returns": {
+        "ia": -0.14664141715105508,
+        "equal_weight": -0.18874319879985038,
+        "markowitz": -0.27320241928100586,
+        "risk_parity": -0.15791038667894636,
+        "btc_hold": -0.20859479904174805,
+        "eth_hold": -0.27320241928100586,
+        "sixty_forty": -0.14491894450539494,
+        "momentum": -0.003819981098175049,
+        "ia_partial": -0.16893877691863277
+      },
+      "weights": {
+        "ia": {
+          "BTC-USD": 0.7,
+          "ETH-USD": 0.0,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.3
+        },
+        "equal_weight": {
+          "BTC-USD": 0.2,
+          "ETH-USD": 0.2,
+          "SOL-USD": 0.2,
+          "XRP-USD": 0.2,
+          "USDT-USD": 0.2
+        },
+        "markowitz": {
+          "BTC-USD": 0.0,
+          "ETH-USD": 1.0,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.0
+        },
+        "risk_parity": {
+          "BTC-USD": 0.33160571022188107,
+          "ETH-USD": 0.11646762154012877,
+          "SOL-USD": 0.11320046675714901,
+          "XRP-USD": 0.1387262014808412,
+          "USDT-USD": 0.3
+        },
+        "btc_hold": {
+          "BTC-USD": 1.0,
+          "ETH-USD": 0.0,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.0
+        },
+        "eth_hold": {
+          "BTC-USD": 0.0,
+          "ETH-USD": 1.0,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.0
+        },
+        "sixty_forty": {
+          "BTC-USD": 0.3,
+          "ETH-USD": 0.3,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.4
+        },
+        "momentum": {
+          "BTC-USD": 0.0,
+          "ETH-USD": 0.0,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 1.0
+        },
+        "ia_partial": {
+          "BTC-USD": 0.7264522632834052,
+          "ETH-USD": 0.0597344705017053,
+          "SOL-USD": 0.002148529096277968,
+          "XRP-USD": 0.00018542254494545316,
+          "USDT-USD": 0.21147931457366612
+        }
+      },
+      "ai_views": {
+        "BTC-USD": 0.14550000000000002,
+        "ETH-USD": 0.1342,
+        "SOL-USD": 0.12079999999999999,
+        "XRP-USD": 0.1149,
+        "USDT-USD": 0.0057
+      },
+      "naive_views": {
+        "BTC-USD": -0.04512655735015869,
+        "ETH-USD": -0.09372293949127197,
+        "SOL-USD": -0.18268448114395142,
+        "XRP-USD": -0.171036958694458,
+        "USDT-USD": -0.0005096793174743652
+      },
+      "actual_returns": {
+        "BTC-USD": -0.20859479904174805,
+        "ETH-USD": -0.27320241928100586,
+        "SOL-USD": -0.2855874300003052,
+        "XRP-USD": -0.17499053478240967,
+        "USDT-USD": -0.0008199810981750488
+      }
+    },
+    {
+      "rebalance_date": "2025-11-21",
+      "next_date": "2025-12-21",
+      "returns": {
+        "ia": 0.028991464181466416,
+        "equal_weight": 0.018251839173274484,
+        "markowitz": 0.08538782596588135,
+        "risk_parity": 0.020074655916196227,
+        "btc_hold": 0.04145956039428711,
+        "eth_hold": 0.08538782596588135,
+        "sixty_forty": 0.0380162031883117,
+        "momentum": 0.00041031837463378906,
+        "ia_partial": 0.0310884590194068
+      },
+      "weights": {
+        "ia": {
+          "BTC-USD": 0.7,
+          "ETH-USD": 0.0,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.3
+        },
+        "equal_weight": {
+          "BTC-USD": 0.2,
+          "ETH-USD": 0.2,
+          "SOL-USD": 0.2,
+          "XRP-USD": 0.2,
+          "USDT-USD": 0.2
+        },
+        "markowitz": {
+          "BTC-USD": 0.0,
+          "ETH-USD": 1.0,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.0
+        },
+        "risk_parity": {
+          "BTC-USD": 0.3246598309106943,
+          "ETH-USD": 0.12813092471942064,
+          "SOL-USD": 0.11083094072539801,
+          "XRP-USD": 0.13637830364448714,
+          "USDT-USD": 0.3
+        },
+        "btc_hold": {
+          "BTC-USD": 1.0,
+          "ETH-USD": 0.0,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.0
+        },
+        "eth_hold": {
+          "BTC-USD": 0.0,
+          "ETH-USD": 1.0,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.0
+        },
+        "sixty_forty": {
+          "BTC-USD": 0.3,
+          "ETH-USD": 0.3,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.4
+        },
+        "momentum": {
+          "BTC-USD": 0.0,
+          "ETH-USD": 0.0,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 1.0
+        },
+        "ia_partial": {
+          "BTC-USD": 0.6957834570524446,
+          "ETH-USD": 0.026111794677096293,
+          "SOL-USD": 0.0009231846133388563,
+          "XRP-USD": 9.200675196541643e-05,
+          "USDT-USD": 0.27708955690515485
+        }
+      },
+      "ai_views": {
+        "BTC-USD": 0.197,
+        "ETH-USD": 0.19,
+        "SOL-USD": 0.2,
+        "XRP-USD": 0.12,
+        "USDT-USD": 0.0085
+      },
+      "naive_views": {
+        "BTC-USD": -0.20859479904174805,
+        "ETH-USD": -0.27320241928100586,
+        "SOL-USD": -0.2855874300003052,
+        "XRP-USD": -0.17499053478240967,
+        "USDT-USD": -0.0008199810981750488
+      },
+      "actual_returns": {
+        "BTC-USD": 0.04145956039428711,
+        "ETH-USD": 0.08538782596588135,
+        "SOL-USD": -0.020593702793121338,
+        "XRP-USD": -0.014659881591796875,
+        "USDT-USD": 0.00041031837463378906
+      }
+    },
+    {
+      "rebalance_date": "2025-12-21",
+      "next_date": "2026-01-20",
+      "returns": {
+        "ia": -0.0021206431891111787,
+        "equal_weight": -0.008620086454313577,
+        "markowitz": -0.02069944143295288,
+        "risk_parity": -0.006380374123437179,
+        "btc_hold": -0.0026077628135681152,
+        "eth_hold": -0.02069944143295288,
+        "sixty_forty": -0.00739596820292877,
+        "momentum": -0.017786248706816058,
+        "ia_partial": -0.0024177980658366743
+      },
+      "weights": {
+        "ia": {
+          "BTC-USD": 0.7,
+          "ETH-USD": 0.0,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.3
+        },
+        "equal_weight": {
+          "BTC-USD": 0.2,
+          "ETH-USD": 0.2,
+          "SOL-USD": 0.2,
+          "XRP-USD": 0.2,
+          "USDT-USD": 0.2
+        },
+        "markowitz": {
+          "BTC-USD": 0.0,
+          "ETH-USD": 1.0,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.0
+        },
+        "risk_parity": {
+          "BTC-USD": 0.31745866455442096,
+          "ETH-USD": 0.13232086468049248,
+          "SOL-USD": 0.11448662471298697,
+          "XRP-USD": 0.1357338460520995,
+          "USDT-USD": 0.3
+        },
+        "btc_hold": {
+          "BTC-USD": 1.0,
+          "ETH-USD": 0.0,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.0
+        },
+        "eth_hold": {
+          "BTC-USD": 0.0,
+          "ETH-USD": 1.0,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.0
+        },
+        "sixty_forty": {
+          "BTC-USD": 0.3,
+          "ETH-USD": 0.3,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.4
+        },
+        "momentum": {
+          "BTC-USD": 0.32684599646828744,
+          "ETH-USD": 0.6731540035317126,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.0
+        },
+        "ia_partial": {
+          "BTC-USD": 0.7013632309723312,
+          "ETH-USD": 0.013742364719112853,
+          "SOL-USD": 0.0004384209025199343,
+          "XRP-USD": 4.395878368491303e-05,
+          "USDT-USD": 0.28441202462235105
+        }
+      },
+      "ai_views": {
+        "BTC-USD": 0.128,
+        "ETH-USD": 0.177,
+        "SOL-USD": 0.011000000000000001,
+        "XRP-USD": 0.026999999999999996,
+        "USDT-USD": 0.004200000000000001
+      },
+      "naive_views": {
+        "BTC-USD": 0.04145956039428711,
+        "ETH-USD": 0.08538782596588135,
+        "SOL-USD": -0.020593702793121338,
+        "XRP-USD": -0.014659881591796875,
+        "USDT-USD": 0.00041031837463378906
+      },
+      "actual_returns": {
+        "BTC-USD": -0.0026077628135681152,
+        "ETH-USD": -0.02069944143295288,
+        "SOL-USD": -0.0018249154090881348,
+        "XRP-USD": -0.01680278778076172,
+        "USDT-USD": -0.0009002685546875
+      }
+    },
+    {
+      "rebalance_date": "2026-01-20",
+      "next_date": "2026-02-19",
+      "returns": {
+        "ia": -0.2431774485056666,
+        "equal_weight": -0.23568923498986455,
+        "markowitz": -0.17236218142509457,
+        "risk_parity": -0.19601880050755321,
+        "btc_hold": -0.2422763705253601,
+        "eth_hold": -0.3370205760002136,
+        "sixty_forty": -0.17349281479587889,
+        "momentum": -0.0022290735244750977,
+        "ia_partial": -0.2087725225832779
+      },
+      "weights": {
+        "ia": {
+          "BTC-USD": 1.0,
+          "ETH-USD": 0.0,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.0
+        },
+        "equal_weight": {
+          "BTC-USD": 0.2,
+          "ETH-USD": 0.2,
+          "SOL-USD": 0.2,
+          "XRP-USD": 0.2,
+          "USDT-USD": 0.2
+        },
+        "markowitz": {
+          "BTC-USD": 0.7,
+          "ETH-USD": 0.0,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.3
+        },
+        "risk_parity": {
+          "BTC-USD": 0.30737994610058966,
+          "ETH-USD": 0.1340101038427712,
+          "SOL-USD": 0.11814126284077912,
+          "XRP-USD": 0.14046868721585995,
+          "USDT-USD": 0.3
+        },
+        "btc_hold": {
+          "BTC-USD": 1.0,
+          "ETH-USD": 0.0,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.0
+        },
+        "eth_hold": {
+          "BTC-USD": 0.0,
+          "ETH-USD": 1.0,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.0
+        },
+        "sixty_forty": {
+          "BTC-USD": 0.3,
+          "ETH-USD": 0.3,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.4
+        },
+        "momentum": {
+          "BTC-USD": 0.0,
+          "ETH-USD": 0.0,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 1.0
+        },
+        "ia_partial": {
+          "BTC-USD": 0.8505984017898682,
+          "ETH-USD": 0.006744945218112225,
+          "SOL-USD": 0.0002193304507161543,
+          "XRP-USD": 2.1661436791926204e-05,
+          "USDT-USD": 0.14241566110451154
+        }
+      },
+      "ai_views": {
+        "BTC-USD": 0.17351,
+        "ETH-USD": 0.11943000000000001,
+        "SOL-USD": 0.17052,
+        "XRP-USD": 0.05543,
+        "USDT-USD": -0.0002
+      },
+      "naive_views": {
+        "BTC-USD": -0.0026077628135681152,
+        "ETH-USD": -0.02069944143295288,
+        "SOL-USD": -0.0018249154090881348,
+        "XRP-USD": -0.01680278778076172,
+        "USDT-USD": -0.0009002685546875
+      },
+      "actual_returns": {
+        "BTC-USD": -0.2422763705253601,
+        "ETH-USD": -0.3370205760002136,
+        "SOL-USD": -0.344197154045105,
+        "XRP-USD": -0.25566136837005615,
+        "USDT-USD": 0.0007709264755249023
+      }
+    },
+    {
+      "rebalance_date": "2026-02-19",
+      "next_date": "2026-03-21",
+      "returns": {
+        "ia": 0.027981776377449034,
+        "equal_weight": 0.03203701507141787,
+        "markowitz": 0.019893651459550105,
+        "risk_parity": 0.0267451843731669,
+        "btc_hold": 0.028571367263793945,
+        "eth_hold": 0.06966888904571533,
+        "sixty_forty": 0.02932313172814536,
+        "momentum": 0.0002601146697998047,
+        "ia_partial": 0.025624569494455223
+      },
+      "weights": {
+        "ia": {
+          "BTC-USD": 0.98117,
+          "ETH-USD": 0.0,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.01883
+        },
+        "equal_weight": {
+          "BTC-USD": 0.2,
+          "ETH-USD": 0.2,
+          "SOL-USD": 0.2,
+          "XRP-USD": 0.2,
+          "USDT-USD": 0.2
+        },
+        "markowitz": {
+          "BTC-USD": 0.7,
+          "ETH-USD": 0.0,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.3
+        },
+        "risk_parity": {
+          "BTC-USD": 0.2642315549728868,
+          "ETH-USD": 0.15619938628943125,
+          "SOL-USD": 0.13611689011708827,
+          "XRP-USD": 0.1434521686205938,
+          "USDT-USD": 0.3
+        },
+        "btc_hold": {
+          "BTC-USD": 1.0,
+          "ETH-USD": 0.0,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.0
+        },
+        "eth_hold": {
+          "BTC-USD": 0.0,
+          "ETH-USD": 1.0,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.0
+        },
+        "sixty_forty": {
+          "BTC-USD": 0.3,
+          "ETH-USD": 0.3,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.4
+        },
+        "momentum": {
+          "BTC-USD": 0.0,
+          "ETH-USD": 0.0,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 1.0
+        },
+        "ia_partial": {
+          "BTC-USD": 0.8976446853684087,
+          "ETH-USD": 0.0028242372451831458,
+          "SOL-USD": 9.084372364605719e-05,
+          "XRP-USD": 1.0183111963098304e-05,
+          "USDT-USD": 0.09943005055079901
+        }
+      },
+      "ai_views": {
+        "BTC-USD": 0.1925,
+        "ETH-USD": 0.12410000000000002,
+        "SOL-USD": 0.1363,
+        "XRP-USD": 0.0945,
+        "USDT-USD": 0.0005499999999999999
+      },
+      "naive_views": {
+        "BTC-USD": -0.2422763705253601,
+        "ETH-USD": -0.3370205760002136,
+        "SOL-USD": -0.344197154045105,
+        "XRP-USD": -0.25566136837005615,
+        "USDT-USD": 0.0007709264755249023
+      },
+      "actual_returns": {
+        "BTC-USD": 0.028571367263793945,
+        "ETH-USD": 0.06966888904571533,
+        "SOL-USD": 0.061333298683166504,
+        "XRP-USD": 0.0012794733047485352,
+        "USDT-USD": 0.0002601146697998047
+      }
+    },
+    {
+      "rebalance_date": "2026-03-21",
+      "next_date": "2026-04-20",
+      "returns": {
+        "ia": 0.07414009371586762,
+        "equal_weight": 0.039102574033641375,
+        "markowitz": 0.0703937798714407,
+        "risk_parity": 0.040355598549463134,
+        "btc_hold": 0.10045039653778076,
+        "eth_hold": 0.10982942581176758,
+        "sixty_forty": 0.06317688286098505,
+        "momentum": 0.05257174664591784,
+        "ia_partial": 0.08257133136215522
+      },
+      "weights": {
+        "ia": {
+          "BTC-USD": 0.46624,
+          "ETH-USD": 0.26191,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.27184
+        },
+        "equal_weight": {
+          "BTC-USD": 0.2,
+          "ETH-USD": 0.2,
+          "SOL-USD": 0.2,
+          "XRP-USD": 0.2,
+          "USDT-USD": 0.2
+        },
+        "markowitz": {
+          "BTC-USD": 0.7,
+          "ETH-USD": 0.0,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.3
+        },
+        "risk_parity": {
+          "BTC-USD": 0.2530436161961654,
+          "ETH-USD": 0.15414760817332676,
+          "SOL-USD": 0.14231256949441393,
+          "XRP-USD": 0.15049620613609396,
+          "USDT-USD": 0.3
+        },
+        "btc_hold": {
+          "BTC-USD": 1.0,
+          "ETH-USD": 0.0,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.0
+        },
+        "eth_hold": {
+          "BTC-USD": 0.0,
+          "ETH-USD": 1.0,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.0
+        },
+        "sixty_forty": {
+          "BTC-USD": 0.3,
+          "ETH-USD": 0.3,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.4
+        },
+        "momentum": {
+          "BTC-USD": 0.1776240557371679,
+          "ETH-USD": 0.4331214014627968,
+          "SOL-USD": 0.3813002424160678,
+          "XRP-USD": 0.007954300383967485,
+          "USDT-USD": 0.0
+        },
+        "ia_partial": {
+          "BTC-USD": 0.6831219449013679,
+          "ETH-USD": 0.13242740077405604,
+          "SOL-USD": 4.699181440872814e-05,
+          "XRP-USD": 4.969484360914898e-06,
+          "USDT-USD": 0.18439369302580644
+        }
+      },
+      "ai_views": {
+        "BTC-USD": 0.1765,
+        "ETH-USD": 0.2582,
+        "SOL-USD": 0.1991,
+        "XRP-USD": 0.0445,
+        "USDT-USD": 0.0033
+      },
+      "naive_views": {
+        "BTC-USD": 0.028571367263793945,
+        "ETH-USD": 0.06966888904571533,
+        "SOL-USD": 0.061333298683166504,
+        "XRP-USD": 0.0012794733047485352,
+        "USDT-USD": 0.0002601146697998047
+      },
+      "actual_returns": {
+        "BTC-USD": 0.10045039653778076,
+        "ETH-USD": 0.10982942581176758,
+        "SOL-USD": -0.026039302349090576,
+        "XRP-USD": 0.011145830154418945,
+        "USDT-USD": 0.0003199577331542969
+      }
+    },
+    {
+      "rebalance_date": "2026-04-20",
+      "next_date": "2026-05-20",
+      "returns": {
+        "ia": 0.009505801231557798,
+        "equal_weight": -0.01766181464212224,
+        "markowitz": 0.01539380992284662,
+        "risk_parity": -0.012069528152523734,
+        "btc_hold": 0.022563815116882324,
+        "eth_hold": -0.07969838380813599,
+        "sixty_forty": -0.017667257984970566,
+        "momentum": -0.032368536027193515,
+        "ia_partial": 0.0074042637456846845
+      },
+      "weights": {
+        "ia": {
+          "BTC-USD": 0.7813,
+          "ETH-USD": 0.08861,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.1301
+        },
+        "equal_weight": {
+          "BTC-USD": 0.2,
+          "ETH-USD": 0.2,
+          "SOL-USD": 0.2,
+          "XRP-USD": 0.2,
+          "USDT-USD": 0.2
+        },
+        "markowitz": {
+          "BTC-USD": 0.7,
+          "ETH-USD": 0.0,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.3
+        },
+        "risk_parity": {
+          "BTC-USD": 0.23858331559381932,
+          "ETH-USD": 0.15450227607621825,
+          "SOL-USD": 0.15088771889133967,
+          "XRP-USD": 0.15602668943862263,
+          "USDT-USD": 0.3
+        },
+        "btc_hold": {
+          "BTC-USD": 1.0,
+          "ETH-USD": 0.0,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.0
+        },
+        "eth_hold": {
+          "BTC-USD": 0.0,
+          "ETH-USD": 1.0,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.0
+        },
+        "sixty_forty": {
+          "BTC-USD": 0.3,
+          "ETH-USD": 0.3,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.4
+        },
+        "momentum": {
+          "BTC-USD": 0.4536529322680036,
+          "ETH-USD": 0.49601039703292626,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.05033667069907018,
+          "USDT-USD": 0.0
+        },
+        "ia_partial": {
+          "BTC-USD": 0.7376449825374722,
+          "ETH-USD": 0.11214542769080946,
+          "SOL-USD": 2.112604170695177e-05,
+          "XRP-USD": 2.3194211349191243e-06,
+          "USDT-USD": 0.15019114430887645
+        }
+      },
+      "ai_views": {
+        "BTC-USD": 0.22999999999999998,
+        "ETH-USD": 0.262,
+        "SOL-USD": 0.07300000000000001,
+        "XRP-USD": 0.063,
+        "USDT-USD": 0.0017000000000000001
+      },
+      "naive_views": {
+        "BTC-USD": 0.10045039653778076,
+        "ETH-USD": 0.10982942581176758,
+        "SOL-USD": -0.026039302349090576,
+        "XRP-USD": 0.011145830154418945,
+        "USDT-USD": 0.0003199577331542969
+      },
+      "actual_returns": {
+        "BTC-USD": 0.022563815116882324,
+        "ETH-USD": -0.07969838380813599,
+        "SOL-USD": 0.010436177253723145,
+        "XRP-USD": -0.04008984565734863,
+        "USDT-USD": -0.0011397600173950195
+      }
+    },
+    {
+      "rebalance_date": "2026-05-20",
+      "next_date": "2026-06-19",
+      "returns": {
+        "ia": -0.16217107340561834,
+        "equal_weight": -0.14742795408756565,
+        "markowitz": -0.12645322238263948,
+        "risk_parity": -0.1287242751801967,
+        "btc_hold": -0.18063074350357056,
+        "eth_hold": -0.19641315937042236,
+        "sixty_forty": -0.113166058433251,
+        "momentum": -0.1853688560201713,
+        "ia_partial": -0.15882394312603498
+      },
+      "weights": {
+        "ia": {
+          "BTC-USD": 0.89606,
+          "ETH-USD": 0.0,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.10394
+        },
+        "equal_weight": {
+          "BTC-USD": 0.2,
+          "ETH-USD": 0.2,
+          "SOL-USD": 0.2,
+          "XRP-USD": 0.2,
+          "USDT-USD": 0.2
+        },
+        "markowitz": {
+          "BTC-USD": 0.7,
+          "ETH-USD": 0.0,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.3
+        },
+        "risk_parity": {
+          "BTC-USD": 0.22987924186404693,
+          "ETH-USD": 0.1566043566022335,
+          "SOL-USD": 0.1555881940419118,
+          "XRP-USD": 0.15792820749180767,
+          "USDT-USD": 0.3
+        },
+        "btc_hold": {
+          "BTC-USD": 1.0,
+          "ETH-USD": 0.0,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.0
+        },
+        "eth_hold": {
+          "BTC-USD": 0.0,
+          "ETH-USD": 1.0,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.0
+        },
+        "sixty_forty": {
+          "BTC-USD": 0.3,
+          "ETH-USD": 0.3,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.4
+        },
+        "momentum": {
+          "BTC-USD": 0.6837521313180938,
+          "ETH-USD": 0.0,
+          "SOL-USD": 0.3162478686819062,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.0
+        },
+        "ia_partial": {
+          "BTC-USD": 0.8223520625840373,
+          "ETH-USD": 0.05121761700957776,
+          "SOL-USD": 1.0593381967110512e-05,
+          "XRP-USD": 1.1048868583813846e-06,
+          "USDT-USD": 0.12641862213755944
+        }
+      },
+      "ai_views": {
+        "BTC-USD": 0.2111,
+        "ETH-USD": -0.1492,
+        "SOL-USD": 0.1109,
+        "XRP-USD": -0.040499999999999994,
+        "USDT-USD": 0.001
+      },
+      "naive_views": {
+        "BTC-USD": 0.022563815116882324,
+        "ETH-USD": -0.07969838380813599,
+        "SOL-USD": 0.010436177253723145,
+        "XRP-USD": -0.04008984565734863,
+        "USDT-USD": -0.0011397600173950195
+      },
+      "actual_returns": {
+        "BTC-USD": -0.18063074350357056,
+        "ETH-USD": -0.19641315937042236,
+        "SOL-USD": -0.19066959619522095,
+        "XRP-USD": -0.16917788982391357,
+        "USDT-USD": 1.0013580322265625e-05
+      }
+    },
+    {
+      "rebalance_date": "2026-06-19",
+      "next_date": "2026-07-01",
+      "returns": {
+        "ia": -0.027281208291630686,
+        "equal_weight": -0.015533321286081033,
+        "markowitz": -0.038932631048372426,
+        "risk_parity": -0.016569347958163037,
+        "btc_hold": -0.055393338203430176,
+        "eth_hold": -0.0593796968460083,
+        "sixty_forty": -0.03462099049237027,
+        "momentum": -0.0030900626182556153,
+        "ia_partial": -0.03723990729329012
+      },
+      "weights": {
+        "ia": {
+          "BTC-USD": 0.62612,
+          "ETH-USD": 0.0,
+          "SOL-USD": 0.07388,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.3
+        },
+        "equal_weight": {
+          "BTC-USD": 0.2,
+          "ETH-USD": 0.2,
+          "SOL-USD": 0.2,
+          "XRP-USD": 0.2,
+          "USDT-USD": 0.2
+        },
+        "markowitz": {
+          "BTC-USD": 0.7,
+          "ETH-USD": 0.0,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.3
+        },
+        "risk_parity": {
+          "BTC-USD": 0.22781541104724987,
+          "ETH-USD": 0.15648299260297377,
+          "SOL-USD": 0.1553931957342972,
+          "XRP-USD": 0.1603084006154791,
+          "USDT-USD": 0.3
+        },
+        "btc_hold": {
+          "BTC-USD": 1.0,
+          "ETH-USD": 0.0,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.0
+        },
+        "eth_hold": {
+          "BTC-USD": 0.0,
+          "ETH-USD": 1.0,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.0
+        },
+        "sixty_forty": {
+          "BTC-USD": 0.3,
+          "ETH-USD": 0.3,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 0.4
+        },
+        "momentum": {
+          "BTC-USD": 0.0,
+          "ETH-USD": 0.0,
+          "SOL-USD": 0.0,
+          "XRP-USD": 0.0,
+          "USDT-USD": 1.0
+        },
+        "ia_partial": {
+          "BTC-USD": 0.7134713714454408,
+          "ETH-USD": 0.024458011021462837,
+          "SOL-USD": 0.036945094826974646,
+          "XRP-USD": 5.455000636189382e-07,
+          "USDT-USD": 0.225124977206058
+        }
+      },
+      "ai_views": {
+        "BTC-USD": 0.207,
+        "ETH-USD": 0.158,
+        "SOL-USD": 0.217,
+        "XRP-USD": 0.123,
+        "USDT-USD": 0.0060999999999999995
+      },
+      "naive_views": {
+        "BTC-USD": -0.18063074350357056,
+        "ETH-USD": -0.19641315937042236,
+        "SOL-USD": -0.19066959619522095,
+        "XRP-USD": -0.16917788982391357,
+        "USDT-USD": 1.0013580322265625e-05
+      },
+      "actual_returns": {
+        "BTC-USD": -0.055393338203430176,
+        "ETH-USD": -0.0593796968460083,
+        "SOL-USD": 0.11069691181182861,
+        "XRP-USD": -0.0729818344116211,
+        "USDT-USD": -9.006261825561523e-05
+      }
+    }
+  ],
+  "gaps": [],
+  "avg_period_days": 29.419354838709676,
+  "mae_ai": 0.18062820714925948,
+  "mae_naive": 0.2130499909001012,
+  "hit_rate": 0.47096774193548385
+}

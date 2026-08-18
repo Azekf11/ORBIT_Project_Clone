@@ -1,0 +1,18 @@
+# Ce qui n'entre pas dans le contexte de build du site.
+#
+# `node_modules` d'abord, et c'est le seul qui compte vraiment : 567 Mo
+# envoyés au démon à chaque `docker build`, pour être immédiatement écrasés par
+# le `npm ci` de l'étape `deps`. Sans cette ligne, le build passe plus de temps
+# à transférer le contexte qu'à compiler.
+node_modules
+.next
+out
+.git
+Dockerfile
+.dockerignore
+npm-debug.log*
+
+# Les trois images de synthèse ne sont pas versionnées (voir
+# `public/assets/3d/README.md`). Elles entrent dans l'image si elles sont là,
+# et le récit reste complet sans elles — les cartes de chapitre ne se montent
+# que si les trois se décodent réellement.

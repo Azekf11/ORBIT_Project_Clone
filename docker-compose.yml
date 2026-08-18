@@ -1,0 +1,127 @@
+# La démo complète en une commande, sans rien installer sur la machine.
+#
+#     docker compose up --build
+#     → site  http://localhost:3000
+#     → API   http://localhost:8787   (doc interactive sur /docs)
+#
+# `./demarrer.sh` reste le chemin de DÉVELOPPEMENT : rechargement à chaud,
+# journaux en direct, et pas de reconstruction à chaque édition. Compose sert
+# l'autre besoin — montrer le projet sur une machine qui n'a ni Python 3.13, ni
+# Node 22, ni les quinze dépendances numériques.
+
+services:
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "8787:8787"
+    environment:
+      # `0.0.0.0` est posé ICI, pas dans le code : le défaut de `backend/api.py`
+      # reste `127.0.0.1`, parce que cette API n'a aucune authentification et
+      # qu'un défaut ouvert l'exposerait au réseau local à la première commande.
+      # Dans un conteneur, `127.0.0.1` désigne sa propre boucle locale et le
+      # port publié ne répondrait jamais.
+      API_HOST: "0.0.0.0"
+      API_PORT: "8787"
+    env_file:
+      # ⚠ MONTÉ, jamais cuit dans l'image. Une clé écrite dans un calque y
+      # reste même si un calque suivant supprime le fichier : `docker history`
+      # la ressort. Voir `.dockerignore`.
+      #
+      # `required: false` : les routes qui servent les 31 périodes publiées
+      # n'ont besoin d'aucune clé. Refuser de démarrer sans `.env` rendrait la
+      # démo de recherche — l'essentiel du projet — inaccessible à qui veut
+      # juste la regarder.
+      - path: .env
+        required: false
+    volumes:
+      # L'archive USDT (~700 jours de prix Coinbase) n'est pas versionnée et
+      # pèse trop pour être reconstruite à chaque image. Montée en lecture
+      # seule : rien dans l'API n'a de raison d'y écrire.
+      - ./data:/app/data:ro
+    healthcheck:
+      # Sonde `/api/power` : servie depuis un fichier, donc instantanée.
+      # Surtout PAS `/api/today`, qui interroge Binance et Kraken — une pile
+      # parfaitement saine serait déclarée malade au premier incident chez un
+      # tiers, et le site attendrait un backend qui va bien.
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8787/api/power', timeout=4)"]
+      interval: 30s
+      timeout: 5s
+      start_period: 10s
+      retries: 3
+    restart: unless-stopped
+
+  # ── La collecte du bras C, en conteneur ────────────────────────────────────
+  #
+  #     docker compose run --rm collecte --statut     # où en est-on, AVANT tout
+  #     docker compose run --rm collecte --verifier   # l'acquis se rejoue-t-il ICI ?
+  #     docker compose run --rm collecte --dry-run    # le plan, sans un appel
+  #     docker compose run --rm collecte              # la collecte elle-même
+  #
+  # **Pourquoi ce service monte TOUT le dépôt (`.:/app`), à l'inverse de l'API
+  # qui embarque son code dans l'image.** La campagne écrit
+  # `agents_campaign_progress.json` à la racine du projet — des JOURS de quota
+  # Groq. Dans un conteneur sans montage, ce fichier vivrait dans le système de
+  # fichiers du conteneur : détruit avec lui, et surtout INVISIBLE à la
+  # reprise suivante, qui repartirait de la période 1 et rebrûlerait tout le
+  # quota déjà payé — sans erreur, sans avertissement. C'est le piège exact que
+  # `backend/chemins.py` et `test_chemins.py` verrouillent côté code ; le
+  # montage intégral le verrouille côté conteneur : le conteneur est un
+  # ENVIRONNEMENT (Python + dépendances), jamais un lieu de stockage.
+  #
+  # `profiles: ["recherche"]` : ce service ne démarre JAMAIS avec
+  # `docker compose up`. Un `up --build` qui lancerait une campagne à quota en
+  # arrière-plan serait exactement le bouton-piège que ce projet s'interdit —
+  # la collecte ne part que par une commande explicite qui la nomme.
+  #
+  # `required: true` sur `.env`, contrairement à l'API : les routes de lecture
+  # vivent sans clé, une collecte non. Sans ce fichier, échouer à la première
+  # seconde avec un message clair vaut mieux que démarrer et échouer au premier
+  # appel de modèle.
+  collecte:
+    profiles: ["recherche"]
+    build:
+      context: .
+      dockerfile: Dockerfile
+    entrypoint: ["python", "-m", "backend.collect_agents_campaign"]
+    env_file:
+      - path: .env
+        required: true
+    volumes:
+      - .:/app
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+      args:
+        # Le nom du service sur le réseau interne de compose, pas `localhost` :
+        # depuis le conteneur du site, `localhost` désigne le site lui-même.
+        #
+        # Passé en ARG et non en `environment` : la sortie autonome de Next fige
+        # la destination de la réécriture au BUILD. Le poser à l'exécution
+        # donnerait un site qui s'affiche et dont seules les données manquent —
+        # et on chercherait la panne du côté de l'API, qui va bien.
+        BACKEND_URL: http://api:8787
+        # Les deux variables du compte, lues depuis l'environnement de la
+        # machine qui construit (donc depuis `.env`, que compose charge). Vides,
+        # le site tourne : il masque simplement ce qui demande une identité.
+        #
+        # ⚠️ ARG et non `environment`, pour la même raison que ci-dessus mais
+        # par un autre mécanisme : Next SUBSTITUE littéralement tout
+        # `process.env.NEXT_PUBLIC_*` au moment de la compilation. Posées à
+        # l'exécution, elles arriveraient trop tard et la couche compte
+        # disparaîtrait sans un mot.
+        NEXT_PUBLIC_SUPABASE_URL: ${NEXT_PUBLIC_SUPABASE_URL:-}
+        NEXT_PUBLIC_SUPABASE_ANON_KEY: ${NEXT_PUBLIC_SUPABASE_ANON_KEY:-}
+    ports:
+      - "3000:3000"
+    depends_on:
+      api:
+        # `service_healthy` et pas `service_started` : le site interroge l'API
+        # dès son premier rendu. Démarrer avant qu'elle réponde afficherait
+        # l'écran de repli « l'API locale n'a pas répondu » sur un système qui
+        # allait parfaitement bien deux secondes plus tard.
+        condition: service_healthy
+    restart: unless-stopped
